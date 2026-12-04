@@ -22,11 +22,13 @@
     "tab": "Lifetime offer"
   },
   "hero": {
-    "badge": "Voice Entry Loan Collection App",
-    "title1": "Voice Entry",
-    "title2": "Loan Collection",
-    "title3": "App",
-    "description": "Vasool is a voice-entry loan collection and lending platform for money lenders, finance companies and NBFCs. Record collections by voice in 6 languages, run EMI, gold, interest-only and chit-fund products, score credit risk with AI, and track staff with live GPS — even fully offline.",
+    "badge": "Collection Management App",
+    "title1": "Collect",
+    "title2": "Loans, Chits, Products & Rent",
+    "title3": "by Voice",
+    "description": "Vasool is a voice-entry collection and lending platform for money lenders, finance companies and NBFCs. Run loans, chit funds, product sales and rentals in one app — record every collection by voice in 6 languages, score credit risk with AI, and track staff with live GPS, even fully offline.",
+    "words": ["Loans", "Chits", "Products", "Rent"],
+    "types": ["Loans", "Chit Funds", "Product Sales", "Rent"],
     "stat1Value": "100+",
     "stat1Label": "Features",
     "stat2Value": "Real-time",
@@ -223,8 +225,8 @@
   },
   "seo": {
     "home": {
-      "title": "Vasool App - Voice Entry Loan Collection for Money Lenders",
-      "description": "Voice entry loan collection app for money lenders, finance companies and NBFCs. Record daily, weekly and monthly collections by speaking — works offline."
+      "title": "Vasool App - Voice Entry Collection for Loans, Chits & Rent",
+      "description": "Voice entry collection app for money lenders, finance companies and NBFCs. Manage loans, chit funds, product sales and rent — record daily, weekly and monthly collections by speaking, even offline."
     }
   }
 }
