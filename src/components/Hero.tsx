@@ -60,6 +60,14 @@ const PRODUCTS: { key: string; total: string; done: string; voiceLine: string; r
   },
 ];
 
+// Where each product chip leads (same order as hero.types in the locale files).
+const TYPE_LINKS = [
+  "/loan-collection-app",
+  "/chit-fund-and-lending-app",
+  "/loan-types",
+  "/blog/rent-collection-for-cycle-and-cart-rental-shops",
+];
+
 const HOLD_MS = 2400; // word stays
 const STRIKE_MS = 650; // strike-through plays before the swap
 
@@ -143,12 +151,14 @@ const Hero = () => {
             </p>
 
             <ul className="animate-fade-up-delay-2 mt-5 flex flex-wrap gap-2">
-              {(t("hero.types", { returnObjects: true }) as string[]).map((label) => (
-                <li
-                  key={label}
-                  className="rounded-full border border-border bg-card px-3 py-1 text-xs font-semibold text-foreground"
-                >
-                  {label}
+              {(t("hero.types", { returnObjects: true }) as string[]).map((label, i) => (
+                <li key={label}>
+                  <a
+                    href={to(TYPE_LINKS[i])}
+                    className="inline-block rounded-full border border-border bg-card px-3 py-1 text-xs font-semibold text-foreground transition-colors hover:border-secondary/40 hover:bg-secondary/[0.07] hover:text-secondary"
+                  >
+                    {label}
+                  </a>
                 </li>
               ))}
             </ul>
