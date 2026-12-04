@@ -22,11 +22,12 @@
     "tab": "Lifetime offer"
   },
   "hero": {
-    "badge": "Voice Entry Loan Collection App",
-    "title1": "Voice Entry",
-    "title2": "Loan Collection",
-    "title3": "App",
-    "description": "Vasool oru voice-entry loan collection மற்றும் lending platform — money lenders, finance company மற்றும் NBFC-க்கானது. 6 மொழியில் collection-ஐ பேசியே record பண்ணுங்க, EMI, gold, interest-only மற்றும் chit-fund product-ஐ நடத்துங்க, AI-ல credit risk score பண்ணுங்க, GPS-ல staff-ஐ live-ஆ track பண்ணுங்க — internet illama kooda work ஆகும்.",
+    "badge": "Collection Management App",
+    "title1": "Voice-ல",
+    "title2": "Loan, Chit, Product & Rent",
+    "title3": "Collection",
+    "description": "Vasool oru voice-entry collection மற்றும் lending platform — money lenders, finance company மற்றும் NBFC-க்கானது. Loan, chit fund, product sales மற்றும் rent — எல்லாத்தையும் ஒரே app-ல நடத்துங்க. 6 மொழியில collection-ஐ பேசியே record பண்ணுங்க, AI-ல credit risk score பண்ணுங்க, GPS-ல staff-ஐ live-ஆ track பண்ணுங்க — internet illama kooda work ஆகும்.",
+    "types": ["Loans", "Chit Funds", "Product Sales", "Rent"],
     "stat1Value": "100+",
     "stat1Label": "Features",
     "stat2Value": "Real-time",

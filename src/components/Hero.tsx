@@ -47,6 +47,17 @@ const Hero = () => {
               {t("hero.description")}
             </p>
 
+            <ul className="animate-fade-up-delay-2 mt-5 flex flex-wrap gap-2">
+              {(t("hero.types", { returnObjects: true }) as string[]).map((label) => (
+                <li
+                  key={label}
+                  className="rounded-full border border-border bg-card px-3 py-1 text-xs font-semibold text-foreground"
+                >
+                  {label}
+                </li>
+              ))}
+            </ul>
+
             <div className="animate-fade-up-delay-3 mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
               <a href={CONTACT_PHONE_HREF} className="w-full sm:w-auto">
                 <Button variant="hero" size="lg" className="w-full sm:w-auto">
