@@ -27,6 +27,8 @@ Vasool (also known as Vasool Drive) is built by Thukal Innovatives LLP (https://
 - [Ugrani App](https://vasool.app/ugrani-app): Ugrani collection management
 - [Self-Hosted Loan Software](https://vasool.app/self-hosted-loan-software): Run Vasool on your own infrastructure
 - [White-Label Loan App](https://vasool.app/white-label-loan-app): Vasool under your own brand
+- [Product Loan App](https://vasool.app/product-loan-app): Appliance and goods sold on daily or weekly instalments — product catalogue with photos, MRP and financed amount, down payment tracking
+- [Rental Collection App](https://vasool.app/rental-collection-app): Cycles, carts and equipment on rent — item stock, deposit, weekly or monthly rent and deposit settlement
 - [Chit Fund & Lending App](https://vasool.app/chit-fund-and-lending-app): Chit fund and lending management
 - [NBFC Loan Management](https://vasool.app/nbfc-loan-management): Loan management software for NBFCs in India
 - [Vehicle Finance Software](https://vasool.app/vehicle-finance-software): The vehicle finance pillar page — two-wheeler, auto-rickshaw, used car and commercial vehicle books on one vehicle register and EMI engine (not four modules), with maker-checker, audit trail and a repossession register; no RTO filing, hypothecation endorsement/NOC, RC transfer, insurance renewal, valuation feed, dealer/DSA payouts, telematics or bureau reporting
