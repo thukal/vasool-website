@@ -64,8 +64,8 @@ const PRODUCTS: { key: string; total: string; done: string; voiceLine: string; r
 const TYPE_LINKS = [
   "/loan-collection-app",
   "/chit-fund-and-lending-app",
-  "/loan-types",
-  "/blog/rent-collection-for-cycle-and-cart-rental-shops",
+  "/product-loan-app",
+  "/rental-collection-app",
 ];
 
 const HOLD_MS = 2400; // word stays

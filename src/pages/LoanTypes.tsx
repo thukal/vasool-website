@@ -177,6 +177,7 @@ const loanTypesEn: LoanType[] = [
   {
     icon: Package,
     title: "Product-Based Loans",
+    to: "/product-loan-app",
     color: "from-orange-500 to-amber-500",
     description:
       "Loans tied to physical products — customers purchase appliances, electronics, or other goods with financing, repaying via daily or weekly collections.",
@@ -321,6 +322,7 @@ const loanTypesTa: LoanType[] = [
   {
     icon: Package,
     title: "Product-Based Loans",
+    to: "/product-loan-app",
     color: "from-orange-500 to-amber-500",
     description:
       "Physical product-உடன் இணைந்த loans — customer-கள் appliance, electronics மாதிரி goods-ஐ financing-ல வாங்கி, daily அல்லது weekly collection மூலமா கட்டுவாங்க.",

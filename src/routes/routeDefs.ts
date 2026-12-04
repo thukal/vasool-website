@@ -56,6 +56,7 @@ export const routeDefs: RouteDef[] = [
   { path: "/weekly-collection-app", importer: () => import("../pages/solutions/WeeklyCollectionApp") },
   // Rental is a product line of its own: the owner lends nothing, so the
   // page sells a deposit + repeating rent model rather than a loan balance.
+  { path: "/product-loan-app", importer: () => import("../pages/solutions/ProductLoanApp") },
   { path: "/rental-collection-app", importer: () => import("../pages/solutions/RentalCollectionApp") },
   // Gold loan: the pledge register and custody lifecycle are what distinguish
   // it from the rest of the book, so it gets its own page rather than a

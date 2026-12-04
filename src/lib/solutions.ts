@@ -66,6 +66,11 @@ export const SOLUTION_GROUPS: SolutionGroup[] = [
         blurb: "Item-wise pledge register by weight and purity, on an append-only interest ledger.",
       },
       {
+        label: "Product Loan App",
+        to: "/product-loan-app",
+        blurb: "Appliances and goods sold on daily or weekly instalments, with the down payment on record.",
+      },
+      {
         label: "Rental Collection App",
         to: "/rental-collection-app",
         blurb: "Cycles, carts and equipment: a deposit and repeating rent, not a loan balance.",
