@@ -27,6 +27,7 @@
     "title2": "Loans, Chits, Products & Rent",
     "title3": "by Voice",
     "description": "Vasool is a voice-entry collection and lending platform for money lenders, finance companies and NBFCs. Run loans, chit funds, product sales and rentals in one app — record every collection by voice in 6 languages, score credit risk with AI, and track staff with live GPS, even fully offline.",
+    "words": ["Loans", "Chits", "Products", "Rent"],
     "types": ["Loans", "Chit Funds", "Product Sales", "Rent"],
     "stat1Value": "100+",
     "stat1Label": "Features",
