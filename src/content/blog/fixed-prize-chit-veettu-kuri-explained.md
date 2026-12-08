@@ -1,7 +1,7 @@
 ---
 title: "Fixed Prize Chit (Veettu Kuri): How to Run One Cleanly"
 description: No auction, a fixed prize every month, and two instalment rates. How a fixed prize chit works — and the five places a paper register gets it wrong.
-date: 2026-12-09
+date: 2026-12-07
 author: Vasool Team
 tags: [Guides, Chit Funds]
 keywords: fixed prize chit, veettu kuri, dividend chit, chit fund management app, chit fund software india, kuri app

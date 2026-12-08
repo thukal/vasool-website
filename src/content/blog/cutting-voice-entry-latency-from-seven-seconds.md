@@ -1,7 +1,7 @@
 ---
 title: "Voice Entry Latency: How We're Cutting Seven Seconds to One"
 description: A field agent won't wait seven seconds for a voice entry. Where the time went, what we cut, and the benchmark numbers from our voice entry collection app.
-date: 2026-12-12
+date: 2026-12-08
 author: Vasool Engineering
 tags: [Engineering, AI]
 keywords: voice entry collection app, voice entry latency, speech to text latency, llm latency optimisation, voice app for field agents
