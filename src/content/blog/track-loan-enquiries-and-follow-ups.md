@@ -1,7 +1,7 @@
 ---
 title: "Loan Enquiry Follow-Up: Stop Losing 'Call Me Next Week'"
 description: Most lost loans aren't rejected — they're forgotten. How to log every loan enquiry, get reminded at the call-back time, and see who asked but never borrowed.
-date: 2026-12-09
+date: 2026-12-10
 author: Vasool Team
 tags: [Guides, Field Operations]
 keywords: loan enquiry follow-up, loan enquiry tracking, lead follow-up for money lenders, loan enquiry register, finance company crm

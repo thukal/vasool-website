@@ -1,7 +1,7 @@
 ---
 title: "Weekly Loan Late Fee: Charge Per Day, With a Grace Period"
 description: A flat late fee punishes a one-day delay like a one-month one. How a per-day weekly loan late fee with grace days works — and why it must stay out of the principal.
-date: 2026-12-11
+date: 2026-12-10
 author: Vasool Team
 tags: [Guides, Collections]
 keywords: weekly loan late fee, late payment charges loan, per day late fee, weekly collection app, grace period loan
