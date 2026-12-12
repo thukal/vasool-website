@@ -1,0 +1,80 @@
+---
+title: "Wrong Winner or Discount in a Chit Month? Fix It Safely"
+description: One wrong discount in a declared chit month changes every member's due. How to correct a chit fund entry without losing what's already been collected.
+date: 2026-12-12
+author: Vasool Team
+tags: [Guides, Chit Funds]
+keywords: chit fund entry correction, edit chit auction, chit fund register mistake, chit fund management app, chit fund software india
+---
+
+Auction night went well. The month was declared, the winner noted, and members started paying the next morning. Then someone checks the slip: the discount was ₹20,000, not ₹30,000. Or the winner was the other Murugan.
+
+In a notebook, that means scratching out a line and recalculating every member's row by hand. In most chit software, it means you can't touch the month at all once it's declared. Either way, a **chit fund entry correction** turns into a long evening.
+
+Here's how to fix a declared month properly — and why some fixes should be refused.
+
+## 1. Why one wrong number spreads across the whole group
+
+In an auction chit, the discount in one month decides **what every member pays** that month. A typical example, with illustrative numbers:
+
+- Chit value ₹2,00,000, 20 members
+- Discount entered: ₹30,000 → each member's share is ₹8,500 (plus commission)
+- Actual discount: ₹20,000 → each member's share should be ₹9,000
+
+That one wrong figure is wrong on **20 rows**, on the winner's payable, and on the commission. By the time it's noticed, eight members may already have paid ₹8,500.
+
+## 2. Edit the declared month, and let the dues follow
+
+In Vasool's Agent Chit, a declared month can now be **edited**. You can change:
+
+- The **winner**
+- The **prize** — that is, the discount members share
+
+When you save, the app recalculates every member's due, the winner's commission and adjusted instalment, and the amount payable to the winner, **keeping every rupee already collected**.
+
+In the example above, the eight members who paid ₹8,500 now show **₹500 still due**. Nobody's payment disappears, nobody is asked to pay twice, and you can collect the difference on the next visit.
+
+> A correction should change what is owed — never what was paid. Cash that's already in your hand stays exactly where it is.
+
+## 3. When the app says no — and why that's a good thing
+
+Some corrections would break the books. In those cases the edit is refused, with a reason:
+
+- **A due would drop below what's already paid.** If the corrected share is lower than what a member has handed over, the extra would have nowhere to go. Adjust those payments first.
+- **The new winner has already paid** their instalment as a non-winner for that month.
+- **Prize money already paid out** no longer fits the corrected prize.
+
+Each of these is a situation where blindly recalculating would create money that doesn't exist, or hide money that does. A refusal with a clear reason is much easier to deal with than a balance that's quietly wrong.
+
+## 4. Undo a declaration that shouldn't have happened
+
+Sometimes the month was declared by mistake — the wrong group, or a day too early. If **nothing has been paid in or out** for that month, and no later month has been declared, you can **delete the declaration**. The month goes back to pending, as if it had never been declared.
+
+Once money has moved, deleting is no longer offered. Edit the month instead.
+
+## 5. Set commission for one month, or one member
+
+Foreman commission isn't always the same every month. Some foremen waive it in a slow month, or charge a regular member a lower rate.
+
+With per-month commission switched on, the Declare and Edit forms show a **Commission for this month**, pre-filled with the group's normal rate. Under it, an optional **individual commission** list lets you set a different rate for any member, for that month only. Leave a member blank and they pay the month's rate.
+
+## 6. Correct the group itself
+
+Typos in a group's name, or a start date entered wrong, used to be locked in once the first month began. You can now **edit the group's name and dates** after months have started, without disturbing any of its members, months or payments.
+
+## 7. Keep corrections accountable
+
+Editing past months is powerful, and that's exactly why it shouldn't be silent. If you use the approval workflow, a staff member's **edit or delete of a declared month waits for the owner's approval** before it takes effect. Who can do what is set in the roles, alongside the rest of your [staff tools](/staff-tools).
+
+## A quick checklist for correcting a chit month
+
+1. Check the slip, the auction record or the call — confirm the right winner and discount.
+2. Edit the month and review the recalculated dues before saving.
+3. If the app refuses, read the reason and fix the payment it points to first.
+4. Tell members whose due changed — a WhatsApp reminder with the new amount saves an argument at the door.
+
+---
+
+Mistakes in a chit register are normal. What matters is that fixing one doesn't create three more. Change what's owed, keep what's been paid, refuse the corrections that would break the books, and record who made them.
+
+Running auction chits today? Read how we handle the rest of an [agent chit](/blog/agent-chit-fund-management-app), see our [chit fund and lending app](/chit-fund-and-lending-app), or [talk to us about Vasool](/pricing).
