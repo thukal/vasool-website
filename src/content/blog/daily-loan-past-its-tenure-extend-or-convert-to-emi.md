@@ -1,7 +1,7 @@
 ---
 title: "Daily Loan Past Its Tenure? Extend It or Convert to EMI"
 description: The tenure is over but the borrower still owes. Two clean ways to handle a daily loan past its tenure — extend it, or convert the balance to an EMI loan.
-date: 2026-12-10
+date: 2026-12-12
 author: Vasool Team
 tags: [Guides, Collections]
 keywords: daily loan past tenure, extend loan tenure, convert daily loan to emi, daily finance overdue, daily collection app
@@ -45,8 +45,9 @@ Use this when daily collection has stopped working for this borrower — their i
 - The amount is the **outstanding** plus a **one-time interest %** you set at conversion.
 - It is **open-ended**: there's no fixed schedule. The borrower pays what they can, and each payment reduces the balance.
 - **No further interest** is added after conversion. What you agreed on the day is what's owed.
+- You pick the **due day** of the month, to match when the borrower actually has money.
 
-The daily loan is closed properly, with the outstanding settled into the new loan, so your daily book and your collections still tally. The new EMI loan carries a **Daily → EMI** tag that links back to the original loan, so you can always see where the balance came from. When it's paid off, it moves to its own **Daily → EMI** tab under Closed Loans.
+The daily loan is closed properly, with the outstanding settled into the new loan, so your daily book and your collections still tally. The new EMI loan carries a **Daily → EMI** tag that links back to the original loan, and the loan screen shows the old daily payments alongside the new ones, so you can always see where the balance came from. When it's paid off, it moves to its own **Daily → EMI** tab under Closed Loans.
 
 > An overdue daily loan is a question nobody has answered yet. Extending it or converting it is the answer — written down, priced and dated.
 

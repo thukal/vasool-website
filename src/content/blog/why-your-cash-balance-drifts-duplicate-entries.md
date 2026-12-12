@@ -1,7 +1,7 @@
 ---
 title: "Cash Book Mismatch? How Duplicate Entries Creep In"
 description: The cash in hand doesn't match the cash book, and nobody knows why. How a duplicate payment entry creeps in — and how to find the exact row where it began.
-date: 2026-12-10
+date: 2026-12-12
 author: Vasool Team
 tags: [Guides, Accounting]
 keywords: cash book mismatch, duplicate payment entry, cash balance not matching, find duplicate entries, loan collection cash reconciliation
