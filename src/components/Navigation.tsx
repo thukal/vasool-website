@@ -4,7 +4,7 @@ import { useTranslation } from "react-i18next";
 import { Menu, X, ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import LanguageSelector from "./LanguageSelector";
-import { CONTACT_PHONE_HREF } from "@/lib/contact";
+import BookDemoLink from "@/components/BookDemoLink";
 import { localizedPath, basePathOf } from "@/lib/langRoutes";
 
 const NAV_LINKS = [
@@ -75,11 +75,11 @@ const Navigation = () => {
           <div className="hidden lg:block">
             <LanguageSelector />
           </div>
-          <a href={CONTACT_PHONE_HREF} className="hidden lg:block">
+          <BookDemoLink className="hidden lg:block">
             <Button variant="hero" size="sm" className="shadow-md shadow-secondary/20">
               {t("nav.bookDemo")}
             </Button>
-          </a>
+          </BookDemoLink>
 
           <button
             type="button"
@@ -124,12 +124,12 @@ const Navigation = () => {
             </div>
             <div className="mt-3 flex items-center gap-2 border-t border-border pt-3">
               <LanguageSelector />
-              <a href={CONTACT_PHONE_HREF} className="flex-1">
+              <BookDemoLink className="flex-1" onClick={() => setOpen(false)}>
                 <Button variant="hero" size="sm" className="w-full">
                   {t("nav.bookDemo")}
                   <ArrowRight className="h-4 w-4" />
                 </Button>
-              </a>
+              </BookDemoLink>
             </div>
           </div>
         </div>

@@ -8,6 +8,7 @@ import {
   CONTACT_PHONE_HREF,
   mailtoHref,
 } from "@/lib/contact";
+import BookDemoLink from "@/components/BookDemoLink";
 
 const CTA = () => {
   const { t } = useTranslation();
@@ -63,12 +64,12 @@ const CTA = () => {
                 transition: "opacity 0.5s ease 500ms, transform 0.5s ease 500ms",
               }}
             >
-              <a href={CONTACT_PHONE_HREF}>
+              <BookDemoLink>
                 <Button variant="hero" size="lg">
                   {t("nav.bookDemo")}
                   <ArrowRight className="w-4 h-4" />
                 </Button>
-              </a>
+              </BookDemoLink>
             </div>
 
             <div

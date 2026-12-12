@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 import { ArrowRight, Mic } from "lucide-react";
 import { useTranslation } from "react-i18next";
 import { useLocation } from "react-router-dom";
-import { CONTACT_PHONE_HREF } from "@/lib/contact";
+import BookDemoLink from "@/components/BookDemoLink";
 import { localizedPath } from "@/lib/langRoutes";
 
 // Illustrative collection feeds — one per product. The first row of each is
@@ -164,12 +164,12 @@ const Hero = () => {
             </ul>
 
             <div className="animate-fade-up-delay-3 mt-8 flex flex-col gap-3 sm:flex-row sm:items-center">
-              <a href={CONTACT_PHONE_HREF} className="w-full sm:w-auto">
+              <BookDemoLink className="w-full sm:w-auto">
                 <Button variant="hero" size="lg" className="w-full sm:w-auto">
                   {t("nav.bookDemo")}
                   <ArrowRight className="h-4 w-4" />
                 </Button>
-              </a>
+              </BookDemoLink>
               <a href={to("/features")} className="w-full sm:w-auto">
                 <Button variant="heroOutline" size="lg" className="w-full sm:w-auto">
                   {t("nav.features")}

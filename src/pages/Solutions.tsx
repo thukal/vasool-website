@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import SEO from "@/components/SEO";
-import { CONTACT_PHONE_HREF } from "@/lib/contact";
+import BookDemoLink from "@/components/BookDemoLink";
 import { SOLUTION_GROUPS, ALL_SOLUTIONS } from "@/lib/solutions";
 
 const breadcrumbSchema = {
@@ -97,12 +97,12 @@ const Solutions = () => (
             runs several of them at once.
           </p>
           <div className="flex flex-col sm:flex-row items-start gap-4">
-            <a href={CONTACT_PHONE_HREF}>
+            <BookDemoLink>
               <Button variant="hero" size="lg">
                 Book a Free Demo
                 <ArrowRight className="w-4 h-4" />
               </Button>
-            </a>
+            </BookDemoLink>
             <Link to="/pricing">
               <Button variant="heroOutline" size="lg">
                 View Pricing

@@ -11,7 +11,11 @@
   },
   "leadPopup": {
     "title": "Get in touch",
-    "description": "Tell us a bit about your business and we'll reach out."
+    "description": "Tell us a bit about your business and we'll reach out.",
+    "demo": {
+      "title": "Book a free demo",
+      "description": "Share a few details and we'll call you to set up a demo."
+    }
   },
   "lifetimeOffer": {
     "badge": "Limited-time offer",

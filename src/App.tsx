@@ -31,6 +31,8 @@ const App = ({ children }: { children: ReactNode }) => {
       const anchor = (event.target as Element | null)?.closest("a");
       const href = anchor?.getAttribute("href");
       if (!href) return;
+      // Book-a-Demo buttons open the enquiry form; BookDemoLink tracks them.
+      if (anchor?.hasAttribute("data-book-demo")) return;
 
       const channel = contactChannel(href);
       if (!channel) return;

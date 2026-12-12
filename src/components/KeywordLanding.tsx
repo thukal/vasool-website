@@ -12,7 +12,7 @@ import { Button } from "@/components/ui/button";
 import Footer from "@/components/Footer";
 import Navigation from "@/components/Navigation";
 import SEO from "@/components/SEO";
-import { CONTACT_PHONE_HREF } from "@/lib/contact";
+import BookDemoLink from "@/components/BookDemoLink";
 
 export interface LandingFeature {
   icon: LucideIcon;
@@ -190,12 +190,12 @@ const KeywordLanding = ({ config }: { config: KeywordLandingConfig }) => {
               {config.intro}
             </p>
             <div className="flex flex-col sm:flex-row items-start gap-4">
-              <a href={CONTACT_PHONE_HREF}>
+              <BookDemoLink>
                 <Button variant="hero" size="lg">
                   {chrome.bookDemo}
                   <ArrowRight className="w-4 h-4" />
                 </Button>
-              </a>
+              </BookDemoLink>
               <Link to="/pricing">
                 <Button variant="heroOutline" size="lg">
                   {chrome.viewPricing}
@@ -354,12 +354,12 @@ const KeywordLanding = ({ config }: { config: KeywordLandingConfig }) => {
               {config.ctaSub}
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-              <a href={CONTACT_PHONE_HREF}>
+              <BookDemoLink>
                 <Button variant="hero" size="lg">
                   {chrome.ctaButton}
                   <ArrowRight className="w-4 h-4" />
                 </Button>
-              </a>
+              </BookDemoLink>
               <Link to="/compare">
                 <Button variant="heroOutline" size="lg">
                   {chrome.compareButton}

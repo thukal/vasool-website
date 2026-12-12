@@ -23,7 +23,7 @@ import Footer from "@/components/Footer";
 import Navigation from "@/components/Navigation";
 import SEO from "@/components/SEO";
 import { useLangPage } from "@/lib/i18nPage";
-import { CONTACT_PHONE_HREF } from "@/lib/contact";
+import BookDemoLink from "@/components/BookDemoLink";
 
 type CellValue = "yes" | "partial" | "no";
 interface CompareRow {
@@ -527,12 +527,12 @@ const Compare = () => {
             <h2 className="text-2xl sm:text-3xl font-bold text-white mb-3">{c.ctaTitle}</h2>
             <p className="text-white/60 mb-7 max-w-xl mx-auto leading-relaxed">{c.ctaText}</p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-              <a href={CONTACT_PHONE_HREF}>
+              <BookDemoLink>
                 <Button variant="hero" size="lg">
                   {c.ctaBtn}
                   <ArrowRight className="w-4 h-4" />
                 </Button>
-              </a>
+              </BookDemoLink>
               <Link to={isTamil ? "/ta/pricing" : "/pricing"}>
                 <Button variant="heroOutline" size="lg">{c.ctaBtn2}</Button>
               </Link>

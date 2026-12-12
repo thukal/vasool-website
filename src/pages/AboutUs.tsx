@@ -21,9 +21,9 @@ import Navigation from "@/components/Navigation";
 import SEO from "@/components/SEO";
 import {
   CONTACT_EMAIL,
-  CONTACT_PHONE_HREF,
   mailtoHref,
 } from "@/lib/contact";
+import BookDemoLink from "@/components/BookDemoLink";
 
 const values = [
   {
@@ -265,12 +265,12 @@ const AboutUs = () => {
               help digitize your lending operations.
             </p>
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-              <a href={CONTACT_PHONE_HREF}>
+              <BookDemoLink>
                 <Button variant="hero" size="lg" className="w-full sm:w-auto">
                   Book a Demo
                   <ArrowRight className="w-4 h-4 sm:w-5 sm:h-5" />
                 </Button>
-              </a>
+              </BookDemoLink>
               <a
                 href={mailtoHref()}
                 className="text-secondary hover:underline text-sm sm:text-base"

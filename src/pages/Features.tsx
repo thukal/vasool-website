@@ -29,7 +29,7 @@ import Footer from "@/components/Footer";
 import Navigation from "@/components/Navigation";
 import SEO from "@/components/SEO";
 import { useLangPage } from "@/lib/i18nPage";
-import { CONTACT_PHONE_HREF } from "@/lib/contact";
+import BookDemoLink from "@/components/BookDemoLink";
 
 interface FeatureCategory {
   key: string;
@@ -790,12 +790,12 @@ const Features = () => {
             <p className="text-muted-foreground mb-8 max-w-xl mx-auto">
               {c.ctaText}
             </p>
-            <a href={CONTACT_PHONE_HREF}>
+            <BookDemoLink>
               <Button variant="hero" size="lg" className="w-full sm:w-auto">
                 {c.ctaBtn}
                 <ArrowRight className="w-4 h-4 sm:w-5 sm:h-5" />
               </Button>
-            </a>
+            </BookDemoLink>
           </div>
         </div>
       </div>
