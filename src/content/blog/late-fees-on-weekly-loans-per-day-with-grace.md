@@ -46,7 +46,7 @@ If a borrower hands over ₹1,250 and it's all recorded as an instalment, the lo
 
 In Vasool's [weekly collection app](/weekly-collection-app), the late fee is collected separately:
 
-- The loan shows **Late Fee Pending** as its own line, under Total Outstanding.
+- **Total Outstanding** includes the late fee, so you see what the customer owes right now in one figure — but the late fee is tracked as its own amount and never changes the instalment schedule.
 - **Pay Late Fee** records a separate payment, with its own row in the history.
 - You can't collect more late fee than is actually pending.
 - A recorded late fee can't be edited into an instalment. If it was entered wrong, delete it and record it again.
@@ -65,7 +65,8 @@ We went back through every place money is counted. Late fees on weekly loans now
 - The staff's **end-of-day settlement** and the cash they're holding
 - The **Collection Summary**, **Cash Flow** and **bank reconciliation** reports
 - The **Day Book**, as a separate "Weekly Late Fee" line counted as income
-- The customer's **payment history**, marked "Late Fee"
+- The customer's **payment history**, marked "Late Fee", with a separate Late Fee Paid total
+- **Payment receipts** and PDFs, and the customer's own view of their loan
 
 If the agent collects it, it reconciles. And because it goes through the same sync as every other payment, a late fee collected [offline](/features) lands correctly when the phone comes back online.
 
