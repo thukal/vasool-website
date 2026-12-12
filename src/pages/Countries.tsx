@@ -4,7 +4,7 @@ import { Button } from "@/components/ui/button";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 import SEO from "@/components/SEO";
-import { CONTACT_PHONE_HREF } from "@/lib/contact";
+import BookDemoLink from "@/components/BookDemoLink";
 import { COUNTRIES, NOT_A_LICENCE, inSentence } from "@/lib/countries";
 
 /**
@@ -132,12 +132,12 @@ const Countries = () => (
             collected it, by which method, and against which principal.
           </p>
           <div className="flex flex-col sm:flex-row items-start gap-4">
-            <a href={CONTACT_PHONE_HREF}>
+            <BookDemoLink>
               <Button variant="hero" size="lg">
                 Book a Free Demo
                 <ArrowRight className="w-4 h-4" />
               </Button>
-            </a>
+            </BookDemoLink>
             <Link to="/pricing">
               <Button variant="heroOutline" size="lg">
                 View Pricing
@@ -301,12 +301,12 @@ const Countries = () => (
             the setup on a call — including what Vasool does not do yet in your
             market.
           </p>
-          <a href={CONTACT_PHONE_HREF}>
+          <BookDemoLink>
             <Button variant="hero" size="lg">
               Book a Demo
               <ArrowRight className="w-4 h-4" />
             </Button>
-          </a>
+          </BookDemoLink>
         </div>
       </div>
     </section>

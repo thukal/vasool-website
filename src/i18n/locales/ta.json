@@ -11,7 +11,11 @@
   },
   "leadPopup": {
     "title": "எங்களை Contact பண்ணுங்க",
-    "description": "உங்க business பத்தி கொஞ்சம் details தாங்க, நாங்க reach out பண்றோம்."
+    "description": "உங்க business பத்தி கொஞ்சம் details தாங்க, நாங்க reach out பண்றோம்.",
+    "demo": {
+      "title": "Free Demo Book பண்ணுங்க",
+      "description": "கொஞ்சம் details தாங்க, demo-க்கு நாங்க உங்களை call பண்றோம்."
+    }
   },
   "lifetimeOffer": {
     "badge": "Limited-time offer",
