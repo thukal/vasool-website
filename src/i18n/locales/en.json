@@ -132,7 +132,7 @@
       "cards": {
         "mobile": {
           "title": "Mobile App",
-          "desc": "Android app with one-handed UI for daily collections, customer visits, and route navigation."
+          "desc": "Android & iOS app with one-handed UI for daily collections, customer visits, and route navigation."
         },
         "gps": {
           "title": "GPS Tracking",

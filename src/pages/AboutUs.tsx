@@ -75,7 +75,7 @@ const offerings = [
     icon: Smartphone,
     title: "Mobile App for Field Staff",
     description:
-      "Android app with offline support, GPS tracking, biometric login, and real-time sync for daily collections.",
+      "Android & iOS app with offline support, GPS tracking, biometric login, and real-time sync for daily collections.",
   },
   {
     icon: Code2,
