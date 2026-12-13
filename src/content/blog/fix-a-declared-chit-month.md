@@ -1,7 +1,7 @@
 ---
 title: "Wrong Winner or Discount in a Chit Month? Fix It Safely"
-description: One wrong discount in a declared chit month changes every member's due. How to correct a chit fund entry without losing what's already been collected.
-date: 2026-12-12
+description: One wrong discount changes every member's due. How to correct a chit fund entry safely — in chit software set up around how your group really runs.
+date: 2026-12-13
 author: Vasool Team
 tags: [Guides, Chit Funds]
 keywords: chit fund entry correction, edit chit auction, chit fund register mistake, chit fund management app, chit fund software india
@@ -11,7 +11,7 @@ Auction night went well. The month was declared, the winner noted, and members s
 
 In a notebook, that means scratching out a line and recalculating every member's row by hand. In most chit software, it means you can't touch the month at all once it's declared. Either way, a **chit fund entry correction** turns into a long evening.
 
-Here's how to fix a declared month properly — and why some fixes should be refused.
+Here's how to fix a declared month properly, and why some fixes should be refused. It also shows why your chit software should be **set up around the way your group runs**, not the other way round.
 
 ## 1. Why one wrong number spreads across the whole group
 
@@ -66,6 +66,20 @@ Typos in a group's name, or a start date entered wrong, used to be locked in onc
 
 Editing past months is powerful, and that's exactly why it shouldn't be silent. If you use the approval workflow, a staff member's **edit or delete of a declared month waits for the owner's approval** before it takes effect. Who can do what is set in the roles, alongside the rest of your [staff tools](/staff-tools).
 
+## 8. Your chit, your rules
+
+Corrections are only half the story. Most chit mistakes happen because the software assumed a rule the foreman doesn't follow. The commission is a percentage when you charge a flat amount. The last month is fixed when your group auctions it. The winner pays cash when you deduct it from the prize.
+
+Most off-the-shelf chit apps give every foreman the same rules. Vasool is **set up for each company**, so the app follows your group instead of forcing a workaround:
+
+- **Your kind of chit.** Auction, fixed monthly, or kasur-style groups, including a village-style variant.
+- **Your commission.** A flat amount or a percentage, on the auction share or on the full chit value, and now different for one month or one member.
+- **Your last month.** Fixed at the full chit value, or auctioned like any other month.
+- **Your winner rules.** Collect the winner's instalment in cash, or deduct it from the prize. Pay the prize in one go or in parts.
+- **Your controls.** Approvals for staff edits on or off, and staff responsible for particular seats.
+
+Many of these started as one foreman's request. Auctioning the last month, for example, was built because one group passes a discount in the final month too, and the app had no way to enter it. We explain why we work like this in [no two customers run the same app](/blog/no-two-customers-run-the-same-app).
+
 ## A quick checklist for correcting a chit month
 
 1. Check the slip, the auction record or the call — confirm the right winner and discount.
@@ -77,4 +91,4 @@ Editing past months is powerful, and that's exactly why it shouldn't be silent. 
 
 Mistakes in a chit register are normal. What matters is that fixing one doesn't create three more. Change what's owed, keep what's been paid, refuse the corrections that would break the books, and record who made them.
 
-Running auction chits today? Read how we handle the rest of an [agent chit](/blog/agent-chit-fund-management-app), see our [chit fund and lending app](/chit-fund-and-lending-app), or [talk to us about Vasool](/pricing).
+Tell us how your chit groups run — the commission, the last month, the winner's share, the exceptions — and we'll set Vasool up to match, alongside the rest of our [agent chit](/blog/agent-chit-fund-management-app) and [chit fund and lending](/chit-fund-and-lending-app) features. [Talk to us about setting up your chits](/pricing).
