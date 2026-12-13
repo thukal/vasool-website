@@ -101,6 +101,11 @@ export const SOLUTION_GROUPS: SolutionGroup[] = [
         to: "/fd-rd-software",
         blurb: "Fixed and recurring deposits with maturity computed the way you quote it, and RD slots collected like any round.",
       },
+      {
+        label: "Diwali Chit App",
+        to: "/diwali-chit-app",
+        blurb: "Festival savings schemes set up your way: daily or monthly, bonus or gift, called Diwali Chit in your staff's language.",
+      },
     ],
   },
   {

@@ -4,7 +4,7 @@ description: Hundreds of small payments, a bonus and a gift at the end. Run your
 date: 2026-12-13
 author: Vasool Team
 tags: [Guides, Chit Funds]
-keywords: diwali chit, deepavali chit, festival savings scheme, diwali fund scheme, savings chit app
+keywords: diwali chit, diwali chit app, diwali chit scheme, diwali chit software, deepavali chit, deepavali seettu, தீபாவளி சீட்டு, diwali fund scheme, festival savings scheme, savings chit app
 ---
 
 Every year, in shops and lending offices across Tamil Nadu and beyond, someone opens a new notebook for the **Diwali chit**. Customers pay a little every day, week or month. At Diwali, they collect their savings plus a bonus — in cash, a gold coin, sarees, sweets or crackers.
@@ -94,4 +94,4 @@ The best time to open a festival scheme is soon after the last festival, while c
 
 A Diwali chit is one of the simplest products a lender or shop can offer, and one of the easiest to lose track of. Set the scheme once, give each customer their own record, accept payments as they come, handle withdrawals honestly, and close every subscription with a note of what was handed over.
 
-Tell us how your Diwali chit works — the amounts, the bonus, the gift, the exceptions — and we'll set Vasool up to match it, alongside your other [chit fund and lending products](/chit-fund-and-lending-app). [Talk to us about setting up your scheme](/pricing).
+Tell us how your Diwali chit works — the amounts, the bonus, the gift, the exceptions — and we'll set Vasool up to match it. See everything on our [Diwali chit app](/diwali-chit-app) page, alongside your other [chit fund and lending products](/chit-fund-and-lending-app). [Talk to us about setting up your scheme](/pricing).

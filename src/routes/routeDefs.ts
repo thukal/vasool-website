@@ -65,6 +65,7 @@ export const routeDefs: RouteDef[] = [
   // Deposits run the other way to lending — money the customer leaves with
   // the business — so they get their own page rather than a loan-type section.
   { path: "/fd-rd-software", importer: () => import("../pages/solutions/FdRdSoftware") },
+  { path: "/diwali-chit-app", importer: () => import("../pages/solutions/DiwaliChitApp") },
   // Scheduled pickup rounds: the obligation is the visit frequency, not an
   // amount owed, so it is sold on routes and visits rather than collections.
   { path: "/shop-visit-tracking-app", importer: () => import("../pages/solutions/ShopVisitTrackingApp") },
