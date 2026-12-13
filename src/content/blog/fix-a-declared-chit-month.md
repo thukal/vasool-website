@@ -1,7 +1,7 @@
 ---
 title: "Wrong Winner or Discount in a Chit Month? Fix It Safely"
 description: One wrong discount changes every member's due. How to correct a chit fund entry safely — in chit software set up around how your group really runs.
-date: 2026-12-12
+date: 2026-12-13
 author: Vasool Team
 tags: [Guides, Chit Funds]
 keywords: chit fund entry correction, edit chit auction, chit fund register mistake, chit fund management app, chit fund software india
