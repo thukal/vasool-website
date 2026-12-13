@@ -159,6 +159,7 @@ const config: KeywordLandingConfig = {
     },
   ],
   related: [
+    { label: "Diwali Chit App", to: "/diwali-chit-app" },
     { label: "Self-Hosted Loan Software", to: "/self-hosted-loan-software" },
     { label: "White-Label Loan App", to: "/white-label-loan-app" },
     { label: "Loan Collection App", to: "/loan-collection-app" },
