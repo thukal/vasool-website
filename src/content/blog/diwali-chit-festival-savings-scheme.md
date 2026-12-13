@@ -1,7 +1,7 @@
 ---
 title: "Diwali Chit: Run a Festival Savings Scheme Without a Notebook"
 description: Hundreds of small payments, a bonus at the end and a gift to hand over. How to run a Diwali chit or festival savings scheme without losing track of anyone.
-date: 2026-12-12
+date: 2026-12-13
 author: Vasool Team
 tags: [Guides, Chit Funds]
 keywords: diwali chit, deepavali chit, festival savings scheme, diwali fund scheme, savings chit app
@@ -30,6 +30,10 @@ A good scheme is written down before the first rupee is collected. In Vasool's S
 - The **maturity payout**
 
 The payout can be calculated as bonus instalments — for example, 13 monthly payments of ₹1,000 plus a 1.5-month bonus pays out **₹14,500**. Or you can set a fixed maturity amount with a description, like "gold coin + sweet box", for schemes that end in goods.
+
+### Call it what your customers call it
+
+Your customers don't say "savings scheme". They say **Diwali chit** — or **தீபாவளி சீட்டு**. So the app can too: with Diwali Chit branding switched on, the Savings Chit menu, screens and reports are renamed **Diwali Chit** throughout, in whichever language each staff member uses. Your agents see the same name your customers use at the door.
 
 ## 2. Enrol each customer separately
 
