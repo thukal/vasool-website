@@ -85,6 +85,24 @@ Only a single clear match is filled in. If two customers share a name, the agent
 
 We're not at 1.2 seconds end-to-end on every phone yet. That last stretch is in speech-to-text and app updates, and the timing logs tell us exactly where each phone stands.
 
+## Frequently asked questions
+
+### How fast is Vasool's voice entry?
+
+The language model step is down from most of a 6–7 second wait to about 1.15 seconds median. The end-to-end target is 1.2 seconds.
+
+### What made voice entry slow before?
+
+Speech-to-text took about a second, and the language model took most of the rest, partly because every request carried the whole customer roster.
+
+### Did speeding it up reduce accuracy?
+
+No. Each change went live only when it matched the old path's accuracy, 24 out of 24 test sentences.
+
+### Does fast voice entry need the latest app?
+
+Streaming speech-to-text needs the latest Vasool app. Older versions still work, just a little slower.
+
 ---
 
 Speed is a feature field agents can feel without being told about it. Every second removed is a second they're not standing at a door, waiting for a phone. If you want to see what voice entry is like now, [see how voice collection works](/voice-entry-collection-app) — or [talk to us about Vasool](/pricing).

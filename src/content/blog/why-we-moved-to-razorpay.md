@@ -62,6 +62,24 @@ The two gateways also disagree about amount checks on the way back: one rejects 
 - **Do not stub a capability the old provider lacks.** An interface it simply does not implement is a compile-time fact. A stub that returns an error is a runtime surprise.
 - **Have exactly one money-conversion function.** Not two that agree today.
 
+## Frequently asked questions
+
+### How do I pay for Vasool?
+
+Through Razorpay, by UPI, card or netbanking. Charges are raised in Indian rupees.
+
+### Can customers outside India pay for Vasool?
+
+Yes. An international card can pay Vasool's INR invoice through Razorpay; UPI alone had no way for overseas clients to pay.
+
+### Does Vasool support automatic monthly payment?
+
+Yes. With Razorpay's UPI Autopay, a customer authorises a mandate once and is debited each billing cycle.
+
+### Was the payment gateway switch risky for existing payments?
+
+No. Both gateways run side by side, and every transaction records which gateway issued it, so payments in progress settle correctly.
+
 ---
 
 Changing payment rails is rarely about the new gateway being better in the abstract. It was about a ceiling: one rail that a client in another country could not use, and that could never auto-debit anyone. The migration itself is unglamorous plumbing — a seam, a column, and a rule about which question you are asking.

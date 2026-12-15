@@ -55,6 +55,24 @@ Missed collections of this kind never look like missed collections. There is no 
 
 By the time it shows up in a report it looks like a customer problem. It was a scrolling problem a month earlier.
 
+## Frequently asked questions
+
+### Can one customer's dues show on a single card?
+
+Yes. Vasool's Today's Collections can group every product due today for a customer into one card showing the total due.
+
+### When does a grouped card count as collected?
+
+Only when every product on it is paid. In Vasool, a visit where the chit was missed stays visibly open.
+
+### Does grouping change reports or payments?
+
+No. It's only a view in Vasool; payments, reports and the day book are recorded exactly as before.
+
+### Who should turn on grouped collections?
+
+Lenders whose customers hold several products, like a daily loan plus a chit. It's off by default in Vasool.
+
 ---
 
 Field software earns its keep in small places. Not in the dashboard the owner looks at once a day, but in the ten seconds an agent spends at a door deciding whether they are finished there.

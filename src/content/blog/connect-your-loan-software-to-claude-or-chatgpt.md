@@ -73,6 +73,28 @@ Daily and weekly collections and ledger expenses are supported today. Monthly, E
 
 You can see and revoke every connection from the **AI assistant** card in Settings, alongside the connector URL and setup steps.
 
+## Frequently asked questions
+
+### Can I connect Vasool to Claude or ChatGPT?
+
+Yes. Add your company's Vasool MCP connector URL as a custom connector, sign in, and ask about your book in plain language.
+
+### Does the AI assistant copy my loan data?
+
+No. Each question is answered live from your own Vasool server; nothing is exported to the assistant's storage.
+
+### Can the assistant see Aadhaar or PAN numbers?
+
+No. Vasool strips identity-document fields from every answer before it reaches the assistant.
+
+### Can the AI record a collection by itself?
+
+No. It can only prepare a preview. The payment is saved only when you confirm that exact preview.
+
+### Is the AI connector on for every company?
+
+No. It's off by default, and writing collections is a separate switch.
+
 ---
 
 The interesting problem here wasn't talking to a language model. It was arranging things so that the assistant has exactly the authority of the person using it, and not one permission more — and so that the sentence you approved is the sentence that gets written to the book.

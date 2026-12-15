@@ -32,6 +32,22 @@ Your markdown content starts here...
 Only `title` and `description` are strictly required. `date` is strongly
 recommended (it sets the order and the "published on" line).
 
+## FAQ section
+
+End every post with a short FAQ just before the closing `---` wrap-up.
+It is rendered on the page and emitted as FAQPage JSON-LD automatically:
+
+```markdown
+## Frequently asked questions
+
+### Short question, the way people search?
+
+One or two sentences that answer it directly, naming Vasool.
+```
+
+Keep questions specific to the post and answers grounded in it. The full
+rules are in `AGENTS.md` at the repo root.
+
 ## The URL / slug
 
 The file name becomes the slug. Use lowercase words separated by hyphens —

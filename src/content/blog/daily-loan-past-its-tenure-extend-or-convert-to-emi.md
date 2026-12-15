@@ -74,6 +74,24 @@ Whichever you choose, a few habits keep these decisions from becoming arguments 
 
 These choices only matter if your daily book is already tracked day by day. That's what a [daily collection app](/daily-collection-app) is for: you see the loan approaching its last day with a balance, rather than discovering it months later. It works alongside the other [loan types](/loan-types) you run, including EMI.
 
+## Frequently asked questions
+
+### What if a daily loan's tenure ends unpaid?
+
+Extend the tenure with extra days and interest, or convert the balance into an open-ended EMI loan. Vasool offers both from the loan's last day.
+
+### Extend the tenure or convert to EMI?
+
+Extend if the borrower is behind but still paying. Convert to EMI if daily payments have stopped working for them.
+
+### Does a converted EMI loan keep charging interest?
+
+No. Vasool adds a one-time interest % at conversion; after that, each payment simply reduces the balance.
+
+### Is the daily loan history kept after converting?
+
+Yes. Vasool links the two loans and shows the old daily payments on the new EMI loan.
+
 ---
 
 A daily loan that outlives its tenure isn't a failure — it's normal. What matters is that it doesn't drift. Extend it with a new end date, or convert it to an EMI with a fixed amount, and the loan has a clear answer again.

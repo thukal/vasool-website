@@ -80,6 +80,24 @@ But a label is a claim about meaning, and the code underneath had its own claims
 
 That is also why this is a flag and not a rewrite. [No two customers run the same app](/blog/no-two-customers-run-the-same-app): a lender and a distributor want genuinely different arithmetic from the same screen, and the right answer is to let each one have theirs, with the other path left exactly as it was.
 
+## Frequently asked questions
+
+### What is daily debit mode?
+
+A Vasool setting for distributors who supply stock on credit. One amount is owed and paid in any number of collections, with no fixed daily instalment.
+
+### How is a daily debit marked overdue?
+
+Only when the agreed period has ended and money is still owed. Vasool doesn't count it late because an imaginary daily instalment was missed.
+
+### What changes on screen in daily debit mode?
+
+Vasool renames Loan to Debit, removes the per-day amount, and shows a Payment History of real payments instead of an expected schedule.
+
+### How is route progress shown for debits?
+
+In money, not stops. Vasool shows, for example, "₹3,000 of ₹15,000 collected · 20%".
+
 ---
 
 If you supply stock on credit and collect through the week, the schedule in your current software is describing an agreement you never made. [Talk to us about Vasool](/pricing), or see how the [daily collection app](/daily-collection-app) handles a route.

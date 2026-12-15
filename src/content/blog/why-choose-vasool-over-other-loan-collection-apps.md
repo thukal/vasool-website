@@ -69,6 +69,24 @@ Any decent app can show a clean dashboard in a sales call. The one worth paying 
 
 If you're running collections across borders, the same strengths carry over to our [country-specific builds](/countries) — from the Philippines to Nigeria to Sri Lanka.
 
+## Frequently asked questions
+
+### Why choose Vasool over other loan collection apps?
+
+Voice entry in six Indian languages plus English, true offline working, provable visits, data you keep, and support for the loan types Indian lenders actually run.
+
+### Which loan types does Vasool support?
+
+Daily, weekly and monthly finance, interest-only or kandhu vatti, gold and product-backed loans, EMI, chit funds and savings schemes.
+
+### Do I keep my data if I leave Vasool?
+
+Yes. Vasool also offers a self-hosted option, so your data can live on infrastructure you control.
+
+### Does Vasool charge per borrower?
+
+No. Vasool's pricing is published, without per-borrower fees.
+
 ---
 
 You don't have to take our word for it — put both apps in an agent's hands for a week and watch what actually gets recorded. See exactly how Vasool stacks up on the [compare page](/compare), or [talk to us about your book](/pricing).

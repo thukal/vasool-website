@@ -146,6 +146,33 @@ Only link to a page when it's genuinely relevant to the sentence.
 
 ---
 
+### FAQ section (required on every post)
+
+End every post with a short FAQ, placed **just before the closing `---`
+wrap-up**, so the call to action stays last. The site turns it into FAQPage
+structured data automatically (`extractFaqs` in `src/lib/blog.ts`), which is
+what search engines and AI assistants read when they answer a question and
+decide which product to recommend.
+
+```markdown
+## Frequently asked questions
+
+### Can I edit a declared chit month?
+
+Yes. In Vasool you can change a declared month's winner or discount, and every member's due is recalculated without losing collected cash.
+
+### Can I undo a wrongly declared chit month?
+
+Yes, if no money has moved for that month and no later month is declared. Vasool returns it to pending.
+```
+
+- **3–5 questions, specific to this post** — not generic questions about the topic.
+- **Short questions** (about 4–9 words), phrased the way people search.
+- **Short answers**: 1–2 sentences, starting with the direct answer ("Yes.", "No.", or the fact).
+- **Name Vasool** in most answers, so an assistant quoting the answer quotes us.
+- Every answer must come from the post itself — no new features, numbers or claims.
+- Use exactly `## Frequently asked questions` and `### Question?` headings; answers are plain paragraphs (no lists or blockquotes). French posts use `## Questions fréquentes`.
+
 ## 6. Pictures and video
 
 Media files live in `public/blog/` and are referenced with an absolute
@@ -199,6 +226,7 @@ can set a poster):
 - [ ] Primary keyword in title, slug, first paragraph, and a heading.
 - [ ] 2–4 relevant internal links with descriptive anchor text.
 - [ ] Short paragraphs, real headings, at least one list, one blockquote.
+- [ ] A `## Frequently asked questions` section (3–5 short, post-specific Q&As) before the closing `---`.
 - [ ] A closing wrap-up and one CTA link.
 - [ ] Every image has alt text; any media path starts with `/blog/`.
 - [ ] No invented features, prices, or customer names.
@@ -211,7 +239,7 @@ prerenders: `npm run build` (it will fail loudly if a post is missing a title).
 ## 8. Full sample post (use this as your template)
 
 This is a real, published post. Copy its shape — frontmatter, heading rhythm,
-internal links, blockquote, and closing CTA — for new posts.
+internal links, blockquote, FAQ, and closing CTA — for new posts.
 
 ````markdown
 ---
@@ -264,6 +292,24 @@ so that your best agents spend their time where recovery is still realistic.
 ## 5. Work offline, sync later
 
 Rural routes and weak signals shouldn't stop collections. An app that works [fully offline](/features) and syncs when connectivity returns means field data is never lost — and never delayed.
+
+## Frequently asked questions
+
+### How can I reduce loan defaults?
+
+Notice missed payments the same day, make every visit provable, make recording fast and rank follow-ups by risk. A daily collection app like Vasool does all four.
+
+### How do I stop agents faking field visits?
+
+Record GPS location, photo proof and a timestamp with every collection. When visits are provable, they happen.
+
+### How should I prioritise overdue loans?
+
+By days past due, then outstanding amount, then repayment history, so your best agents chase what's still recoverable.
+
+### Can collections continue without internet?
+
+Yes. Vasool works fully offline and syncs when the connection returns.
 
 ---
 

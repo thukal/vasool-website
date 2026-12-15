@@ -67,6 +67,24 @@ One thing worth stating plainly, because it decides what your records must show:
 
 A credit-only institution that starts holding client money has changed what it is, regardless of what its system labels the balance. No software setting resolves that, and no vendor should imply otherwise. Confirm your category, and what it permits, with Zimbabwean counsel before you build an operation around either.
 
+## Frequently asked questions
+
+### How should lenders handle USD and ZiG loans?
+
+Keep each loan in its own currency for its whole life, reconcile cash per currency, and make any combined total an explicit, dated conversion.
+
+### Why not convert ZiG loans to USD for reporting?
+
+The balance would move without any repayment, borrowers couldn't check it, and the original figures would be lost.
+
+### What should a mobile money repayment record include?
+
+The amount, date and collector, plus the channel such as EcoCash, the transaction reference, and the account it landed in.
+
+### Can a credit-only microfinance institution hold client savings?
+
+Not without changing what it is. Zimbabwe separates credit-only from deposit-taking institutions; no software setting changes that.
+
 ---
 
 Dual currency is not a formatting problem. It is a question about what your records are for. A book that converts silently is optimised for looking tidy on a dashboard; a book that keeps currencies apart is optimised for being defensible to a borrower, an auditor and yourself.

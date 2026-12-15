@@ -39,6 +39,24 @@ Once you go looking, the pattern is everywhere a running total exists. Anything 
 
 The test is quick. For each such column, ask whether you could reconstruct the events that produced it from anything else in the database. If the answer is no, you do not have an audit trail for that number — you have a figure that is correct and unaccountable, which in a business built on proof is a strange thing to settle for.
 
+## Frequently asked questions
+
+### Why can't I see when a charge was added?
+
+Because the software only kept a running balance. A balance shows what's owed now, not when, why or who paid what.
+
+### How does Vasool record extra charges like visiting fees?
+
+As a ledger. Every charge added and every payment against it is a separate entry, with its own date and notes.
+
+### Can I backdate an extra charge?
+
+Yes. In Vasool the owner picks the event date, so a charge added on Thursday for a Monday visit reads as Monday.
+
+### What happens if a payment against a charge is deleted?
+
+Vasool removes the matching ledger entry too, so the history never shows a payment that was reversed.
+
 ---
 
 The ledger pattern is not new, and we already use it elsewhere — [gold loans](/gold-loan-software) have run on an append-only ledger from the start, with balances recomputed from entries rather than stored alongside them. The interesting question is never whether to use it. It is noticing the places you quietly did not.

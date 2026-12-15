@@ -89,6 +89,24 @@ Many of these started as one foreman's request. Auctioning the last month, for e
 3. If the app refuses, read the reason and fix the payment it points to first.
 4. Tell members whose due changed — a WhatsApp reminder with the new amount saves an argument at the door.
 
+## Frequently asked questions
+
+### Can I edit a declared chit month?
+
+Yes. In Vasool you can change a declared month's winner or discount, and every member's due is recalculated without losing collected cash.
+
+### What happens to members who already paid?
+
+Their payments stay as they are; only what they owe changes. Vasool lists the affected paid members and asks you to confirm first.
+
+### Can I undo a wrongly declared chit month?
+
+Yes, if no money has moved for that month and no later month is declared. Vasool returns it to pending.
+
+### Who changed the chit month?
+
+Vasool's audit log records who made each edit and the values before it.
+
 ---
 
 Mistakes in a chit register are normal. What matters is that fixing one doesn't create three more. Change what's owed, keep what's been paid, refuse the corrections that would break the books, and record who made them.

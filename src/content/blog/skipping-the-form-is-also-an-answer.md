@@ -57,6 +57,24 @@ When a borrower says *"call me back after two days"*, that goes into a free-text
 
 So today the system audits the **call** and not the **promise**. That is a smaller gap than it sounds — the table, the prompt, the permissions and the voice entry point all exist, and what is missing is a date column and a filter — but it is a gap, and we would rather name it than let a reader assume a follow-up queue exists.
 
+## Frequently asked questions
+
+### Can a collection app track agents' calls?
+
+It can't hear the call, but it can ask. After each call Vasool asks for the outcome: attended, not attended, switched off or skipped.
+
+### Why record a skipped call outcome?
+
+If closing the form left no trace, the log would only show calls people felt like recording. In Vasool, the tap on Call is the record.
+
+### Are calls from every screen logged?
+
+Yes. Every call button in Vasool uses the same helper, so every call is logged with the screen it started from.
+
+### Are voice-dialled calls audited too?
+
+Yes. Say "Call Sudhakar Salem" and Vasool opens the dialer, then asks for the outcome like any other call.
+
 ---
 
 The general shape, for anyone building something similar: when you cannot observe an event directly, the next best thing is to record every attempt to perform it, and make declining to describe the outcome one of the outcomes. An audit trail with a free exit is not an audit trail. It is a suggestion.

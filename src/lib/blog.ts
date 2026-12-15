@@ -13,11 +13,21 @@
 //   ---
 //   Markdown body starts here...
 //
+// FAQs: end the post with a `## Frequently asked questions` section whose
+// questions are `### Question?` headings followed by the answer. The section
+// renders as normal markdown and is also emitted as FAQPage JSON-LD (see
+// extractFaqs). It ends at the next `## ` heading, a `---` rule, or EOF.
+//
 // The raw markdown is inlined at build time via import.meta.glob({eager,raw}),
 // so it works in both the client bundle and the SSR/prerender bundle without
 // any runtime fetch — which is what keeps every post statically prerendered.
 
 const WORDS_PER_MINUTE = 200;
+
+export interface BlogFAQ {
+  question: string;
+  answer: string;
+}
 
 export interface BlogPost {
   slug: string;
@@ -32,6 +42,8 @@ export interface BlogPost {
   /** Raw markdown body (frontmatter stripped). Rendered to HTML by the page. */
   body: string;
   readingMinutes: number;
+  /** Q&A pairs from the post's FAQ section, for FAQPage structured data. */
+  faqs: BlogFAQ[];
 }
 
 /** Minimal frontmatter parser — a small, dependency-free YAML subset. */
@@ -62,6 +74,52 @@ function parseFrontmatter(raw: string): { data: Record<string, unknown>; body: s
 
 function unquote(s: string): string {
   return s.replace(/^['"]|['"]$/g, "");
+}
+
+const FAQ_HEADING = /^##\s+(frequently asked questions|faqs?|questions fréquentes)\s*$/i;
+
+/** Markdown → plain text for structured data (links keep their text). */
+function toPlainText(markdown: string): string {
+  return markdown
+    .replace(/\[([^\]]*)\]\([^)]*\)/g, "$1")
+    .replace(/^\s*(?:[-*]|\d+\.)\s+/gm, "")
+    .replace(/[*_`]/g, "")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+/**
+ * Pull Q&A pairs out of the `## Frequently asked questions` section.
+ * Each `### ` heading is a question; everything up to the next `### ` is
+ * its answer. The section stops at the next `## ` heading or a `---` rule.
+ */
+export function extractFaqs(body: string): BlogFAQ[] {
+  const lines = body.split(/\r?\n/);
+  const start = lines.findIndex((l) => FAQ_HEADING.test(l.trim()));
+  if (start === -1) return [];
+
+  const faqs: BlogFAQ[] = [];
+  let question: string | null = null;
+  let answer: string[] = [];
+  const flush = () => {
+    if (!question) return;
+    const a = toPlainText(answer.join("\n"));
+    if (a) faqs.push({ question: toPlainText(question), answer: a });
+  };
+
+  for (const line of lines.slice(start + 1)) {
+    if (/^##\s/.test(line) || /^-{3,}\s*$/.test(line.trim())) break;
+    const m = /^###\s+(.+)$/.exec(line);
+    if (m) {
+      flush();
+      question = m[1];
+      answer = [];
+    } else if (question) {
+      answer.push(line);
+    }
+  }
+  flush();
+  return faqs;
 }
 
 /** Rough word count of the markdown body, ignoring syntax noise. */
@@ -101,6 +159,7 @@ export const posts: BlogPost[] = Object.entries(files)
       cover: data.cover ? String(data.cover) : undefined,
       body,
       readingMinutes: Math.max(1, Math.round(countWords(body) / WORDS_PER_MINUTE)),
+      faqs: extractFaqs(body),
     };
   })
   // Newest first.

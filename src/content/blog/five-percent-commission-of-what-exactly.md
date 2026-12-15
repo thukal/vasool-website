@@ -42,6 +42,20 @@ When a form does not ask something the business cares about, that question does 
 
 A commission field that accepts "5%" and nothing else looks simpler. It is simpler for exactly as long as everyone using it happens to mean the same thing by it.
 
+## Frequently asked questions
+
+### Is chit commission on the chit value or the winning amount?
+
+It depends on the group. On a ₹1,00,000 chit auctioned at ₹85,000, 5% is ₹5,000 of the chit value but ₹4,250 of the winning amount.
+
+### Does Vasool ask which basis the commission uses?
+
+Yes. When the commission is a percentage, Vasool's Create Chit form asks whether it applies to the chit value or the winning amount.
+
+### Does this change commission on my running chit groups?
+
+No. Vasool leaves existing groups as they were, because changing commission mid-tenure would renegotiate a live agreement.
+
 ---
 
 More on how chits and lending run side by side on the [chit fund and lending app](/chit-fund-and-lending-app) page, and there's a longer piece on [running an agent chit group](/blog/agent-chit-fund-management-app) without a register.

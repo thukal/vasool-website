@@ -43,6 +43,20 @@ That class of bug is hard to catch in review because the happy path looks perfec
 
 It took an owner looking at a real settlement on a real screen to see it. Which is the more general lesson: the person who runs the business is not a source of feature requests to be triaged. On questions about what a transaction *means*, they are the specification.
 
+## Frequently asked questions
+
+### Does returning a seized vehicle close the loan?
+
+No. Settling the overdue amount gets the vehicle back, but the remaining instalments are still owed. Vasool keeps the loan active.
+
+### How is a vehicle return settlement applied?
+
+As payment, earliest instalment first. Vasool marks whole overdue instalments paid and writes one payment row per instalment.
+
+### Do late fees restart after the vehicle is returned?
+
+Yes. Vasool freezes late-fee accrual while the vehicle is seized and lifts the freeze when it goes back to the borrower.
+
 ---
 
 If you finance vehicles, the [vehicle finance pages](/vehicle-finance-software) cover the rest of the lifecycle, and the earlier post on [what a seizure does to a loan](/blog/seizing-a-vehicle-is-not-closing-the-loan) covers the half before this one.

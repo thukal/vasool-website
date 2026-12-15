@@ -83,6 +83,24 @@ No surprises at the door, and no arguments about where a number came from.
 
 The per-day late fee is set per loan when you create it, in a Charges Configuration section: a per-day amount and the grace days. Loans without it behave exactly as before. It can be switched on for your company on request, and it sits alongside the [other loan types](/loan-types) you already run.
 
+## Frequently asked questions
+
+### How is a weekly loan late fee calculated?
+
+Per-day amount × (days overdue − grace days), for each unpaid week. At ₹50 a day with 2 grace days, 7 days late means ₹250.
+
+### Why charge late fees per day, not flat?
+
+A per-day fee grows with the delay, so a borrower one day late pays less than one a month late. A flat fine treats both the same.
+
+### Does Vasool mix the late fee into the principal?
+
+No. Vasool collects the late fee as a separate payment, so the instalment schedule stays clean.
+
+### Do late fees show in daily cash reports?
+
+Yes. In Vasool, weekly late fees count in Collected Today, staff settlement, the Day Book, Cash Flow and bank reconciliation.
+
 ---
 
 A good late fee is predictable, fair to the borrower who's one day late, and impossible to confuse with the loan itself. Per day, with grace, recorded separately and counted everywhere — that's the whole rule.

@@ -167,6 +167,24 @@ We let SigNoz's own tooling own that entire stack, in its own directory, provisi
 
 The reason for the separation is a rule we'd apply anywhere: **the monitoring stack must not be able to break the thing it monitors.** Provisioning is best-effort and wrapped so a failure logs a warning and never blocks a tenant deploy. If observability goes down, lending keeps working. The inverse — a ClickHouse migration taking 24 lenders offline on a collection morning — is not a trade anyone would accept.
 
+## Frequently asked questions
+
+### How does Vasool monitor many tenants with one stack?
+
+Every span and log carries a tenant.id attribute, so one shared SigNoz serves all tenants with per-tenant and fleet dashboards.
+
+### Why doesn't the mobile app send telemetry to the collector directly?
+
+Client-set attributes are claims. Vasool's app sends telemetry through its own tenant backend, which stamps identity from the verified login.
+
+### How are failures captured when the phone is offline?
+
+Vasool's app re-buffers spans that fail to send and ships them on reconnect, with gate spans that explain the offline write path.
+
+### Does Vasool send customer data to its monitoring stack?
+
+No. Request bodies are redacted by a deny-list before export, uploads are skipped, and tokens are never logged.
+
 ---
 
 None of this is exotic. It's four habits: make identity a property of the emitter rather than a claim by the client, keep traces and logs in one correlated place, instrument decisions and not just durations, and make sure the telemetry can't take production with it.

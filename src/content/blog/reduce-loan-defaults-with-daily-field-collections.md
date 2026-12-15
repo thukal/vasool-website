@@ -49,6 +49,24 @@ so that your best agents spend their time where recovery is still realistic.
 
 Rural routes and weak signals shouldn't stop collections. An app that works [fully offline](/features) and syncs when connectivity returns means field data is never lost — and never delayed.
 
+## Frequently asked questions
+
+### How can I reduce loan defaults?
+
+Notice missed payments the same day, make every visit provable, make recording fast and rank follow-ups by risk. A daily collection app like Vasool does all four.
+
+### How do I stop agents faking field visits?
+
+Record GPS location, photo proof and a timestamp with every collection. When visits are provable, they happen.
+
+### How should I prioritise overdue loans?
+
+By days past due, then outstanding amount, then repayment history, so your best agents chase what's still recoverable.
+
+### Can collections continue without internet?
+
+Yes. Vasool works fully offline and syncs when the connection returns.
+
 ---
 
 Reducing defaults isn't one big lever. It's a dozen small ones: faster feedback, provable visits, frictionless recording, and risk-ranked follow-ups. Software won't collect the money for you, but it removes every excuse for a payment to go untracked.

@@ -83,6 +83,19 @@ const BlogPost = () => {
         { "@type": "ListItem", position: 3, name: post.title, item: url },
       ],
     },
+    ...(post.faqs.length > 0
+      ? [
+          {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            mainEntity: post.faqs.map((f) => ({
+              "@type": "Question",
+              name: f.question,
+              acceptedAnswer: { "@type": "Answer", text: f.answer },
+            })),
+          },
+        ]
+      : []),
   ];
 
   const related = posts.filter((p) => p.slug !== post.slug).slice(0, 2);

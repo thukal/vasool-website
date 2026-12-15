@@ -55,6 +55,24 @@ It is that the decision was made at the bottom of the stack — one database per
 
 Which is the honest answer to "can you customise it for us": **we probably already have.** Somebody has likely turned on roughly the combination you need, and if they have not, it is a configuration conversation rather than a development project.
 
+## Frequently asked questions
+
+### How customisable is Vasool?
+
+Vasool has 142 feature switches, and nearly nine in ten businesses on it run a combination no other business shares.
+
+### Does Vasool build a custom version for each customer?
+
+No. Every option is a switch in one shared codebase, not a separate build, so every business gets the same updates and fixes.
+
+### Can a rental business use Vasool without loan screens?
+
+Yes. A rental business can run Vasool with the loan vocabulary replaced throughout.
+
+### Does each business get its own database?
+
+Yes. Every business on Vasool runs on its own database, with its own name, logo and subdomain, optionally on its own server.
+
 ---
 
 If your business does not fit the shape of the software you have been shown, that is worth a conversation — [talk to us](/pricing), or see the [comparison](/compare) with the alternatives.

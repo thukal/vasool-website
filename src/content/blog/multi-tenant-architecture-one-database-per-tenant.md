@@ -96,6 +96,24 @@ Database-per-tenant earns its cost under a specific set of conditions: a **modes
 
 For a lending platform, being able to answer that question with "in its own database, and nobody's" is worth every migration we run five times.
 
+## Frequently asked questions
+
+### Does Vasool share a database between lenders?
+
+No. Every Vasool tenant runs in its own container with its own PostgreSQL database.
+
+### Why use one database per tenant?
+
+A missed filter in a shared table leaks one lender's borrowers to another. With separate databases, the same bug is just an error.
+
+### What does database-per-tenant cost?
+
+Migrations run once per tenant, connection pools multiply, and onboarding means provisioning a database rather than adding a row.
+
+### When is shared-table multi-tenancy better?
+
+For products with very many small tenants, such as consumer apps. Database-per-tenant suits fewer, high-value tenants with sensitive data.
+
 ---
 
 If data ownership is the question you're stuck on, we take it seriously enough to let you host the whole thing yourself. See [self-hosted Vasool](/self-hosted-loan-software), our [security posture](/security), or [talk to us](/pricing).

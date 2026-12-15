@@ -86,6 +86,28 @@ Most foremen don't only run chits. The same people borrow on daily and weekly lo
 
 Fixed prize chits are a separate chit type, so you can run them next to auction-based chits without mixing the two. Ask us and we'll switch it on for your company.
 
+## Frequently asked questions
+
+### What is a fixed prize chit?
+
+A chit with no auction: the same prize is paid every month to a member picked by draw. It's also known as Veettu Kuri or a dividend chit.
+
+### Why do past winners pay more?
+
+They had the use of the prize money early, so they pay a higher instalment for the rest of the scheme. Members still waiting pay less.
+
+### Can the winner's share be deducted from the prize?
+
+Yes. Vasool's Deduct winner's share toggle settles the winner's instalment and reduces the payable prize by the same amount.
+
+### Can the prize be paid in parts?
+
+Yes. Vasool records the prize as one or more payments and won't let the total exceed the prize.
+
+### Does Vasool support Veettu Kuri?
+
+Yes. Fixed prize chit is a separate chit type in Vasool, switched on for your company on request.
+
 ---
 
 A fixed prize chit is simple to explain and fiddly to run. The scheme never changes, but **who pays what** changes every month, and the prize rarely leaves in one piece. Get those two things right and the rest is just collection.

@@ -87,6 +87,24 @@ What we find satisfying about this is that it's the **second** feature in Vasool
 
 Two features, two very different user problems — one mechanism, and no second write path in either. Both are stored as *"a request that hasn't happened yet"*, and both materialise by simply letting it happen.
 
+## Frequently asked questions
+
+### How does Vasool's maker-checker approval work?
+
+Staff submit as usual; the request is parked. When a manager approves, Vasool replays the original request through the same code path.
+
+### Why not use a pending-loans table?
+
+A mirror table must be maintained forever and its copy step skips validation, permissions and audit. Replaying the request avoids both.
+
+### Can staff approve their own requests?
+
+No. In Vasool nobody approves their own request. Admins skip approval on their own actions and can approve anything.
+
+### Is approval switched on for everyone?
+
+No. It's off by default, and even when on, nothing changes until a role is opted into approval for a specific action.
+
 ---
 
 If you're building maker-checker into a system that already has a working API, the shortest path is usually not a new schema. It's finding a way to press pause on the request you already handle correctly.

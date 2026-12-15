@@ -55,6 +55,24 @@ This is narrower and, during a migration, more useful: a place to record what yo
 
 Like everything else, it's off by default. [No two customers run the same app](/blog/no-two-customers-run-the-same-app) — a business that started on Vasool has no register to reconcile with, and shouldn't be shown a field for one.
 
+## Frequently asked questions
+
+### Can I keep my notebook customer numbers in the app?
+
+Yes. Vasool's Notebook Serial No. field stores your own number, like A-123, beside the system ID, and you can search by either.
+
+### Why keep register numbers after moving to software?
+
+You run the register and the app side by side for weeks. Matching numbers make it possible to check one against the other.
+
+### Which products support the notebook serial number?
+
+In Vasool, every product: all loan types, Agent Chit, Kulukkal, Fixed Amount, FD and RD, rental, box collection and gold sale.
+
+### Does it replace Vasool's own IDs?
+
+No. Vasool still generates unique IDs for receipts and statements; your number sits beside them.
+
 ---
 
 If you're sitting on years of records in a register and the migration is what's stopping you, this is the part that makes the overlap survivable. [Talk to us about moving your book across](/pricing).

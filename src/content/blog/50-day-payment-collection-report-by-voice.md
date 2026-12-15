@@ -70,6 +70,24 @@ Speech recognition mishears numbers, so the look-back window is bounded. No peri
 
 The report also respects who's asking. A staff member sees their own customers; an owner sees the book. Same sentence, correctly scoped answer — the same rule that governs the rest of [the field tools](/staff-tools).
 
+## Frequently asked questions
+
+### Can I get a payment report by voice?
+
+Yes. Say "who paid how much in the last 50 days" in Vasool and the payment collection report opens already filtered.
+
+### Which languages does the voice report understand?
+
+Tamil, Telugu, Kannada, Malayalam, Hindi and English, in native script, romanised or mixed.
+
+### What does "Paid only" show?
+
+Only loans that received money in the period, biggest payer first, with totals for just those rows.
+
+### Do the PDF and Excel match the screen?
+
+Yes. Vasool filters and sorts on the server, so the screen, PDF and Excel show the same rows and totals.
+
 ---
 
 Reports don't get used because they're missing. They get used less than they should because getting to one takes six taps and two date pickers, and the owner who wanted the number has already gone back to the day's work. Removing those taps is the whole point: ask the question out loud, read the answer, share the PDF.

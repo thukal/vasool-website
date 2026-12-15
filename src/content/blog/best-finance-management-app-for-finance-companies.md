@@ -70,6 +70,24 @@ Every finance has awkward cases, and this is where thin software gives up:
 
 If the demo only shows the happy path, ask for these specifically.
 
+## Frequently asked questions
+
+### What is the best finance management app for a finance company?
+
+One built for loan collection, not personal budgeting or accounting. Vasool runs daily, weekly, monthly, EMI, gold and rental books in one place.
+
+### Can a collection app replace my accounting software?
+
+No. Keep accounting software for the books. A collection app like Vasool tracks where your money is and who holds it.
+
+### What should a finance company app work without?
+
+Internet. Vasool works offline and syncs later, so field entries aren't written down and typed up at night.
+
+### How do I prove what happened to a loan?
+
+With an audit trail you can't edit and approval on risky entries. Vasool records both.
+
 ## What we would do
 
 Keep your accounting software for the books. Choose a collection system for the loan book, and judge it on the six questions above rather than on a feature list.

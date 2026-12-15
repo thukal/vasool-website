@@ -95,6 +95,24 @@ Four reports, four different questions:
 
 None of them substitutes for the others, and the last two are the ones vehicle financiers most often run without.
 
+## Frequently asked questions
+
+### Are vehicle finance collections the same as profit?
+
+No. Between collected and earned sit charges, waivers, repossessions and recovery costs. Vasool reports each separately.
+
+### Where does vehicle finance profit come from?
+
+Not only interest. Vasool's Profit & Loss Ledger shows origination charges in their own columns, which can rival interest income.
+
+### How should early discounts and late fines be recorded?
+
+As their own amounts at closure. Vasool records Early Discount and Late Fine separately instead of silently adjusting the balance.
+
+### Is a seized vehicle sale a collection?
+
+No. Vasool never posts a repossession sale as a collection; it goes to a separate Recovery P&L.
+
 ---
 
 Collections tell you whether your field team is working. They do not tell you whether your business is profitable. The gap between those two numbers is where charges, waivers and repossessions live — and in vehicle finance that gap is rarely small.

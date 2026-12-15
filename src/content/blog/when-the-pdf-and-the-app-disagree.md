@@ -47,6 +47,20 @@ The cheapest defence is not more tests. It is making the surfaces share the comp
 
 > If two code paths both answer "how much has this borrower paid", one of them is going to be wrong on a Tuesday.
 
+## Frequently asked questions
+
+### Why does my loan PDF show a different total from the app?
+
+Usually because the two calculate "amount paid" differently, for example one counting a late-fee-only payment as cash received and the other not.
+
+### Are late-fee payments counted as instalment payments?
+
+No. In Vasool a payment that is entirely late fee doesn't advance the instalments, and both the app and the PDF now treat it that way.
+
+### How does Vasool stop the app and PDF disagreeing?
+
+Both now use the same figure calculated once by the server, instead of working it out separately.
+
 ---
 
 It took an owner holding a phone next to a printout to catch this. Reconciliation bugs do not announce themselves — both numbers look plausible in isolation, and you only see the problem when the two views are in the same field of view. That is a good argument for putting them there deliberately, rather than waiting for a customer to do it for you.
