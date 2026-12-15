@@ -34,6 +34,8 @@ When you save, the app recalculates every member's due, the winner's commission 
 
 In the example above, the eight members who paid ₹8,500 now show **₹500 still due**. Nobody's payment disappears, nobody is asked to pay twice, and you can collect the difference on the next visit.
 
+But a member who thought they were fully paid shouldn't find out they owe ₹500 by surprise. So when an edit would change the due or status of members who **have already paid**, the app stops and **lists exactly who is affected** before saving. You save only after you've seen the list. That catches the most common mistake of all: editing the wrong month, or entering next month's prize into this one.
+
 > A correction should change what is owed — never what was paid. Cash that's already in your hand stays exactly where it is.
 
 ## 3. When the app says no — and why that's a good thing
@@ -64,7 +66,7 @@ Typos in a group's name, or a start date entered wrong, used to be locked in onc
 
 ## 7. Keep corrections accountable
 
-Editing past months is powerful, and that's exactly why it shouldn't be silent. If you use the approval workflow, a staff member's **edit or delete of a declared month waits for the owner's approval** before it takes effect. Who can do what is set in the roles, alongside the rest of your [staff tools](/staff-tools).
+Editing past months is powerful, and that's exactly why it shouldn't be silent. Every edit is recorded in the **audit log with who made it and what the values were before**, so "who changed November?" always has an answer. If you use the approval workflow, a staff member's **edit or delete of a declared month waits for the owner's approval** before it takes effect. Who can do what is set in the roles, alongside the rest of your [staff tools](/staff-tools).
 
 ## 8. Your chit, your rules
 
