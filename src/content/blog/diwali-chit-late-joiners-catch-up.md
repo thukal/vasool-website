@@ -49,6 +49,13 @@ When they pay:
 
 The customer's real join date is kept separately, and shown wherever their enrolment date appears. You always know who joined in week one and who joined in week six.
 
+Here's the whole flow in 15 seconds — setting the calendar, enrolling a late joiner, and the catch-up clearing the missed weeks:
+
+<figure>
+  <video src="/blog/diwali-late-joiners-demo.mp4" poster="/blog/diwali-late-joiners-demo-poster.png" controls muted playsinline preload="none" aria-label="Demo: a Diwali chit scheme set to the same dates for all customers, a late joiner enrolled with a ₹500 catch-up, and five missed weeks marked paid oldest first" style="max-width: 360px; margin-inline: auto; display: block; border-radius: 16px;"></video>
+  <figcaption>A late joiner in a one-calendar Diwali chit: catch-up shown before joining, then cleared oldest week first.</figcaption>
+</figure>
+
 > A late joiner isn't a late payer. The app should know the difference, so your customer never gets a late fee for weeks before they joined.
 
 ## 3. Everyone matures together
