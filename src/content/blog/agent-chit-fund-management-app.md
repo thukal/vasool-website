@@ -88,6 +88,28 @@ Two systems means reconciling cash twice and maintaining each customer in two pl
 
 The agent chit is not an Indian invention, only an Indian name. A **chama** in Kenya, an **arisan** in Indonesia, a **susu** in West Africa and a **tanda** in Latin America are the same instrument with the same problem: a coordinator, a fixed cycle, and members who need reminding and finding. Vasool runs in [every country we support](/countries), with voice entry in the languages officers speak on those routes.
 
+## Frequently asked questions
+
+### What is an agent chit?
+
+A chit fund run by a person, the foreman, rather than a company. The foreman forms the group, collects door to door and runs the monthly auction.
+
+### What is the best app for managing an agent chit?
+
+One that reminds members, saves their locations and tracks cycles and commission. Vasool's Agent Chit does all three, alongside your loans.
+
+### Can Vasool send chit reminders on WhatsApp?
+
+Yes. Vasool sends per-collection WhatsApp reminders through your own provider account, and members who already paid aren't chased.
+
+### How is foreman commission calculated?
+
+In Vasool, as a flat amount per member or a percentage of the contribution, with late fees applied automatically.
+
+### Can I run chits and loans in one app?
+
+Yes. In Vasool a member can hold a chit and a loan, and one agent collects both on the same route.
+
 ---
 
 An agent chit is built on trust, and trust is easiest to keep when nothing depends on one person's memory. Save the member, save the location, and let the reminders go out on their own.

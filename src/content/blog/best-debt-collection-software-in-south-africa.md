@@ -106,17 +106,25 @@ If your workflow is built around legal process or bureau submission, another too
 
 ## Frequently asked questions
 
-**What is debt collection software?**
+### What is debt collection software?
+
 Software that helps a business track overdue accounts, record contact and payments, and manage recovery.
 
-**Is there free debt collection software in South Africa?**
-Yes, and for a very small book it can be enough. What free options usually lack is an allocation record you can defend, an audit trail of who changed a balance, and role-based access to consumer data. Those matter most when an account is disputed.
+### What is the best debt collection software for South African credit providers?
 
-**Do I need software that integrates with DebiCheck?**
-Only if you need it to *originate* collections. If your bank or payment provider handles the instruction, software that records and reconciles the payments may be all you need. Confirm what each tool does before buying.
+One that explains every balance through payment allocation, ages arrears automatically and tracks promises to pay. Vasool is built for credit providers collecting their own book.
 
-**Will the software make my business NCA- or POPIA-compliant?**
-No software can. It can hold the records and control access so that compliant practice is easy to demonstrate. The obligations themselves stay with you — check them with your own counsel.
+### Is there free debt collection software in South Africa?
+
+Yes, and it can suit a very small book. Free tools usually lack defensible allocation records, an audit trail and role-based access.
+
+### Do I need software that integrates with DebiCheck?
+
+Only to originate collections. Vasool records and reconciles debit-order payments once they land; it doesn't originate them.
+
+### Will software make my business NCA- or POPIA-compliant?
+
+No software can. It holds the records and controls access; the obligations stay with you, so check them with your own counsel.
 
 ## Choosing well in 2026
 

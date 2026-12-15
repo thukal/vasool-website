@@ -80,6 +80,24 @@ None of this makes an operation lawful. What you are permitted to collect, from 
 
 Software's job is narrower and still worth doing: record the entry where it happens, attribute it to a person, keep the two obligations apart, and close the round the same day. Then the nature of your operation is **visible in the records** rather than asserted afterwards.
 
+## Frequently asked questions
+
+### How do I stop losing money on a susu round?
+
+Record each contribution at the stall, keep savings and loan repayments apart, and close each collector's round every evening against an expected figure.
+
+### Why keep susu savings and loans separate?
+
+They're opposite obligations: a contribution is money you owe the client, a repayment is money they owe you. Mixed totals hide both.
+
+### Should every susu entry need approval?
+
+No. Contributions should post immediately; only hand-adjusted balances, field sign-ups and reschedules should wait for an approver.
+
+### Does a susu app need internet?
+
+It shouldn't. Markets lose signal, so entries must save on the phone and sync later.
+
 ---
 
 The card is not the problem because it is paper. It is the problem because it is the only copy, written by one party, checkable by nobody. Fix that and most susu disputes stop existing.

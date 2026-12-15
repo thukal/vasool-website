@@ -73,6 +73,24 @@ Votre agrément, vos fonds propres, votre gouvernance, votre tarification, votre
 
 Ce qu'un logiciel peut faire est plus étroit et reste décisif : enregistrer l'écriture là où elle se produit, la rattacher à une personne, tenir l'épargne séparée du crédit, et arrêter la tournée le jour même. Vos ratios cessent alors d'être des estimations et deviennent des mesures.
 
+## Questions fréquentes
+
+### Pourquoi la saisie terrain compte-t-elle pour les ratios prudentiels d'un SFD ?
+
+Parce que chaque ratio est bâti sur des écritures faites par des agents. Une écriture reconstituée le soir n'est qu'une estimation.
+
+### Que faut-il saisir au moment du versement ?
+
+Le membre confirmé à l'écran, le montant exact, le canal avec sa référence de transaction, et l'agent avec sa tournée.
+
+### L'épargne et le crédit d'un membre peuvent-ils se compenser ?
+
+Non. L'épargne est une dette de l'institution envers le membre ; elle ne doit jamais se compenser avec son crédit.
+
+### Pourquoi un arrêté quotidien par agent ?
+
+Un écart constaté le soir même désigne un agent, une tournée et une journée, et l'agent peut encore l'expliquer.
+
 ---
 
 Si vous évaluez un [logiciel de gestion de microfinance](/logiciel-gestion-microfinance) aujourd'hui, posez une seule question avant toutes les autres : où et quand l'écriture est-elle créée ? Tout le reste en découle.

@@ -83,6 +83,24 @@ An honest post needs this section.
 
 None of those outweigh a single binary per tenant, a compiler that knows what an integer is, and concurrency you can still read after a year away from the file.
 
+## Frequently asked questions
+
+### Why is Vasool's backend written in Go?
+
+Every tenant runs its own copy of the API, so Go's single small binary, readable concurrency and real integer types matter.
+
+### Why not Node.js for a lending backend?
+
+JavaScript has one number type, a double, so money sums can drift and large IDs lose precision. TypeScript types vanish at runtime.
+
+### Does Vasool use TypeScript at all?
+
+Yes. Vasool's mobile and web apps are TypeScript, with API types generated from the Go handlers.
+
+### What are the downsides of Go?
+
+Verbose error handling, manual wiring, weaker ORM ergonomics and a smaller hiring pool.
+
 ---
 
 If you're evaluating lending software and you care what's under it — including running it on infrastructure you control — we're happy to go deeper. Start with [self-hosted Vasool](/self-hosted-loan-software) or just [talk to us](/pricing).

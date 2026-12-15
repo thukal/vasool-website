@@ -80,6 +80,28 @@ When a tenant has rentals switched on and no lending product at all, the app ent
 
 Reports follow the same rule. The outstanding report drops the **Given** block entirely for a rental row, because you gave nothing, and shows the initial deposit under its own label instead. Rental figures are kept separate from loan totals rather than being summed into them.
 
+## Frequently asked questions
+
+### Is there an app for cycle and cart rental?
+
+Yes. Vasool tracks rental items, deposits, weekly or monthly rent, due-today collections and unpaid rent for cycle, cart and equipment shops.
+
+### How is renting different from lending?
+
+There's a deposit instead of a principal, rent repeats without a balance counting down, and the item itself matters.
+
+### What happens to the deposit when an item is returned?
+
+Vasool deducts unpaid rent from the deposit, records the refund with method and date, and stores a zero refund as a forfeit.
+
+### Can a rental-only shop hide loan screens?
+
+Yes. With rentals on and no lending products, Vasool switches to rental-only mode and replaces loan wording throughout.
+
+### Can I import my existing rental notebook?
+
+Yes. Vasool imports existing agreements by CSV, one row per agreement, including payment history.
+
 ---
 
 Rental businesses get overlooked by collection software because, on paper, they look like lending with the numbers moved around. On the ground they are not: the money flows the other way at the start, the rent never reduces, and at the end there is a thing to get back and a deposit to settle.

@@ -79,6 +79,24 @@ That keeps the list short and relevant for each agent, while the owner still see
 | Converted? | Nobody knows | Marked automatically when the loan is created |
 | Lost business | Invisible | Count and rupee value, by period |
 
+## Frequently asked questions
+
+### How do I track loan enquiries?
+
+Log each enquiry the moment it happens, with a call-back date. In Vasool, agents can say it by voice and confirm a pre-filled form.
+
+### Can the app remind me to call back?
+
+Yes. Vasool raises a phone reminder at the call-back time for the staff member who logged the enquiry, and shows all call-backs on a calendar.
+
+### How do I know if an enquiry became a loan?
+
+Vasool marks it converted automatically when that person gets a new loan after the enquiry date. Agents don't have to update it.
+
+### Can I see enquiries that never converted?
+
+Yes. Vasool's enquiry conversion report shows the count, % converted, overdue call-backs and the rupee value that didn't convert.
+
 ---
 
 Enquiries are the cheapest loans you'll ever find. The borrower came to you; all you had to do was call back. Logging them by voice, getting reminded on time and seeing the conversion figures turns "call me next week" from a lost lead into a loan.

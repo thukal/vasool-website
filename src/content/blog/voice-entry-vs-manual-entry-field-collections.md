@@ -42,6 +42,24 @@ India's collection workforce isn't monolingual. An agent who thinks in Tamil, Hi
 
 Voice entry doesn't replace the ledger — it feeds it. Every spoken entry lands in the same [central dashboard](/staff-tools) your managers already use, with the same GPS and photo proof as any other collection. Agents who prefer typing can still type. The point is to remove friction, not add a rule.
 
+## Frequently asked questions
+
+### Is voice entry faster than typing for collections?
+
+Yes. The agent says the amount and Vasool records it, so payments are logged at the doorstep instead of hours later.
+
+### Why does manual entry cause collection gaps?
+
+Typing on a small phone in the field is slow, so agents defer entries to the evening, and memory is a poor ledger.
+
+### Does voice entry work in Indian languages?
+
+Yes. Vasool's voice entry works in Tamil, Hindi, Telugu and other Indian languages, so agents don't translate numbers into English.
+
+### Does voice entry replace the ledger?
+
+No. Every spoken entry lands in the same Vasool dashboard managers already use.
+
 ---
 
 For a small team, manual entry is survivable. For a growing field operation, the seconds add up into real leakage. Voice entry is the difference between recording collections *as they happen* and reconstructing them from memory at 9pm.

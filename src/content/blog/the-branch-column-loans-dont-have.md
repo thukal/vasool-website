@@ -61,6 +61,24 @@ This is the unglamorous half of any filter feature, and it's where filters usual
 
 With it on: a branch picker on Create Customer, a chip on the Customers and Loans lists, Manage Branches in Settings, and that chip on every report page on both web and mobile.
 
+## Frequently asked questions
+
+### Can I see reports for each branch separately?
+
+Yes. With branch tracking on, Vasool adds a branch filter to the Customers and Loans lists and to every report, on web and mobile.
+
+### Where does Vasool store a loan's branch?
+
+On the customer. Each loan reaches its branch through its customer, so every report works out the branch the same way.
+
+### What happens when a customer moves branch?
+
+It's one change on the customer, and every report follows straight away. Their entire history, including closed loans, moves with them.
+
+### Can I reuse a closed branch's name?
+
+Yes. Vasool keeps branch names unique only among active branches, so a new branch can reuse a closed one's name.
+
 ---
 
 If you run more than one office and your month-end involves exporting everything and splitting it by hand, this is the filter that removes that step. [See the reporting stack](/features), or [talk to us about Vasool](/pricing).

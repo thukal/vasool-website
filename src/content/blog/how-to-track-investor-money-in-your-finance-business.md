@@ -92,6 +92,24 @@ None of these is about your borrowers. All three change what your profit actuall
 
 If you're already disciplined about [record-keeping on the lending side](/blog/your-lending-business-shouldnt-live-in-memory), extending the same discipline to your funding side is the smaller job — and it's the one that makes the year-end figure real.
 
+## Frequently asked questions
+
+### How do I track investor money in a finance business?
+
+Separate partners from financiers. Record partner contributions, withdrawals and profit share, and financier principal, interest and repayments. Vasool keeps both.
+
+### What is the difference between a partner and a financier?
+
+A partner shares the business's profit and losses. A financier's interest falls due whether or not collections came in.
+
+### What is unpaid interest on a financier loan?
+
+Interest that fell due but wasn't paid. It builds up as money you owe, and Vasool tracks it as a running figure.
+
+### Can a financier loan have two due days a month?
+
+Yes. Vasool supports a second due day, first-month proration and mid-term top-ups.
+
 ---
 
 Money lending businesses fail on the liability side far more often than the collection side. The borrowers are visible every day; the funders are visible once a month, until the month you can't pay them.

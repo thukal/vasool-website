@@ -90,6 +90,28 @@ Schemes that collect regular deposits from the public are regulated in India. Be
 
 The best time to open a festival scheme is soon after the last festival, while customers still remember how useful the payout was. A twelve-month Diwali scheme needs to start enrolling about a year ahead — which is roughly now.
 
+## Frequently asked questions
+
+### What is a Diwali chit?
+
+A festival savings scheme: customers pay daily, weekly or monthly, then receive their savings plus a bonus or gift at Diwali. There's no auction, draw or winner.
+
+### Which app can run a Diwali chit?
+
+Vasool runs Diwali chits as per-customer savings schemes, set up around your own rules for amount, frequency, bonus and gift.
+
+### Can the payout be a gold coin or saree?
+
+Yes. In Vasool, the payout can be bonus instalments, a fixed amount, or goods you describe, such as a gold coin and sweet box.
+
+### Can customers withdraw before Diwali?
+
+Yes. Vasool records the withdrawal separately, keeps past payments intact, and the customer tops up before maturity.
+
+### Can the app show "தீபாவளி சீட்டு"?
+
+Yes. Vasool can rename Savings Chit to Diwali Chit in each staff member's language, including Tamil.
+
 ---
 
 A Diwali chit is one of the simplest products a lender or shop can offer, and one of the easiest to lose track of. Set the scheme once, give each customer their own record, accept payments as they come, handle withdrawals honestly, and close every subscription with a note of what was handed over.

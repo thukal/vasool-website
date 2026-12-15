@@ -41,6 +41,20 @@ A pawn broker with a gold book, a daily-line operator with eighty doorstep colle
 
 The cost is real: every flag is a code path, and every code path is a thing that can break while nobody is looking. The discipline that makes it affordable is the one above — **flag off must be byte-identical to before the feature existed**, so the untouched path stays genuinely untouched rather than merely similar.
 
+## Frequently asked questions
+
+### What is a loan template in Vasool?
+
+A saved set of charges, such as processing fee and documentation charge. Pick it when creating a loan and the fields fill in automatically.
+
+### Can I turn loan templates off?
+
+Yes. Vasool's switch removes the whole Loan Configuration card, and the create form looks exactly as it did before.
+
+### Who benefits from loan templates?
+
+Businesses with several loan products and charge structures. A lender with one product may not need them.
+
 ---
 
 If you run more than one loan product and are tired of retyping the same charges, the [loan types page](/loan-types) covers what the platform handles, or [talk to us](/pricing).

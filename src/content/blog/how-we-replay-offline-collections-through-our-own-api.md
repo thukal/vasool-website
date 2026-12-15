@@ -107,6 +107,24 @@ They default to off, which means a tenant can get the mirror and the transport w
 
 One more detail that only shows up in production: tenants with offline mode get a **minimum eight-day authentication token**, because the client supports a seven-day offline grace window. A twenty-four-hour token would expire in an agent's pocket halfway through the week they most needed it.
 
+## Frequently asked questions
+
+### How does Vasool sync offline collections?
+
+It replays each queued entry through the same API the app uses online, so offline entries pass every check an online entry does.
+
+### Can an offline sync post a payment twice?
+
+No. Each queued operation carries an ID made on the phone; Vasool returns the saved result for a repeat instead of writing again.
+
+### How are offline deletes synced?
+
+Vasool records every delete as a tombstone, so other devices learn the row is gone.
+
+### Can offline mode be switched off without an app update?
+
+Yes. Vasool's offline features are server-side switches that take effect on the next config fetch.
+
 ---
 
 None of this is exotic. It's mostly the discipline of refusing to write the same logic twice, and treating a deletion, a retry, and an expired token as first-class cases rather than edge cases.

@@ -45,6 +45,24 @@ A score that auto-approves or auto-rejects is a decision with no maker-checker b
 
 Be specific about this because vendors rarely are: **NPA classification under RBI norms, credit-bureau reporting to CIBIL or CRIF, and CKYC upload** are not solved problems for most lending software in this category, including a lot of what gets marketed as "RBI-ready." If a vendor claims all three are live today, ask for a demo of exactly that screen. Software can support your compliance — audit trails, approvals, scoping, isolation, document capture. It cannot replace your obligations as the regulated entity, and any vendor implying otherwise is the one to be careful of.
 
+## Frequently asked questions
+
+### What should NBFC loan software provide for compliance?
+
+An audit trail of every edit, maker-checker approval before changes, need-to-know access, per-tenant data isolation, a real KYC vault and advisory-only AI scoring.
+
+### What is maker-checker in loan software?
+
+A staff member's change is held as a request and applies only after a second person approves it. Vasool supports this for the changes that carry risk.
+
+### Does Vasool handle NPA classification or CIBIL reporting?
+
+No. NPA classification under RBI norms, credit-bureau reporting and CKYC upload are not claimed; ask any vendor directly.
+
+### Should AI credit scoring approve loans automatically?
+
+No. A score should be advisory, with a person making and owning the decision.
+
 ---
 
 None of this is exotic engineering. It's the difference between software built to survive a sales demo and software built to survive an audit. Ask these six questions before you sign, and ask a seventh: what will you tell me you *haven't* built yet.

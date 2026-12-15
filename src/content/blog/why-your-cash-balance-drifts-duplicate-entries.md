@@ -78,6 +78,24 @@ You don't need to wait for the balance to look wrong. Once a month:
 
 Ten minutes a month is far less than the day it takes to untangle three months of drift.
 
+## Frequently asked questions
+
+### Why doesn't my cash book match my cash?
+
+Usually a payment was recorded twice, often from a double tap on a weak signal. That one duplicate inflates the agent's holding and every report after it.
+
+### How do I find duplicate payment entries?
+
+Export Vasool's Cash passbook and check the Duplicate? column. For chits, Find Duplicates on the Chit Report also flags overpaid rows.
+
+### How do I find where the balance went wrong?
+
+Use the running balance in Vasool's Cash passbook export. The first row where it stops matching reality is usually the culprit.
+
+### Can Vasool stop double-tapped chit payments?
+
+Yes. Vasool blocks a second payment on the same chit row within 30 seconds and asks the agent to edit the existing one instead.
+
 ---
 
 Cash mismatches feel mysterious, but they rarely are. Usually one payment was entered twice, and everything after it inherited the error. Block the double tap, export the rows, find where the running balance turns, and fix that one entry.

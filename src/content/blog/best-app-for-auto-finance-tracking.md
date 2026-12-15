@@ -83,6 +83,24 @@ Once the vehicle-specific checks pass, the rest is the same checklist as any len
 
 Speed of entry belongs on this list too. Officers under-report when recording is slow, which is why [voice entry](/voice-entry-collection-app) matters more than it sounds — the agent speaks the amount instead of typing on a cramped form in the sun.
 
+## Frequently asked questions
+
+### What is the best app for auto finance tracking?
+
+One that tracks the vehicle as well as the loan, and keeps repossession sales out of collections. Vasool's auto finance tracking app does both.
+
+### What vehicle details should the app store?
+
+Registration, make, model, year, chassis and engine numbers, an RC photo, insurance expiry and the loan it secures.
+
+### Should a seized vehicle sale count as a collection?
+
+No. It inflates collection figures and hides the failed recovery. Vasool keeps repossession sales out of collections entirely.
+
+### How do I know if a repossession made money?
+
+Use a recovery P&L: valuation, outstanding, refurbishment, sale amount, days held and shortfall. Vasool reports a loss when the net goes negative.
+
 ## What we would do
 
 Shortlist on the asset register and the repossession question. Those two eliminate most of the market in a ten-minute demo, and they are the two that generic lending software almost never handles. Then compare the survivors on field collection and reporting.

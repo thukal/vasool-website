@@ -71,6 +71,20 @@ Most lenders don't digitise because things are going well. They digitise after s
 
 The stories I shared aren't cautionary tales about careless people. These were careful, experienced lenders who trusted their memory. And memory worked — until the one day it couldn't.
 
+## Frequently asked questions
+
+### Why shouldn't a lending business run on memory?
+
+If the only records are in one person's head, an illness, death or departure can leave the family unable to collect what's owed.
+
+### What does digitising lending records solve?
+
+Continuity, so someone else can take over; proof, so amounts can't be disputed; and live visibility for the owner. Vasool gives all three.
+
+### Where should a paper-based lender start?
+
+With three things: every outstanding loan, every daily collection, and every route and schedule.
+
 ---
 
 Your lending business is your life's work. It shouldn't depend on any single person being available and healthy every single day.

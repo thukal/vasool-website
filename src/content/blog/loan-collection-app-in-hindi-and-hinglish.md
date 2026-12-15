@@ -80,6 +80,28 @@ Before you choose an app for a Hindi-speaking team, check that it has:
 4. Voice entry that understands spoken Hindi and mixed sentences
 5. A language choice for each staff member, not one for the whole company
 
+## Frequently asked questions
+
+### Is there a loan collection app in Hindi?
+
+Yes. Vasool works fully in Hindi, with a choice of formal Hindi or everyday Hinglish, both in Devanagari.
+
+### What is Hinglish in Vasool?
+
+Everyday spoken Hindi using the English business words agents say, like लोन, कस्टमर and पेमेंट, instead of ऋण, ग्राहक and भुगतान.
+
+### Are receipts available in Hindi?
+
+Yes. Vasool's receipts, statements, loan agreements and chit receipts follow the sharer's language, in Hindi or Hinglish.
+
+### Can agents enter collections by speaking Hindi?
+
+Yes. Vasool's voice entry understands spoken Hindi and mixed Hindi-English sentences.
+
+### Can each staff member choose a language?
+
+Yes. In Vasool, language is set per person, so the owner, office and agents can each use their own on the same data.
+
 ---
 
 Your agents shouldn't have to learn English, or textbook Hindi, to record a ₹500 collection. Give them an app in the words they already use, and receipts their borrowers can read, and the rest gets easier.

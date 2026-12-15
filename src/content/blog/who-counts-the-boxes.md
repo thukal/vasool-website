@@ -59,6 +59,24 @@ The same shape appears wherever an obligation is a **visit** rather than an amou
 
 Collection software built for lending assumes money is owed and counts down a balance. None of that applies here. What you need is a list of locations, a frequency that is structurally enforced, a record that survives an empty stop, and a way for people who are not on the route to see all of it.
 
+## Frequently asked questions
+
+### What software suits a TASMAC empty carton tender?
+
+Software built around shop visits, not loans. Vasool's box collection tracks shops, routes on your tender's cadence, daily teams and counts.
+
+### How do I keep partners informed without giving full access?
+
+Give them reports only. Vasool's box collection has separate permissions for shops, routes, team assignments and reports.
+
+### Why record a visit with zero boxes?
+
+Without it, an empty stop looks the same as a stop that never happened. Vasool records the visit, a zero count and a note.
+
+### How do I make sure every shop is visited on schedule?
+
+Build routes on the cadence, not the map. Vasool groups shops due every N days into a route, so today's list follows automatically.
+
 ---
 
 The [shop visit and route management](/shop-visit-tracking-app) page covers how the module fits together — importing a district shop list, cutting routes on your tender's cadence, and the daily assignment board. Vasool is not affiliated with or endorsed by TASMAC and plays no part in the tender process; it tracks a contract you already hold.

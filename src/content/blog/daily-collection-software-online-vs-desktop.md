@@ -82,6 +82,24 @@ The genuine reason offices stay on a desktop product is fear of losing years of 
 
 Do it at a month boundary if you can. Nobody should be reconciling a half-migrated line.
 
+## Frequently asked questions
+
+### Is online or desktop daily collection software better?
+
+Online, if it also works offline on the agent's phone. Desktop software keeps the book on one office PC that needs a nightly import.
+
+### Does online daily collection software need internet at the doorstep?
+
+No. An offline-first app like Vasool records without signal and syncs when the network returns.
+
+### What do I lose if the office computer dies?
+
+With desktop software, possibly years of history. With cloud software like Vasool, the ledger lives on the server.
+
+### How do I move from desktop software without losing history?
+
+Export everything, bring across open loans only, run one route in parallel for a week, then move the rest once it ties out.
+
 ---
 
 Desktop daily finance software isn't bad software — it solved the right problem for offices that had one computer and no smartphones. But the constraint it was designed around is gone, and the nightly import it depends on is now the single most fragile step in your day.

@@ -63,6 +63,24 @@ It sends through the tenant's own WhatsApp provider when that's configured, and 
 
 One deliberate asymmetry: if recording that timestamp fails — a network blip, or a staff member without edit rights — the message is still sent and the failure is swallowed. The reminder has genuinely left the device. A system that reported otherwise, or made the collector send it twice to clear an error, would be lying about the world to keep its own bookkeeping tidy.
 
+## Frequently asked questions
+
+### Can collectors see previous call attempts?
+
+Yes. Vasool's Today's Collections shows the last three call attempts under each row, on the phone and on the printed sheet.
+
+### Why show only three calls?
+
+Three fit under a row without turning a one-page sheet into three, and older attempts rarely change what you do next.
+
+### Do chit-only businesses get call history on the PDF?
+
+Yes. Vasool now adds call history after chit rows are listed, so chit-only sheets show it too.
+
+### Can collectors send a WhatsApp reminder from the list?
+
+Yes. Unpaid Agent Chit rows in Vasool can carry a WhatsApp button beside Call, switched on per company.
+
 ---
 
 What ties the three changes together is small: the person doing the collecting should be able to see what has already been tried, on whatever surface they happen to be holding.

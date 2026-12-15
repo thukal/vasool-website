@@ -76,6 +76,24 @@ Where your operation also lends, recovery becomes part of the record — and thi
 
 The practical alternative is small: the agent logs **why** a contributor could not pay, that reason sits next to the missed instalment, and the follow-up decision gets made by someone looking at the full history rather than by whoever shouted loudest at the stall.
 
+## Frequently asked questions
+
+### How do I digitise an ajo or esusu round?
+
+Record each contribution at the stall, keep contributions and loan repayments apart, close per agent every evening, and work offline.
+
+### Is an ajo or esusu round a loan business?
+
+Not automatically. Settle what your operation is with your regulator and lawyer first; software should then make that answer visible.
+
+### Why close each agent's round every evening?
+
+A shortfall found the same evening points at one agent and one day, and an honest agent can still explain it.
+
+### Is Vasool available for ajo collectors in Nigeria?
+
+Yes. Nigeria is available at company setup in Vasool today, in naira.
+
 ---
 
 None of this is a technology problem. The card is not deficient because it is paper — it is deficient because it is the only copy, written by one party, checkable by nobody. Produce a second matching record at the moment of collection and most ajo disputes stop existing.

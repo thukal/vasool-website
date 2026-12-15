@@ -102,6 +102,24 @@ The lookup that started as a single `ILIKE` is now layered:
 
 Each net catches what the one above it dropped. None of them, on its own, would have found Thangaraj.
 
+## Frequently asked questions
+
+### How does voice entry find a customer saved in Tamil?
+
+Vasool reduces names to a script-independent consonant skeleton, so "Thangaraj" spoken and தங்கராஜ் saved match.
+
+### Why doesn't fuzzy search match Tamil and English names?
+
+A Tamil-script name and its English spelling share zero characters, so trigram similarity is always 0.
+
+### Can the voice model invent a customer?
+
+No. Vasool checks every returned customer id against the index and always uses the name as saved.
+
+### Which Indian scripts does name matching support?
+
+Devanagari, Bengali, Gurmukhi, Gujarati, Oriya, Tamil, Telugu, Kannada and Malayalam.
+
 ---
 
 The wider lesson is that "search the customer by name" is a very different problem when the name was *spoken*, in one script, about a row saved in another. The database was never going to solve it — but neither was the model alone, once we had to pay for the prompt.

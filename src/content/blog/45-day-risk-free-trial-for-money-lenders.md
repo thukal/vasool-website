@@ -118,6 +118,28 @@ Onboarding a lender properly — migrating a borrower list, training agents, sit
 
 So the first **100+ registrations** get the full hands-on onboarding. After that, we'll keep taking registrations, but the demo and setup slots move to the next batch.
 
+## Frequently asked questions
+
+### How long is the Vasool trial?
+
+45 days, on your real routes with your real agents and data. It's the full product, not a cut-down demo.
+
+### Why does the Vasool trial cost ₹700?
+
+To keep the trial for lenders who will really run a book on it, and because voice, servers and WhatsApp cost money from day one.
+
+### Is the ₹700 refundable?
+
+Yes, unconditionally. If Vasool isn't working for you on any day of the trial, ask and the ₹700 is returned.
+
+### What happens after the 45-day trial?
+
+You continue on the Standard plan at ₹699/month plus GST for one loan product, or ask for your refund.
+
+### Who is the Vasool trial for?
+
+Money lenders, finance companies, NBFCs and chit operators with at least one agent collecting on a route.
+
 ---
 
 You have forty-five days and a refund to fall back on. The only thing you're actually risking is the two minutes it takes to fill in the form.

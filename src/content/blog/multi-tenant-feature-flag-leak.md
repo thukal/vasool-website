@@ -87,6 +87,20 @@ Three questions worth asking of any config merge:
 
 The data isolation that gets designed carefully on day one tends to hold. The leaks come from the quieter layer next to it — the settings, the cached config, the singleton that was correct right up until a customer had two companies.
 
+## Frequently asked questions
+
+### What leaked between the two companies?
+
+Only an interface setting, a chat-style navigation shell. No data crossed over; every Vasool company runs on its own database.
+
+### Why did one company's setting appear in another?
+
+When switching companies, the app left a setting unchanged if the new company's config didn't mention it, so the first company's value stayed.
+
+### How was the bug fixed?
+
+Vasool now resets that flag to its default before applying each company's config, so it's on only where explicitly set.
+
 ---
 
 If you run more than one finance company and want to see how the separation actually works, [talk to us](/pricing) — or read how the [per-tenant database](/blog/multi-tenant-architecture-one-database-per-tenant) model fits together first.

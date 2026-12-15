@@ -75,6 +75,24 @@ The same instinct runs through the build:
 
 And deposits sit in their own tables with their own routes and their own permission resource, deliberately not modelled as a loan with the sign flipped. Money a customer has left with you is a liability you will pay back; money you lent is an asset you hope to recover. A report that adds them together is describing nothing.
 
+## Frequently asked questions
+
+### How does Vasool calculate RD maturity?
+
+With monthly compounding, which gives the figure owners usually quote. ₹1,000 a month for 12 months at 15% matures at ₹13,021.
+
+### Why not use the bank's quarterly formula?
+
+Because finance company owners quote their own figure. If the software disagrees at the counter, owners stop trusting it.
+
+### Can I override the RD maturity amount?
+
+Yes. Vasool's computed maturity is a starting point; if you enter your own figure, the record keeps yours.
+
+### Can an RD instalment be paid in parts?
+
+Yes. Each RD slot in Vasool can take part payments, each with its own amount, date, method and collector.
+
 ---
 
 The engineering lesson is small and keeps recurring: when software enters a business that already works, the existing arithmetic is a requirement, not a legacy quirk. The bank formula is not wrong. It was just never the number anybody in the room had promised.

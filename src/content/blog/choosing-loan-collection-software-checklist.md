@@ -50,6 +50,24 @@ The best software is the one that gets used. Friction kills adoption. Look for:
 
 Watch for per-borrower fees, setup charges, and "enterprise" tiers that appear the moment you grow. Get the full picture on [pricing](/pricing) up front.
 
+## Frequently asked questions
+
+### How do I choose loan collection software?
+
+Check six things: data ownership, real offline working, proof of field visits, fit with your loan types, agent adoption and the full cost.
+
+### What does "works offline" really mean?
+
+Capturing collections without signal and syncing later without losing an entry, not just not crashing.
+
+### Can I keep my data if I stop paying?
+
+Ask before you buy. You should be able to export everything; Vasool also offers a self-hosted option.
+
+### Which loan types should collection software support?
+
+Daily, weekly and monthly finance, interest-only or kandhu vatti, gold and product-backed loans, EMI and chit funds. Vasool supports all of them.
+
 ---
 
 ### The quick version

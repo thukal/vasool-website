@@ -37,6 +37,20 @@ Route tracking and the document vault exist for their own reasons — proof of v
 
 No auto-approval path. No auto-rejection path. No score that posts a limit change without a human confirming it. It would be a faster demo — "the AI approved the loan in two seconds" is a better sales line than "the AI suggested a limit and an officer reviewed it" — but it's the wrong trade for a category where the lender, not the model, carries the regulatory obligation.
 
+## Frequently asked questions
+
+### Does Vasool's AI credit score approve loans automatically?
+
+No. It suggests approve, review or reject plus a limit; a person decides, and the decision is logged.
+
+### What data does the AI credit score use?
+
+Only what's in the loan book: repayment history, KYC completeness and how consistently collections match real visits.
+
+### Why isn't AI credit scoring automatic?
+
+An automatic rejection can't be explained or challenged. In regulated lending, a human must make and own the decision.
+
 ---
 
 The interesting engineering problem here wasn't the scoring itself — it was resisting the urge to let the model finish the job. Keeping a human in the loop, on the record, is what makes an AI feature something a regulated lender can actually stand behind.

@@ -78,6 +78,28 @@ A vehicle can secure a daily, weekly, monthly or EMI loan, and those live in fou
 
 Gold and product loans are deliberately excluded — their collateral is pledged jewellery or a catalogue item, not a vehicle. The constraint says so rather than leaving it to convention.
 
+## Frequently asked questions
+
+### Should a loan close when the vehicle is seized?
+
+No. You hold an asset, not money. Vasool keeps the loan open until the vehicle sells or the case is otherwise resolved.
+
+### What is recorded at the time of seizure?
+
+The vehicle's valuation and the loan's outstanding on that day. Vasool freezes both so later changes don't rewrite history.
+
+### What charges can be added for a repossession?
+
+Vasool keeps three apart: a seizing charge, a visiting charge, and other charges such as parking, towing or storage.
+
+### How can a vehicle seizure end in Vasool?
+
+Four ways: sold, customer settled, vehicle released, or seized in error. Only a sale closes the loan.
+
+### What if the sale doesn't cover the loan?
+
+Vasool records the shortfall as its own figure, so it's never hidden.
+
 ---
 
 The test of repossession software is not whether it can record a sale. It is whether it can represent a seizure that *did not* become one: the borrower who paid at the last moment, the vehicle handed back, the one taken by mistake. Those are the cases a lender actually has to explain, and they are the first thing a single `status = closed` field makes impossible.

@@ -51,6 +51,24 @@ For tenants running payment-method tracking, it never is. For a tenant without t
 
 A filter that is correct for a configuration you have and wrong for one you don't is a recurring shape in a multi-tenant product, and it's the kind that stays hidden because the people who could see it are the people whose setup doesn't produce it.
 
+## Frequently asked questions
+
+### How do I know what cash a collector still holds?
+
+Vasool's Current Holding is collections minus settlements minus cash expenses. A breakdown shows which customers' money it is.
+
+### How does Vasool split holding after a partial settlement?
+
+It works back from the newest entry until it reaches the holding amount, so the rows always add up to Current Holding exactly.
+
+### What does the PARTIAL chip mean?
+
+Only part of that customer's payment is still with the collector. Vasool shows the remainder, with the original payment struck through below.
+
+### Do cash expenses reduce a collector's holding?
+
+Yes. Expenses a collector pays from the pouch reduce their holding in Vasool, including on setups without payment-method tracking.
+
 ---
 
 Staff cash accountability is mostly not an arithmetic problem. It's a problem of showing somebody a number they can check against the cash actually in their hand, and making the two agree. [See the rest of the field tools](/staff-tools), or [talk to us about Vasool](/pricing).
