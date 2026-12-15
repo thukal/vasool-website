@@ -60,6 +60,13 @@ Two of those deserve attention because they are the ones most often mis-remember
 
 Top-ups are worth recording as their own event too. When a financier adds to the principal mid-term, the outstanding changes and so does every interest calculation after it.
 
+Here's what a financier's record looks like in Vasool:
+
+<figure>
+  <video src="/blog/investor-financier-demo.mp4" poster="/blog/investor-financier-demo-poster.png" controls muted playsinline preload="none" aria-label="Demo: a financier with ₹5,00,000 principal at 1.5% a month, semi-monthly, recording a ₹3,750 interest payment" style="max-width: 360px; margin-inline: auto; display: block; border-radius: 16px;"></video>
+  <figcaption>A financier's principal, interest due and payment history in Vasool. Names are examples.</figcaption>
+</figure>
+
 ## 4. The number almost nobody tracks: unpaid interest
 
 Here is the figure that separates a book you can trust from one you can't.

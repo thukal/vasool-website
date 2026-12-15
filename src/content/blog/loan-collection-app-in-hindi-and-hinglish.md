@@ -30,6 +30,13 @@ The difference is easiest to see side by side:
 
 Neither is "wrong". They're for different people. An agent who left school early reads "पेमेंट के बाद बैलेंस" instantly; a retired bank officer running a finance company may prefer "भुगतान के बाद शेष". The app shouldn't decide for them.
 
+Here's the same Today's Collections screen in all three:
+
+<figure>
+  <video src="/blog/hindi-hinglish-demo.mp4" poster="/blog/hindi-hinglish-demo-poster.png" controls muted playsinline preload="none" aria-label="Demo: the same Today's Collections screen shown in English, formal Hindi and Hinglish" style="max-width: 360px; margin-inline: auto; display: block; border-radius: 16px;"></video>
+  <figcaption>One screen, three languages: English, formal Hindi (वसूल करें) and Hinglish (कलेक्ट करें).</figcaption>
+</figure>
+
 ## 2. Every screen, not just the menus
 
 Many apps translate the menus and stop there. The moment something goes wrong — a payment fails, a form is incomplete — the agent gets an error message in English. That's exactly the moment they most need to understand what the app is saying.

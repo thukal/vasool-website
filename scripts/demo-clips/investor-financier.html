@@ -1,0 +1,61 @@
+<!doctype html>
+<!-- Demo clip: tracking a financier's money. Labels from en.json (investors.*).
+     The financier is a made-up person — never use a real bank or company name. -->
+<html><head><meta charset="utf-8"><meta name="clip-duration" content="14">
+<link rel="stylesheet" href="clip-base.css"><script src="clip-base.js"></script></head>
+<body>
+<section class="scene" id="s1">
+  <div class="status"><span>9:41</span><b>78</b></div>
+  <div class="bar"><span class="back">←</span>Investors</div>
+  <div class="tabs"><span>All</span><span>Partners</span><span class="on">Financiers</span></div>
+  <div class="wrap">
+    <div class="hint" style="padding:0 4px 10px">Financier lent principal, receives fixed monthly interest.</div>
+    <div class="card">
+      <div class="row"><span><b>R. Ganesan</b><br><span class="k" style="font-size:12px">Financier · Semi-Monthly</span></span><span class="v">₹5,00,000</span></div>
+      <div class="row"><span><b>K. Saravanan</b><br><span class="k" style="font-size:12px">Partner · Profit Share 25%</span></span><span class="v">₹3,00,000</span></div>
+    </div>
+  </div>
+  <div class="caption">Partners and financiers,<br>kept apart.</div>
+</section>
+
+<section class="scene" id="s2">
+  <div class="status"><span>9:41</span><b>78</b></div>
+  <div class="bar"><span class="back">←</span>R. Ganesan</div>
+  <div class="wrap">
+    <div class="teal-card">
+      <div class="small">Financier · 1.5% /Month · Semi-Monthly</div>
+      <div class="big">₹5,00,000</div>
+      <div class="small">Outstanding Principal</div>
+    </div>
+    <div class="card">
+      <div class="row"><span class="k">Interest Due Now</span><span class="v" style="color:var(--red)" id="due">₹3,750</span></div>
+      <div class="row"><span class="k">Next Due</span><span class="v" id="next">15 Dec 2026</span></div>
+      <div class="row"><span class="k">Collection Frequency</span><span class="v">Semi-Monthly</span></div>
+    </div>
+    <div class="btn" id="rec">Record Interest Payment</div>
+    <div class="card" id="hist" style="margin-top:12px;opacity:0">
+      <div class="row"><span>Interest Paid · 15 Dec</span><span class="v">₹3,750</span></div>
+    </div>
+  </div>
+  <div class="caption" id="cap2">Know exactly what you owe<br>each financier.</div>
+</section>
+
+<section class="scene end" id="s3">
+  <h1>Your liabilities, as clear as your loan book.</h1>
+  <p>Principal, interest due, top-ups, history.<br>Set up the way your funders lend.</p>
+  <div class="brand">Vasool</div>
+  <div class="url">vasool.app/features</div>
+</section>
+<script>
+const SCENES = [["s1", 0, 3.8], ["s2", 3.8, 11.2], ["s3", 11.2, 14.2]];
+function update(t) {
+  $("rec").style.transform = t > 7.0 && t < 7.25 ? "scale(0.97)" : "none";
+  const paid = t >= 7.5;
+  $("due").textContent = paid ? "₹0" : "₹3,750";
+  $("due").style.color = paid ? "var(--green)" : "var(--red)";
+  $("next").textContent = paid ? "1 Jan 2027" : "15 Dec 2026";
+  show("hist", t, 7.6, 8.0);
+  $("cap2").innerHTML = t < 7.3 ? "Know exactly what you owe<br>each financier." : "Record interest when you pay it —<br>history kept.";
+}
+</script>
+</body></html>
