@@ -1,0 +1,65 @@
+<!doctype html>
+<!-- Demo clip: Fixed Prize Chit — deduct the winner's share, then pay the
+     prize in parts. Labels from en.json (fixedPrizeChit.*, chit.deductWinnerChip). -->
+<html><head><meta charset="utf-8"><meta name="clip-duration" content="14">
+<link rel="stylesheet" href="clip-base.css"><script src="clip-base.js"></script></head>
+<body>
+<section class="scene" id="s1">
+  <div class="status"><span>9:41</span><b>78</b></div>
+  <div class="bar"><span class="back">←</span>Cycle 6</div>
+  <div class="wrap">
+    <div class="teal-card">
+      <div class="small">Per Head · Non-Winner ₹4,500 · Per Head · Winner ₹6,000</div>
+    </div>
+    <div class="card" style="background:#f0fdf4;border:1px solid #86efac;padding:14px 16px">
+      <div style="font-weight:800;font-size:16px">Winner: Lakshmi R</div>
+      <div class="k" style="font-size:13px;color:var(--mute);margin-top:4px">Prize to hand over</div>
+      <div style="font-size:26px;font-weight:800;color:var(--teal-d)" id="prize">₹1,00,000</div>
+      <div class="hint" id="ded" style="opacity:0;padding:2px 0 0">Deducted from prize amount: ₹6,000 (winner's own instalment)</div>
+    </div>
+    <span class="chip" id="chip">Deduct winner's share</span>
+    <div class="card" style="margin-top:12px">
+      <div class="row"><span>Lakshmi R · Winner</span><span class="pill due" id="lp">₹6,000 due</span></div>
+      <div class="row"><span>Anand K · Non-Winner</span><span class="pill paid">Paid</span></div>
+    </div>
+  </div>
+  <div class="caption">Deduct the winner's share<br>from the prize in one tap.</div>
+</section>
+
+<section class="scene" id="s2">
+  <div class="status"><span>9:41</span><b>78</b></div>
+  <div class="bar"><span class="back">←</span>Prize Payouts</div>
+  <div class="wrap">
+    <div class="card">
+      <div class="row"><span class="k">Prize to hand over</span><span class="v">₹94,000</span></div>
+      <div class="row" id="p1" style="opacity:0"><span>12 Dec · Cash</span><span class="v">₹50,000</span></div>
+      <div class="row" id="p2" style="opacity:0"><span>19 Dec · UPI</span><span class="v">₹44,000</span></div>
+      <div class="row"><span class="k">Remaining</span><span class="v" id="rem">₹94,000</span></div>
+    </div>
+    <div class="btn" id="rec">Record payout</div>
+  </div>
+  <div class="caption">Pay the prize in parts —<br>never more than the prize.</div>
+</section>
+
+<section class="scene end" id="s3">
+  <h1>Veettu Kuri, without the notebook.</h1>
+  <p>Winner's share, prize in parts, two rates.<br>Set up around how your chit runs.</p>
+  <div class="brand">Vasool · Fixed Prize Chit</div>
+  <div class="url">vasool.app/chit-fund-and-lending-app</div>
+</section>
+<script>
+const SCENES = [["s1", 0, 5.6], ["s2", 5.6, 11.2], ["s3", 11.2, 14.2]];
+function update(t) {
+  const on = t >= 2.0;
+  $("chip").className = on ? "chip on" : "chip";
+  $("chip").style.transform = t > 1.8 && t < 2.05 ? "scale(0.95)" : "none";
+  $("prize").textContent = on ? "₹94,000" : "₹1,00,000";
+  show("ded", t, 2.3, 2.7);
+  $("lp").className = on ? "pill paid" : "pill due";
+  $("lp").textContent = on ? "Paid · deducted" : "₹6,000 due";
+  show("p1", t, 7.0); show("p2", t, 9.0);
+  $("rem").textContent = t >= 9.0 ? "₹0" : t >= 7.0 ? "₹44,000" : "₹94,000";
+  $("rec").style.transform = (t > 6.6 && t < 6.85) || (t > 8.6 && t < 8.85) ? "scale(0.97)" : "none";
+}
+</script>
+</body></html>

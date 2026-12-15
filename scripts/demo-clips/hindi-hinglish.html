@@ -1,0 +1,42 @@
+<!doctype html>
+<!-- Demo clip: the same Today's Collections screen in English, formal Hindi
+     and Hinglish. Labels from the app's en / hi / hi-hinglish locales
+     (todayCollections.title|collect|pending|paid|call, common.customer). -->
+<html><head><meta charset="utf-8"><meta name="clip-duration" content="13">
+<link rel="stylesheet" href="clip-base.css"><script src="clip-base.js"></script>
+<style>.lang { position:absolute; top:58px; right:14px; background:#fff; color:var(--teal); border-radius:999px; padding:4px 10px; font-size:12px; font-weight:800; }
+.who { font-weight:700; font-size:15px; } .sub { font-size:12px; color:var(--mute); margin-top:2px; }
+.act { display:flex; gap:8px; } .mini { border-radius:8px; padding:6px 10px; font-size:13px; font-weight:700; }
+.mini.call { border:1.5px solid var(--teal); color:var(--teal); } .mini.go { background:var(--teal); color:#fff; }</style></head>
+<body>
+<section class="scene" id="en"></section>
+<section class="scene" id="hi"></section>
+<section class="scene" id="hg"></section>
+<section class="scene end" id="s4">
+  <h1>Each person picks their own language.</h1>
+  <p>English, formal Hindi or Hinglish —<br>same customers, same numbers.</p>
+  <div class="brand">Vasool</div>
+  <div class="url">vasool.app/byaj-wasooli-app</div>
+</section>
+<script>
+const L = {
+  en: { name: "English", title: "Today's Collections", collect: "Collect", pending: "Pending", paid: "Paid", call: "Call", customer: "Customer", cap: "English" },
+  hi: { name: "हिन्दी", title: "आज का संग्रह", collect: "वसूल करें", pending: "लंबित", paid: "भुगतान किया", call: "कॉल", customer: "ग्राहक", cap: "Formal Hindi —<br>ग्राहक, भुगतान, वसूल करें" },
+  hg: { name: "हिंग्लिश", title: "आज के कलेक्शन", collect: "कलेक्ट करें", pending: "पेंडिंग", paid: "पेड", call: "कॉल", customer: "कस्टमर", cap: "Hinglish — the words agents say:<br>कस्टमर, पेड, कलेक्ट करें" },
+};
+const ROWS = [["Ramesh", "₹500", false], ["Sunita", "₹1,200", true], ["Imran", "₹300", false]];
+for (const id of ["en", "hi", "hg"]) {
+  const l = L[id];
+  $(id).innerHTML = `<div class="status"><span>9:41</span><b>78</b></div>
+  <div class="bar"><span class="back">←</span>${l.title}</div>
+  <span class="lang">${l.name}</span>
+  <div class="wrap"><div class="card">` + ROWS.map(([n, a, done]) => `
+    <div class="row"><span><div class="who">${n}</div><div class="sub">${l.customer} · ${a}</div></span>
+    ${done ? `<span class="pill paid">${l.paid}</span>` : `<span class="act"><span class="mini call">${l.call}</span><span class="mini go">${l.collect}</span></span>`}</div>`).join("") +
+  `</div><div class="card"><div class="row"><span class="k">${l.pending}</span><span class="v">₹800</span></div>
+  <div class="row"><span class="k">${l.paid}</span><span class="v">₹1,200</span></div></div></div>
+  <div class="caption">${l.cap}</div>`;
+}
+const SCENES = [["en", 0, 3.2], ["hi", 3.2, 6.8], ["hg", 6.8, 10.4], ["s4", 10.4, 13.2]];
+</script>
+</body></html>

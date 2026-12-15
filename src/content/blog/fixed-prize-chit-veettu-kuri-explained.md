@@ -48,6 +48,13 @@ When a member wins ₹1,00,000, they still owe their instalment for the month. M
 
 The **Deduct winner's share** toggle on the cycle screen does this properly: turn it on and the winner's instalment is marked settled, and the payable prize drops by the same amount — ₹1,00,000 becomes ₹94,000 paid out. Both sides of the book agree.
 
+Here it is on the cycle screen, together with paying the prize in parts:
+
+<figure>
+  <video src="/blog/fixed-prize-deduct-demo.mp4" poster="/blog/fixed-prize-deduct-demo-poster.png" controls muted playsinline preload="none" aria-label="Demo: a fixed prize chit cycle where Deduct winner's share reduces the prize from ₹1,00,000 to ₹94,000, then the prize is paid in two parts" style="max-width: 360px; margin-inline: auto; display: block; border-radius: 16px;"></video>
+  <figcaption>Deduct the winner's share, then pay the ₹94,000 prize in two parts.</figcaption>
+</figure>
+
 ### 3. The prize is paid in parts
 
 Few foremen hand over the whole prize in one go. Part today, the rest after the next collection. Paper registers record "prize paid" as one line and lose track of what's still owed.

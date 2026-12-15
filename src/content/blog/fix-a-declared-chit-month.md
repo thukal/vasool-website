@@ -36,6 +36,13 @@ In the example above, the eight members who paid ₹8,500 now show **₹500 stil
 
 But a member who thought they were fully paid shouldn't find out they owe ₹500 by surprise. So when an edit would change the due or status of members who **have already paid**, the app stops and **lists exactly who is affected** before saving. You save only after you've seen the list. That catches the most common mistake of all: editing the wrong month, or entering next month's prize into this one.
 
+Here's that correction in 14 seconds:
+
+<figure>
+  <video src="/blog/chit-month-edit-demo.mp4" poster="/blog/chit-month-edit-demo-poster.png" controls muted playsinline preload="none" aria-label="Demo: correcting a declared chit month's discount from ₹30,000 to ₹20,000, the app listing members who already paid, and those members showing ₹500 still due" style="max-width: 360px; margin-inline: auto; display: block; border-radius: 16px;"></video>
+  <figcaption>Correcting a declared month: paid members are listed first, and their payments are kept.</figcaption>
+</figure>
+
 > A correction should change what is owed — never what was paid. Cash that's already in your hand stays exactly where it is.
 
 ## 3. When the app says no — and why that's a good thing

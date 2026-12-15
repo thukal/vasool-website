@@ -1,0 +1,87 @@
+<!doctype html>
+<!-- Demo clip: correcting a declared Agent Chit month. Labels from the app's
+     en.json (chit.editCycleN, chit.editCycleHint, chit.paidDuesChange*). -->
+<html><head><meta charset="utf-8"><meta name="clip-duration" content="14">
+<link rel="stylesheet" href="clip-base.css"><script src="clip-base.js"></script></head>
+<body>
+
+<section class="scene" id="s1">
+  <div class="status"><span>9:41</span><b>78</b></div>
+  <div class="bar"><span class="back">←</span>Edit cycle 3</div>
+  <div class="wrap">
+    <div class="card">
+      <div class="row"><span class="k">Chit value</span><span class="v">₹2,00,000 · 20 members</span></div>
+      <div class="row"><span class="k">Winner</span><span class="v">Murugan K</span></div>
+    </div>
+    <div class="card" style="padding:12px 16px">
+      <div class="k" style="font-size:13px;color:var(--mute)">Discount</div>
+      <div class="field" id="disc">₹30,000</div>
+      <div class="hint" style="padding:0">Every member's due is recalculated. Payments already collected are kept.</div>
+    </div>
+    <div class="card">
+      <div class="row"><span class="k">Each member pays</span><span class="v" id="share">₹8,500</span></div>
+    </div>
+    <div class="btn" id="save1">Save</div>
+  </div>
+  <div class="caption">Wrong discount on a declared month?<br>Edit it.</div>
+</section>
+
+<section class="scene" id="s2">
+  <div class="status"><span>9:41</span><b>78</b></div>
+  <div class="bar"><span class="back">←</span>Edit cycle 3</div>
+  <div class="wrap">
+    <div class="card">
+      <div class="row"><span class="k">Chit value</span><span class="v">₹2,00,000 · 20 members</span></div>
+      <div class="row"><span class="k">Winner</span><span class="v">Murugan K</span></div>
+    </div>
+    <div class="card" style="padding:12px 16px"><div class="field">₹20,000</div></div>
+  </div>
+  <div class="dim" id="dim"></div>
+  <div class="dialog" id="dlg">
+    <h3>Members have already paid</h3>
+    <p>8 member(s) have already paid for this cycle. Saving changes what they owe:</p>
+    <div class="row"><span>Anitha S</span><span class="v">₹8,500 → ₹9,000</span></div>
+    <div class="row"><span>Babu R</span><span class="v">₹8,500 → ₹9,000</span></div>
+    <div class="row"><span>Chitra M</span><span class="v">₹8,500 → ₹9,000</span></div>
+    <div class="row"><span class="k">+ 5 more</span><span></span></div>
+    <div class="actions"><span style="color:var(--mute)">Cancel</span><span id="anyway">Save anyway</span></div>
+  </div>
+  <div class="caption">Members who already paid<br>are listed before saving.</div>
+</section>
+
+<section class="scene" id="s3">
+  <div class="status"><span>9:41</span><b>78</b></div>
+  <div class="bar"><span class="back">←</span>Cycle 3 · Collections</div>
+  <div class="wrap">
+    <div class="card" id="list">
+      <div class="row"><span>Anitha S<br><span class="k" style="font-size:12px">Paid ₹8,500</span></span><span class="pill part">₹500 pending</span></div>
+      <div class="row"><span>Babu R<br><span class="k" style="font-size:12px">Paid ₹8,500</span></span><span class="pill part">₹500 pending</span></div>
+      <div class="row"><span>Chitra M<br><span class="k" style="font-size:12px">Paid ₹8,500</span></span><span class="pill part">₹500 pending</span></div>
+      <div class="row"><span>Dinesh P<br><span class="k" style="font-size:12px">Not paid yet</span></span><span class="pill due">₹9,000 due</span></div>
+      <div class="row"><span>Murugan K<br><span class="k" style="font-size:12px">Winner</span></span><span class="pill pend">Winner</span></div>
+    </div>
+  </div>
+  <div class="caption">Cash already collected is kept —<br>only ₹500 more is due.</div>
+</section>
+
+<section class="scene end" id="s4">
+  <h1>Fix a chit month without losing a rupee.</h1>
+  <p>Dues recalculated. Payments kept.<br>Set up around how your group runs.</p>
+  <div class="brand">Vasool · Agent Chit</div>
+  <div class="url">vasool.app/chit-fund-and-lending-app</div>
+</section>
+
+<script>
+const SCENES = [["s1", 0, 4.2], ["s2", 4.2, 8.4], ["s3", 8.4, 11.6], ["s4", 11.6, 14.2]];
+function update(t) {
+  const changed = t >= 1.6;
+  $("disc").textContent = t < 1.2 ? "₹30,000" : t < 1.4 ? "₹" : t < 1.6 ? "₹2" : "₹20,000";
+  $("share").textContent = changed ? "₹9,000" : "₹8,500";
+  $("share").style.color = changed && t < 2.6 ? "var(--teal)" : "";
+  $("save1").style.transform = t > 3.3 && t < 3.55 ? "scale(0.97)" : "none";
+  $("dim").style.opacity = ease(ramp(t, 4.5, 4.9));
+  show("dlg", t, 4.7, 5.1);
+  $("anyway").style.textDecoration = t > 7.6 && t < 8.0 ? "underline" : "none";
+}
+</script>
+</body></html>

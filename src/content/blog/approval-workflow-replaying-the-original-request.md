@@ -11,6 +11,13 @@ An owner asked for something ordinary: their field staff should be able to *rais
 
 Maker-checker. Every finance company wants it eventually. The interesting part is what happens to your codebase when you build it.
 
+From the field, it looks like this:
+
+<figure>
+  <video src="/blog/approval-workflow-demo.mp4" poster="/blog/approval-workflow-demo-poster.png" controls muted playsinline preload="none" aria-label="Demo: a staff member submits a new daily loan for approval and the manager approves it from the Approvals Inbox" style="max-width: 360px; margin-inline: auto; display: block; border-radius: 16px;"></video>
+  <figcaption>What the user sees: staff submit, the request waits, a manager approves from the inbox.</figcaption>
+</figure>
+
 ## The shadow-schema trap
 
 The instinctive design is a `pending_loans` table. Staff writes go there instead; the approve button copies the row across into `loans`.
