@@ -127,6 +127,13 @@ const config: KeywordLandingConfig = {
           >
             how to run a Diwali chit without a notebook
           </Link>
+          , and see how{" "}
+          <Link
+            to="/blog/diwali-chit-late-joiners-catch-up"
+            className="text-secondary hover:underline"
+          >
+            late joiners catch up on one shared calendar
+          </Link>
           .
         </>,
       ],
@@ -140,6 +147,7 @@ const config: KeywordLandingConfig = {
       "Collect daily, weekly or monthly, in any amount on daily schemes",
       "Pay out a bonus, a fixed amount, or goods you describe",
       "Track several slots for one customer",
+      "Run everyone on one calendar, with catch-up for late joiners",
       "Handle withdrawals without rewriting past payments",
       "Show the product under your own name, in your staff's language",
       "Close every subscription with a record of what was handed over",
@@ -166,6 +174,10 @@ const config: KeywordLandingConfig = {
     {
       q: "What if a customer takes money out before Diwali?",
       a: "Record it as a withdrawal. Their past payments stay as they were, the app shows Paid In, Withdrawn and Customer Savings, and the customer tops the savings back up before the scheme matures. You can also give an advance against their savings.",
+    },
+    {
+      q: "Can a customer join a Diwali chit late?",
+      a: "Yes. A scheme can run on one calendar for every customer — for example Diwali to Diwali. A late joiner's first payment catches up the missed periods, oldest first, with no late fee on them, and everyone still matures together at Diwali.",
     },
     {
       q: "Is it only for Diwali?",
