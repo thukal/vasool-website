@@ -1,0 +1,140 @@
+<!doctype html>
+<!-- Demo clip: multi-branch — switch branch, cash by branch, a short handover
+     recorded with a reason. Labels from en.json (branch.*, branchCash.*,
+     cashHandover.*). Staff and branch names are made up. -->
+<html><head><meta charset="utf-8"><meta name="clip-duration" content="18">
+<link rel="stylesheet" href="clip-base.css"><script src="clip-base.js"></script>
+<style>
+.sheet { position:absolute; left:0; right:0; bottom:0; background:#fff; border-radius:20px 20px 0 0; padding:18px 16px 140px; box-shadow:0 -8px 30px rgba(0,0,0,.2); }
+.sheet h3 { font-size:18px; }
+.sheet .sub { font-size:13px; color:var(--mute); margin:4px 0 12px; }
+.opt { display:flex; justify-content:space-between; align-items:center; padding:13px 12px; border-radius:12px; font-size:15px; font-weight:600; border:1.5px solid var(--line); margin-bottom:8px; }
+.opt.on { border-color:var(--teal); background:#f0fdfa; color:var(--teal-d); }
+.bbar { background:#ccfbf1; color:var(--teal-d); font-size:13px; font-weight:700; padding:8px 16px; display:flex; justify-content:space-between; }
+.tile { flex:1; background:#fff; border-radius:12px; padding:10px 12px; box-shadow:0 1px 3px rgba(15,23,42,.08); }
+.tile .k { font-size:11px; color:var(--mute); }
+.tile .v { font-size:18px; font-weight:800; margin-top:2px; }
+.short { color:var(--red); font-weight:800; }
+.pill.ok { background:#dcfce7; color:var(--green); }
+</style></head>
+<body>
+
+<section class="scene" id="s1">
+  <div class="status"><span>9:41</span><b>78</b></div>
+  <div class="bar">Dashboard</div>
+  <div class="bbar"><span id="bname">Branch · All branches</span><span>Change</span></div>
+  <div class="wrap" id="dash">
+    <div style="display:flex;gap:10px;margin-bottom:12px">
+      <div class="tile"><div class="k">Collected today</div><div class="v" id="t1">₹55,000</div></div>
+      <div class="tile"><div class="k">Customers</div><div class="v" id="t2">412</div></div>
+    </div>
+    <div class="card">
+      <div class="row"><span class="k">Daily loans</span><span class="v" id="t3">186</span></div>
+      <div class="row"><span class="k">Weekly loans</span><span class="v" id="t4">142</span></div>
+    </div>
+  </div>
+  <div class="dim" id="dim1"></div>
+  <div class="sheet" id="sheet">
+    <h3>Switch branch</h3>
+    <div class="sub">The whole app shows only this branch</div>
+    <div class="opt" id="oAll">All branches <span class="k" style="font-size:12px">Current</span></div>
+    <div class="opt" id="oS">Salem</div>
+    <div class="opt">Erode</div>
+  </div>
+  <div class="caption" id="cap1">One login.<br>Pick a branch — the whole app follows.</div>
+</section>
+
+<section class="scene" id="s2">
+  <div class="status"><span>9:41</span><b>78</b></div>
+  <div class="bar"><span class="back">←</span>Cash by branch</div>
+  <div class="wrap">
+    <div class="hint" style="padding:0 4px 10px">How much cash each branch holds, and who holds it</div>
+    <div class="teal-card"><div class="small">Cash with staff</div><div class="big">₹55,000</div><div class="small">Each branch's cash is kept separate.</div></div>
+    <div class="card">
+      <div class="row"><span><b>Salem</b><br><span class="k" style="font-size:12px">2 staff</span></span><span class="v">₹40,000</span></div>
+      <div class="row"><span><b>Erode</b><br><span class="k" style="font-size:12px">1 staff</span></span><span class="v">₹15,000</span></div>
+    </div>
+    <div class="card" id="kcard" style="opacity:0">
+      <div class="row"><span><b>Karthik M</b></span><span class="v">₹25,000</span></div>
+      <div class="row"><span class="k">Salem: ₹10,000</span><span class="k">Erode: ₹15,000</span></div>
+    </div>
+  </div>
+  <div class="caption">Cash kept per branch —<br>never mixed.</div>
+</section>
+
+<section class="scene" id="s3">
+  <div class="status"><span>9:41</span><b>78</b></div>
+  <div class="bar"><span class="back">←</span>Cash Handover</div>
+  <div class="tabs"><span>All</span><span class="on">To confirm (1)</span><span>Short / Excess</span></div>
+  <div class="dim" id="dim3" style="opacity:1"></div>
+  <div class="dialog" style="opacity:1;top:140px">
+    <h3>Confirm cash received</h3>
+    <p>Priya S sent ₹30,000 (Evening)</p>
+    <div class="k" style="font-size:13px;color:var(--mute)">Amount you counted</div>
+    <div class="field" id="cnt">₹</div>
+    <div id="diff" style="opacity:0;font-size:14px;margin:4px 0 8px" class="short">−₹500 short</div>
+    <div id="rsn" style="opacity:0">
+      <div class="k" style="font-size:13px;color:var(--mute)">Reason</div>
+      <div class="field" id="rtext" style="font-weight:600"></div>
+    </div>
+    <div class="actions"><span style="color:var(--mute)">Reject</span><span id="recv">Received</span></div>
+  </div>
+  <div class="caption">Short at handover?<br>A reason is required.</div>
+</section>
+
+<section class="scene" id="s4">
+  <div class="status"><span>9:41</span><b>78</b></div>
+  <div class="bar"><span class="back">←</span>Cash Handover</div>
+  <div class="tabs"><span>All</span><span>To confirm</span><span class="on">Short / Excess</span></div>
+  <div class="wrap">
+    <div class="card">
+      <div class="row"><span><b>Priya S → Ravi K</b><br><span class="k" style="font-size:12px">Salem · Evening · Received</span></span><span class="short">−₹500 short</span></div>
+      <div class="row"><span class="k">Reason</span><span style="font-size:13px">Change given to a customer</span></div>
+      <div class="row"><span class="k">Verified</span><span class="pill pend" id="vp">Not verified</span></div>
+    </div>
+  </div>
+  <div class="caption">The difference stays on record<br>until it's verified.</div>
+</section>
+
+<section class="scene end" id="s5">
+  <h1>More branches. Not more counting.</h1>
+  <p>Cash per branch, every handover recorded.<br>Set up around how your branches run.</p>
+  <div class="brand">Vasool</div>
+  <div class="url">vasool.app/features</div>
+</section>
+
+<script>
+const SCENES = [["s1", 0, 4.4], ["s2", 4.4, 8.2], ["s3", 8.2, 13.0], ["s4", 13.0, 15.4], ["s5", 15.4, 18.2]];
+function update(t) {
+  // s1: sheet slides up, Salem picked, dashboard narrows
+  const up = ease(ramp(t, 0.5, 0.9)), down = ease(ramp(t, 2.3, 2.7));
+  $("sheet").style.transform = `translateY(${(1 - up + down) * 100}%)`;
+  $("dim1").style.opacity = (up - down) * 0.9;
+  const picked = t >= 1.9;
+  $("oS").className = picked ? "opt on" : "opt";
+  $("oAll").className = picked ? "opt" : "opt on";
+  const salem = t >= 2.5;
+  $("bname").textContent = salem ? "Branch · Salem" : "Branch · All branches";
+  $("t1").textContent = salem ? "₹40,000" : "₹55,000";
+  $("t2").textContent = salem ? "268" : "412";
+  $("t3").textContent = salem ? "121" : "186";
+  $("t4").textContent = salem ? "93" : "142";
+  // s2: one collector's cash split by branch
+  show("kcard", t, 6.0, 6.4);
+  // s3: counted amount typed, shortage shown, reason entered
+  const typed = "₹29,500";
+  const n = Math.max(0, Math.min(typed.length, Math.floor((t - 9.0) / 0.12) + 1));
+  $("cnt").textContent = t < 9.0 ? "₹" : typed.slice(0, n);
+  show("diff", t, 10.0, 10.3);
+  show("rsn", t, 10.4, 10.7);
+  const reason = "Change given to a customer";
+  const m = Math.max(0, Math.min(reason.length, Math.floor((t - 10.8) / 0.045)));
+  $("rtext").textContent = reason.slice(0, m);
+  $("recv").style.textDecoration = t > 12.3 && t < 12.7 ? "underline" : "none";
+  // s4: admin verifies
+  const ver = t >= 14.3;
+  $("vp").className = ver ? "pill ok" : "pill pend";
+  $("vp").textContent = ver ? "Verified" : "Not verified";
+}
+</script>
+</body></html>
