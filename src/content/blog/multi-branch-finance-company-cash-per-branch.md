@@ -13,6 +13,8 @@ Most loan apps handle branches as a label on a report. Vasool treats a branch as
 
 Here's how that works in practice.
 
+<figure><video src="/blog/multi-branch-cash-demo.mp4" poster="/blog/multi-branch-cash-demo-poster.png" controls muted playsinline preload="none" aria-label="Vasool demo: switching to one branch, cash by branch, and a short cash handover recorded with a reason" style="max-width: 360px; margin-inline: auto; display: block; border-radius: 16px;"></video><figcaption>Switch branch, see cash per branch, and record a short handover with a reason.</figcaption></figure>
+
 ## 1. One login, and a branch switch that narrows everything
 
 Owners don't want a separate login for every branch. In Vasool there's **one company and one login**. A branch bar at the top lets you pick a branch, and the whole app then shows only that branch:
@@ -30,7 +32,7 @@ If you want the thinking behind how branch reports add up, we wrote about it in 
 
 This is the part that matters most. When a collector covers two branches, their cash in hand is **split by branch**, built from the collections, expenses and transfers behind it. The owner gets a **Cash by branch** screen showing how much cash each branch holds and who is holding it.
 
-So a collector who took ₹40,000 in Salem and ₹15,000 in Erode doesn't show "₹55,000 with Karthik". They show both, separately, and each branch's total stays right.
+So a collector who took ₹10,000 in Salem and ₹15,000 in Erode doesn't show "₹25,000 with Karthik". They show both, separately, and each branch's total stays right.
 
 > A rupee collected in one branch should never be able to pay for a shortage in another.
 
