@@ -1,0 +1,104 @@
+<!doctype html>
+<!-- Demo clip: chit commission on the P&L — expected / collected / outstanding,
+     the per-auction breakdown, and the members still owing (PDF). Labels from
+     en.json (reports.pl_cc_*, reports.pl_net_profit). Group and member names
+     are made up; the numbers add up across scenes. -->
+<html><head><meta charset="utf-8"><meta name="clip-duration" content="16">
+<link rel="stylesheet" href="clip-base.css"><script src="clip-base.js"></script>
+<style>
+.tiles { display:flex; gap:8px; margin:10px 0 12px; }
+.tile { flex:1; background:#f8fafc; border-radius:10px; padding:9px 10px; }
+.tile .k { font-size:11px; color:var(--mute); }
+.tile .v { font-size:16px; font-weight:800; margin-top:2px; }
+.barbg { height:10px; background:var(--line); border-radius:999px; overflow:hidden; }
+.barfg { height:100%; background:var(--teal); width:0; }
+.ar .nm { font-weight:700; font-size:14px; }
+.ar .sub { font-size:12px; color:var(--mute); margin-top:2px; }
+.nums { display:flex; gap:10px; font-size:12px; margin-top:4px; }
+.nums b { font-weight:800; }
+.doc { background:#fff; margin:14px; border-radius:6px; padding:16px; box-shadow:0 4px 18px rgba(15,23,42,.15); }
+.doc h4 { font-size:14px; margin-bottom:2px; }
+.doc .sub { font-size:11px; color:var(--mute); margin-bottom:10px; }
+.doc .row { font-size:13px; padding:9px 0; }
+</style></head>
+<body>
+
+<section class="scene" id="s1">
+  <div class="status"><span>9:41</span><b>78</b></div>
+  <div class="bar"><span class="back">←</span>Profit &amp; Loss</div>
+  <div class="wrap">
+    <div class="card">
+      <div class="row"><span class="k">November 2026</span><span class="v">Net Profit / Loss</span></div>
+      <div class="row"><span>Chit Commission</span><span class="v" id="cc">₹0</span></div>
+      <div class="row"><span>Late Fees</span><span class="v">₹2,400</span></div>
+    </div>
+    <div class="card" id="panel" style="padding:12px 16px">
+      <div style="font-weight:800;font-size:15px">Chit commission</div>
+      <div class="tiles">
+        <div class="tile"><div class="k">Expected</div><div class="v">₹48,000</div></div>
+        <div class="tile"><div class="k">Collected</div><div class="v" id="col" style="color:var(--green)">₹0</div></div>
+        <div class="tile"><div class="k">Outstanding</div><div class="v" id="out" style="color:#b45309">₹48,000</div></div>
+      </div>
+      <div class="barbg"><div class="barfg" id="bar"></div></div>
+      <div class="hint" style="padding:6px 0 0" id="pct">0% collected</div>
+    </div>
+  </div>
+  <div class="caption">Expected, collected, outstanding —<br>for every month.</div>
+</section>
+
+<section class="scene" id="s2">
+  <div class="status"><span>9:41</span><b>78</b></div>
+  <div class="bar"><span class="back">←</span>Chit commission</div>
+  <div class="wrap">
+    <div class="card">
+      <div class="row ar" id="r1"><div><div class="nm">10 Lakh · Group-2</div><div class="sub">Collecting</div>
+        <div class="nums"><span>Expected <b>₹20,000</b></span><span>Collected <b>₹17,500</b></span><span>Pending <b style="color:#b45309">₹2,500</b></span></div></div></div>
+      <div class="row ar" id="r2"><div><div class="nm">5 Lakh · Group-4</div><div class="sub">Closed</div>
+        <div class="nums"><span>Expected <b>₹12,500</b></span><span>Collected <b>₹12,500</b></span><span>Pending <b>₹0</b></span></div></div></div>
+      <div class="row ar" id="r3"><div><div class="nm">2 Lakh · Group-7</div><div class="sub">Collecting</div>
+        <div class="nums"><span>Expected <b>₹10,000</b></span><span>Collected <b>₹6,000</b></span><span>Pending <b style="color:#b45309">₹4,000</b></span></div></div></div>
+      <div class="row ar" id="r4"><div><div class="nm">1 Lakh · Group-9</div><div class="sub">Not auctioned yet</div>
+        <div class="nums"><span>Expected <b>₹5,500</b></span><span>Collected <b>₹0</b></span><span>Pending <b style="color:#b45309">₹5,500</b></span></div></div></div>
+    </div>
+  </div>
+  <div class="caption">Tap through to every auction.</div>
+</section>
+
+<section class="scene" id="s3" style="background:#e2e8f0">
+  <div class="status"><span>9:41</span><b>78</b></div>
+  <div class="bar"><span class="back">←</span>P&amp;L PDF</div>
+  <div class="doc">
+    <h4>2 Lakh · Group-7 · Cycle 6</h4>
+    <div class="sub">Members still owing · Pending ₹4,000</div>
+    <div class="row" id="m1"><span>Anitha S</span><span class="v">₹1,000</span></div>
+    <div class="row" id="m2"><span>Babu R</span><span class="v">₹1,000</span></div>
+    <div class="row" id="m3"><span>Chitra M</span><span class="v">₹1,000</span></div>
+    <div class="row" id="m4"><span>Dinesh P</span><span class="v">₹1,000</span></div>
+  </div>
+  <div class="caption">The PDF lists who still owes —<br>your Monday call list.</div>
+</section>
+
+<section class="scene end" id="s4">
+  <h1>Know which commission is profit yet.</h1>
+  <p>Counted by auction month,<br>as it comes in.<br>Set up around your commission rules.</p>
+  <div class="brand">Vasool · Agent Chit</div>
+  <div class="url">vasool.app/chit-fund-and-lending-app</div>
+</section>
+
+<script>
+const SCENES = [["s1", 0, 5.0], ["s2", 5.0, 9.6], ["s3", 9.6, 13.2], ["s4", 13.2, 16.2]];
+const inr = (n) => "₹" + Math.round(n).toLocaleString("en-IN");
+function update(t) {
+  const p = ease(ramp(t, 0.8, 3.2));
+  const col = Math.round(36000 * p / 500) * 500;
+  $("col").textContent = inr(col);
+  $("cc").textContent = inr(col);
+  $("out").textContent = inr(48000 - col);
+  $("bar").style.width = (75 * p) + "%";
+  $("pct").textContent = Math.round(col / 480) + "% collected";
+  show("r1", t, 5.3); show("r2", t, 5.6); show("r3", t, 5.9); show("r4", t, 6.2);
+  $("r3").style.background = t > 7.6 && t < 9.4 ? "#f0fdfa" : "";
+  show("m1", t, 10.0); show("m2", t, 10.3); show("m3", t, 10.6); show("m4", t, 10.9);
+}
+</script>
+</body></html>
