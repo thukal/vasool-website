@@ -81,7 +81,7 @@ No surprises at the door, and no arguments about where a number came from.
 
 ## Setting it up
 
-The per-day late fee is set per loan when you create it, in a Charges Configuration section: a per-day amount and the grace days. Loans without it behave exactly as before. It can be switched on for your company on request, and it sits alongside the [other loan types](/loan-types) you already run.
+The per-day late fee is set per loan when you create it, in a Charges Configuration section: a per-day amount and the grace days. Loans without it behave exactly as before. You can also choose a flat amount or a percentage instead; we compare all three in [per day, flat or percentage late fees](/blog/loan-late-fee-per-day-flat-or-percentage). It can be switched on for your company on request, and it sits alongside the [other loan types](/loan-types) you already run.
 
 ## Frequently asked questions
 

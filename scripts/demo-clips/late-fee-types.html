@@ -1,0 +1,109 @@
+<!doctype html>
+<!-- Demo clip: flat / percentage / per day late charges. Scene 1 copies the
+     Charges Configuration card (CreateEMILoan, emi.chargeType_*). Scenes 2-3
+     are explainer cards, not app screens. The sums match calculateLateChargeEMIAsOf
+     and calculateWeeklyLateFeePending, and the tables in the post. -->
+<html><head><meta charset="utf-8"><meta name="clip-duration" content="18">
+<link rel="stylesheet" href="clip-base.css"><script src="clip-base.js"></script>
+<style>
+.switch { width:46px; height:28px; border-radius:14px; background:#cbd5e1; position:relative; }
+.knob { position:absolute; top:3px; left:3px; width:22px; height:22px; border-radius:11px; background:#fff; }
+.seg { display:flex; gap:6px; margin:8px 0; }
+.seg span { flex:1; text-align:center; border:1.5px solid var(--line); border-radius:10px; padding:9px 0; font-size:13px; font-weight:700; color:var(--mute); }
+.seg span.on { background:var(--teal); border-color:var(--teal); color:#fff; }
+.lbl { font-size:13px; color:var(--mute); }
+.two { display:flex; gap:10px; } .two > div { flex:1; }
+.plain { padding:64px 18px 0; }
+.plain h2 { font-size:24px; line-height:1.25; }
+.plain .sub { font-size:14px; color:var(--mute); margin:6px 0 18px; }
+.late { background:#fff; border-radius:14px; padding:12px 16px; margin-bottom:14px; display:flex; justify-content:space-between; font-weight:800; font-size:17px; }
+.m { background:#fff; border-radius:14px; padding:14px 16px; margin-bottom:10px; }
+.m .top { display:flex; justify-content:space-between; align-items:center; font-size:15px; font-weight:700; }
+.m .amt { font-size:21px; font-weight:800; }
+.track { height:8px; border-radius:999px; background:var(--line); margin-top:10px; overflow:hidden; }
+.fill { height:100%; background:var(--teal); width:0; }
+.g { background:#fff; border-radius:14px; padding:16px; margin-bottom:14px; }
+.g .t { font-size:16px; font-weight:800; }
+.days { display:flex; gap:6px; margin:12px 0; }
+.days i { flex:1; height:34px; border-radius:8px; background:#fef3c7; color:#b45309; font:700 13px/34px -apple-system,sans-serif; text-align:center; }
+.days i.free { background:#f1f5f9; color:#94a3b8; }
+.sum { display:flex; justify-content:space-between; font-size:15px; font-weight:700; }
+</style></head>
+<body>
+<section class="scene" id="s1">
+  <div class="status"><span>9:41</span><b>78</b></div>
+  <div class="bar"><span class="back">←</span>Charges Configuration</div>
+  <div class="wrap">
+    <div class="card" style="padding:14px 16px">
+      <div style="display:flex;justify-content:space-between;align-items:center;font-weight:800;font-size:16px">Late Charges<span class="switch" id="sw"><span class="knob" id="knob"></span></span></div>
+      <div id="cfg" style="opacity:0;margin-top:14px">
+        <div class="lbl">Charge Type</div>
+        <div class="seg"><span id="c0">Flat Amount</span><span id="c1">Percentage</span><span id="c2">Per Day</span></div>
+        <div class="hint" id="hint" style="min-height:30px"></div>
+        <div class="two"><div><div class="lbl" id="al">Amount (₹)</div><div class="field" id="amt"></div></div><div><div class="lbl">Grace Days</div><div class="field">3</div></div></div>
+      </div>
+    </div>
+  </div>
+  <div class="caption">Three ways to charge.<br>Set on each loan.</div>
+</section>
+
+<section class="scene" id="s2">
+  <div class="plain">
+    <h2>One EMI, three late fees</h2>
+    <div class="sub">EMI ₹12,000 · due 1 Dec · 3 grace days</div>
+    <div class="late"><span id="pd"></span><span id="dl" style="color:#b45309"></span></div>
+    <div class="m"><div class="top"><span>Flat ₹500</span><span class="amt" id="a0"></span></div><div class="track"><div class="fill" id="f0"></div></div></div>
+    <div class="m"><div class="top"><span>5% of the EMI</span><span class="amt" id="a1"></span></div><div class="track"><div class="fill" id="f1"></div></div></div>
+    <div class="m"><div class="top"><span>₹100 per day</span><span class="amt" id="a2"></span></div><div class="track"><div class="fill" id="f2"></div></div></div>
+  </div>
+  <div class="caption" id="cap2"></div>
+</section>
+
+<section class="scene" id="s3">
+  <div class="plain">
+    <h2>Check how grace counts</h2>
+    <div class="sub">7 days late · 2 grace days · ₹50 per day</div>
+    <div class="g"><div class="t">Daily and weekly loans</div>
+      <div class="days"><i class="free">1</i><i class="free">2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i></div>
+      <div class="sum"><span>5 days × ₹50</span><span>₹250</span></div></div>
+    <div class="g" id="g2"><div class="t">EMI loans</div>
+      <div class="days"><i>1</i><i>2</i><i>3</i><i>4</i><i>5</i><i>6</i><i>7</i></div>
+      <div class="sum"><span>7 days × ₹50</span><span>₹350</span></div></div>
+  </div>
+  <div class="caption">Tell the borrower on day one.</div>
+</section>
+
+<section class="scene end" id="s4">
+  <h1>Your late-fee rule, on every loan.</h1>
+  <p>Flat, percentage or per day.<br>Set up around how you lend.</p>
+  <div class="brand">Vasool</div>
+  <div class="url">vasool.app/loan-types</div>
+</section>
+<script>
+const SCENES = [["s1", 0, 5.0], ["s2", 5.0, 11.4], ["s3", 11.4, 15.2], ["s4", 15.2, 18.2]];
+const HINTS = ["Fixed penalty per missed EMI (e.g., ₹500)", "Percentage of EMI as penalty (e.g., 5%)", "Daily penalty after grace period (e.g., ₹100/day)"];
+const VALS = ["500", "5", "100"];
+const CASES = [["Paid 3 Dec", 2, [0, 0, 0], "Inside grace: no fee at all."], ["Paid 5 Dec", 4, [500, 600, 400], "Four days late:<br>per day costs least."], ["Paid 20 Dec", 19, [500, 600, 1900], "Nineteen days late:<br>per day keeps growing."]];
+function update(t) {
+  const on = ease(ramp(t, 0.6, 0.9));
+  $("knob").style.left = (3 + 18 * on) + "px";
+  $("sw").style.background = on > 0.5 ? "#0d9488" : "#cbd5e1";
+  show("cfg", t, 0.9, 1.2);
+  const k = t < 2.3 ? 0 : t < 3.5 ? 1 : 2;
+  for (let i = 0; i < 3; i++) $("c" + i).className = i === k ? "on" : "";
+  $("hint").textContent = HINTS[k];
+  $("al").textContent = k === 1 ? "Rate (%)" : "Amount (₹)";
+  $("amt").textContent = VALS[k];
+  const c = t < 6.9 ? 0 : t < 9.0 ? 1 : 2, start = [5.2, 6.9, 9.0][c], p = ease(ramp(t, start, start + 0.6));
+  $("pd").textContent = CASES[c][0];
+  $("dl").textContent = CASES[c][1] + " days late";
+  $("cap2").innerHTML = CASES[c][3];
+  for (let i = 0; i < 3; i++) {
+    const from = c ? CASES[c - 1][2][i] : 0, v = from + (CASES[c][2][i] - from) * p;
+    $("a" + i).textContent = "₹" + (Math.round(v / 10) * 10).toLocaleString("en-IN");
+    $("f" + i).style.width = (v / 1900 * 100) + "%";
+  }
+  show("g2", t, 12.6, 13.0);
+}
+</script>
+</body></html>
