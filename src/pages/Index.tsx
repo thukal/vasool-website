@@ -7,6 +7,7 @@ import LoanTypesSection from "@/components/LoanTypesSection";
 import FeaturesHighlight from "@/components/FeaturesHighlight";
 import RegulatedLending from "@/components/RegulatedLending";
 import StaffHighlight from "@/components/StaffHighlight";
+import CustomerShowcase from "@/components/CustomerShowcase";
 import FAQSection, { useHomeFaq } from "@/components/FAQSection";
 import CTA from "@/components/CTA";
 import Footer from "@/components/Footer";
@@ -74,6 +75,7 @@ const Index = () => {
       <FeaturesHighlight />
       <RegulatedLending />
       <StaffHighlight />
+      <CustomerShowcase />
       <FAQSection />
       <CTA />
       <Footer />

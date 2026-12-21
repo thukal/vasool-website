@@ -296,3 +296,109 @@
 .prose tbody tr:nth-child(even) {
   background-color: hsl(var(--muted) / 0.4);
 }
+
+/* ---------------------------------------------------------------------------
+   Customer showcase marquee (src/components/CustomerShowcase.tsx)
+   Each row is a track holding two identical groups; the track slides by
+   exactly -50% (one group) per loop, so the join is invisible. Transform-only
+   animation keeps it on the compositor.
+   --------------------------------------------------------------------------- */
+.marquee-row {
+  --marquee-gap: 0.75rem;
+  overflow: hidden;
+  padding: 0.5rem 0; /* room for the hover lift + shadow */
+  -webkit-mask-image: linear-gradient(to right, transparent 0, #000 9%, #000 91%, transparent 100%);
+  mask-image: linear-gradient(to right, transparent 0, #000 9%, #000 91%, transparent 100%);
+  outline: none;
+}
+
+.marquee-row:focus-visible {
+  outline: 2px solid hsl(var(--ring));
+  outline-offset: -2px;
+}
+
+.marquee-track {
+  display: flex;
+  width: max-content;
+  will-change: transform;
+  animation: marquee-slide var(--marquee-duration, 40s) linear var(--marquee-delay, 0s) infinite;
+}
+
+.marquee-row[data-direction="ltr"] .marquee-track {
+  animation-direction: reverse;
+}
+
+.marquee-group {
+  display: flex;
+  flex-shrink: 0;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.marquee-card {
+  display: flex;
+  align-items: center;
+  flex-shrink: 0;
+  height: 2.25rem;
+  margin-right: var(--marquee-gap); /* margin (not gap) keeps both groups exactly equal width */
+  padding: 0 0.875rem;
+  white-space: nowrap;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  line-height: 1.5;
+  color: hsl(var(--foreground) / 0.88);
+  background: hsl(var(--card));
+  border: 1px solid hsl(var(--border));
+  border-radius: 9999px;
+  box-shadow: var(--shadow-card);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.marquee-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-card-hover);
+  border-color: hsl(var(--secondary) / 0.35);
+}
+
+@media (min-width: 640px) {
+  .marquee-row { --marquee-gap: 1rem; }
+  .marquee-card { height: 2.75rem; padding: 0 1.25rem; font-size: 0.9375rem; }
+}
+
+@media (min-width: 1024px) {
+  .marquee-card { height: 3rem; padding: 0 1.5rem; font-size: 1rem; }
+}
+
+/* Pause: hovering/focusing/pressing a row, or while the section is off-screen. */
+@media (hover: hover) {
+  .marquee-row:hover .marquee-track { animation-play-state: paused; }
+}
+.marquee-row:focus-within .marquee-track,
+.marquee-row:active .marquee-track,
+[data-offscreen="true"] .marquee-track {
+  animation-play-state: paused;
+}
+
+@keyframes marquee-slide {
+  from { transform: translate3d(0, 0, 0); }
+  to { transform: translate3d(-50%, 0, 0); }
+}
+
+/* Reduced motion: no animation. Each row becomes a static, swipe/keyboard-
+   scrollable strip showing every name once (the loop clone is removed). */
+@media (prefers-reduced-motion: reduce) {
+  .marquee-row {
+    overflow-x: auto;
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+  .marquee-track {
+    animation: none !important;
+    will-change: auto;
+    padding: 0 1rem;
+  }
+  .marquee-group[data-marquee-clone] { display: none; }
+  .marquee-card { transition: none; }
+  .marquee-card:hover { transform: none; }
+}
