@@ -1,0 +1,80 @@
+<!doctype html>
+<!-- Demo clip: a Diwali chit customer who has been paying on paper is entered
+     late; her payments are recorded on their real dates. Labels from en.json
+     (savingsChit.fixedCalendar.*, savingsChit.recordPayment). Made-up name. -->
+<html><head><meta charset="utf-8"><meta name="clip-duration" content="17">
+<link rel="stylesheet" href="clip-base.css"><script src="clip-base.js"></script>
+<style>
+.note { position:absolute; left:34px; right:34px; top:120px; background:#fffdf3; border:1px solid #e7dfbf; border-radius:8px; padding:22px 22px 14px 40px; box-shadow:0 10px 26px rgba(15,23,42,.14); font-family:"Bradley Hand","Noteworthy",cursive; }
+.note:before { content:""; position:absolute; left:28px; top:0; bottom:0; width:1.5px; background:#f3b4b4; }
+.note h3 { font-size:22px; margin-bottom:8px; }
+.note div { display:flex; justify-content:space-between; font-size:20px; padding:9px 0; border-bottom:1px solid #dfe7f2; }
+.sheet { position:absolute; left:0; right:0; bottom:0; height:520px; background:#fff; border-radius:20px 20px 0 0; padding:20px 18px; box-shadow:0 -8px 30px rgba(0,0,0,.2); }
+.sheet h3 { font-size:18px; margin-bottom:14px; }
+.lbl { font-size:13px; color:var(--mute); }
+</style></head>
+<body>
+<section class="scene" id="s1">
+  <div class="note"><h3>Meena K · Diwali chit</h3>
+    <div><span>15 Nov</span><span>₹100 ✓</span></div><div><span>22 Nov</span><span>₹100 ✓</span></div><div><span>29 Nov</span><span>₹100 ✓</span></div><div><span>6 Dec</span><span>₹100 ✓</span></div><div style="border:0"><span>13 Dec</span><span>₹100 ✓</span></div></div>
+  <div class="caption">She's paid every Sunday.<br>She's just not in the app yet.</div>
+</section>
+
+<section class="scene" id="s2">
+  <div class="status"><span>9:41</span><b>78</b></div>
+  <div class="bar"><span class="back">←</span>Create Diwali Chit</div>
+  <div class="wrap">
+    <div class="card">
+      <div class="row"><span class="k">Customer</span><span class="v">Meena K</span></div>
+      <div class="row"><span class="k">Scheme</span><span class="v">Diwali Chit 2027</span></div>
+      <div class="row"><span class="k">Join date</span><span class="v">14 Dec 2026</span></div>
+    </div>
+    <div class="amber"><b>5 weeks already passed — catch-up ₹500</b></div>
+    <div class="card" style="margin-top:12px;padding:12px 16px"><div class="lbl">First payment</div><div class="field" id="fp"></div></div>
+    <div class="btn" id="create">Create</div>
+  </div>
+  <div class="caption">Already paid on paper?<br>Set the first payment to ₹0.</div>
+</section>
+
+<section class="scene" id="s3">
+  <div class="status"><span>9:41</span><b>78</b></div>
+  <div class="bar"><span class="back">←</span>Subscription Details</div>
+  <div class="wrap">
+    <div style="font-weight:800;font-size:15px;margin:4px 4px 8px">Repayment Schedule</div>
+    <div class="card" id="sched"></div>
+  </div>
+  <div class="dim" id="dim"></div>
+  <div class="sheet" id="sheet"><h3>Record Payment</h3>
+    <div class="lbl">Amount (₹) *</div><div class="field" id="amt"></div>
+    <div class="lbl" style="margin-top:12px">Date *</div><div class="field">15/11/2026</div>
+    <div class="btn" id="rec" style="margin-top:18px">Record Payment</div></div>
+  <div class="caption" id="cap3"></div>
+</section>
+
+<section class="scene end" id="s4">
+  <h1>Move your Diwali chit off paper, <span style="white-space:nowrap">mid-season.</span></h1>
+  <p>Every payment on its real date.<br>Set up around your scheme's rules.</p>
+  <div class="brand">Vasool · Diwali Chit</div>
+  <div class="url">vasool.app/diwali-chit-app</div>
+</section>
+<script>
+const SCENES = [["s1", 0, 3.2], ["s2", 3.2, 6.8], ["s3", 6.8, 14.2], ["s4", 14.2, 17.2]];
+const WEEKS = ["15 Nov", "22 Nov", "29 Nov", "6 Dec", "13 Dec", "20 Dec", "27 Dec"];
+function update(t) {
+  $("fp").textContent = t < 4.7 ? "₹500" : t < 4.95 ? "₹" : "₹0";
+  $("create").style.transform = t > 6.0 && t < 6.25 ? "scale(0.97)" : "none";
+  const up = ease(ramp(t, 8.0, 8.4)) - ease(ramp(t, 10.4, 10.8));
+  $("sheet").style.transform = `translateY(${(1 - up) * 105}%)`;
+  $("dim").style.opacity = up;
+  $("amt").textContent = t < 8.9 ? "₹" : t < 9.05 ? "₹1" : t < 9.2 ? "₹10" : "₹100";
+  $("rec").style.transform = t > 10.0 && t < 10.25 ? "scale(0.97)" : "none";
+  $("cap3").innerHTML = t < 10.6 ? "Tap a week. Record it<br>on the day she really paid." : "Every week paid,<br>every date true.";
+  $("sched").innerHTML = WEEKS.map((d, i) => {
+    const paid = i < 5 && t >= (i === 0 ? 10.6 : 11.0 + i * 0.4);
+    const [c, l] = paid ? ["paid", "Paid"] : i < 5 ? ["due", "Overdue"] : ["pend", "Pending"];
+    const tap = i === 0 && t > 7.6 && t < 8.1 ? "background:#f0fdfa" : "";
+    return `<div class="row" style="${tap}"><span class="k">Week ${i + 1} · ${d}</span><span class="pill ${c}">${l}</span></div>`;
+  }).join("");
+}
+</script>
+</body></html>
