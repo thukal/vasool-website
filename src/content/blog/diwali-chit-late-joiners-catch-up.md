@@ -45,7 +45,7 @@ When they pay:
 - The catch-up is credited to the **missed periods, oldest first**, so every week from the start shows as paid.
 - It's recorded on the **day they actually joined**, not backdated.
 - There is **no late fee** on catch-up periods. They weren't late; they joined late.
-- Payments dated before their join date are refused, so nobody can accidentally record a payment from before they were a customer.
+- Payments dated before the **scheme's start date** are refused, so nothing can land outside the calendar.
 
 The customer's real join date is kept separately, and shown wherever their enrolment date appears. You always know who joined in week one and who joined in week six.
 
@@ -58,7 +58,23 @@ Here's the whole flow in 15 seconds — setting the calendar, enrolling a late j
 
 > A late joiner isn't a late payer. The app should know the difference, so your customer never gets a late fee for weeks before they joined.
 
-## 3. Everyone matures together
+## 3. Already paying, but not in the app yet?
+
+Not everyone who is entered late has joined late. Say your scheme started on 15 November and you've been writing Meena's ₹100 in a notebook every Sunday. You add her to the app on 14 December. She doesn't owe a catch-up. She has already paid it.
+
+In that case, record what really happened:
+
+1. **Enrol her with a first payment of ₹0**, instead of the catch-up amount the app fills in.
+2. **Tap each week she has paid** and record the payment with its **real date**, back to the scheme's start.
+
+Each week shows as paid, and her payment history carries the dates from your notebook. This makes it practical to move a running Diwali chit from paper to the app mid-season.
+
+<figure>
+  <video src="/blog/diwali-backdated-payments-demo.mp4" poster="/blog/diwali-backdated-payments-demo-poster.png" controls muted playsinline preload="none" aria-label="Demo: a customer who has been paying on paper is enrolled with no first payment, then her five earlier weekly payments are recorded on their real dates" style="max-width: 360px; margin-inline: auto; display: block; border-radius: 16px;"></video>
+  <figcaption>Moving a paying customer from the notebook to the app, with every payment on its real date.</figcaption>
+</figure>
+
+## 4. Everyone matures together
 
 Because every subscription runs on the same calendar, every customer reaches maturity at the same time. That means **one handover**: one day to hand out cash, gold coins, sarees or sweet boxes, and mark each subscription Redeemed with a note of what was given.
 
@@ -66,11 +82,11 @@ It also makes planning easier. You know months in advance exactly how much is du
 
 When the calendar has ended, Vasool stops new enrolments into that scheme, so nobody joins a Diwali chit that has already finished.
 
-## 4. Copy it for next year
+## 5. Copy it for next year
 
 A Diwali chit is a yearly habit. When this year's scheme is done, **Copy for next year** creates the same scheme on next year's calendar — same amount, same frequency, same payout — ready for the first enrolment after the festival.
 
-## 5. Your scheme, your rules
+## 6. Your scheme, your rules
 
 This is the same principle behind everything in Vasool: the app is **set up around how you run your scheme**, not the other way round.
 
@@ -109,9 +125,9 @@ No. Vasool charges no late fee on catch-up periods, because the customer joined 
 
 Yes. With Same dates for all customers, every subscription in the Vasool scheme starts and ends on one calendar.
 
-### Can I reuse this year's Diwali chit next year?
+### Can I add old Diwali chit payments from my notebook?
 
-Yes. Vasool's Copy for next year creates the same scheme on next year's dates.
+Yes. Vasool lets you record each payment on its real date, back to the scheme's start date, even if you add the customer later.
 
 ---
 
