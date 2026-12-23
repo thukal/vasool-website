@@ -1,0 +1,95 @@
+<!doctype html>
+<!-- Demo clip: asking for last month's profit by voice. Card labels from
+     en.json (voiceAnswer.businessPnl.*, reports.pl_cc_*). Figures are made up
+     and add up: earnings 4,82,000 − expenses 1,36,500 = 3,45,500. -->
+<html><head><meta charset="utf-8"><meta name="clip-duration" content="17">
+<link rel="stylesheet" href="clip-base.css"><script src="clip-base.js"></script>
+<style>
+.mic { width:84px; height:84px; border-radius:42px; background:var(--teal); margin:0 auto; display:flex; align-items:center; justify-content:center; box-shadow:0 0 0 0 rgba(13,148,136,.35); }
+.mic svg { width:34px; height:34px; fill:#fff; }
+.wave { display:flex; justify-content:center; gap:5px; height:46px; align-items:center; margin:22px 0 10px; }
+.wave i { width:6px; border-radius:3px; background:var(--teal); }
+.said { text-align:center; font-size:20px; font-weight:700; min-height:56px; padding:0 20px; }
+.lbl2 { text-align:center; font-size:13px; color:var(--mute); margin-top:6px; }
+.big2 { font-size:30px; font-weight:800; color:var(--green); }
+.tiles { display:flex; gap:8px; margin:10px 0; }
+.tile { flex:1; background:#f8fafc; border-radius:10px; padding:9px 10px; }
+.tile .k { font-size:11px; color:var(--mute); } .tile .v { font-size:16px; font-weight:800; margin-top:2px; }
+</style></head>
+<body>
+<section class="scene" id="s1">
+  <div class="status"><span>9:41</span><b>78</b></div>
+  <div class="bar">Dashboard</div>
+  <div style="padding-top:110px">
+    <div class="mic" id="mic"><svg viewBox="0 0 24 24"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V21h2v-3.1A7 7 0 0 0 19 11z"/></svg></div>
+    <div class="wave" id="wave"></div>
+    <div class="said" id="said"></div>
+    <div class="lbl2" id="lis">Listening…</div>
+  </div>
+  <div class="caption">Tap the mic and ask.</div>
+</section>
+
+<section class="scene" id="s2">
+  <div class="status"><span>9:41</span><b>78</b></div>
+  <div class="bar">Dashboard</div>
+  <div class="wrap">
+    <div class="card" style="padding:14px 16px">
+      <div style="font-weight:800;font-size:17px">Profit &amp; Loss</div>
+      <div class="hint" style="padding:2px 0 6px">Net profit · November 2026</div>
+      <div class="big2" id="net">₹3,45,500</div>
+      <div class="tiles"><div class="tile"><div class="k">Earnings</div><div class="v">₹4,82,000</div></div><div class="tile"><div class="k">Expenses</div><div class="v">₹1,36,500</div></div></div>
+      <div id="lines" style="opacity:0">
+        <div class="row"><span class="k">Interest</span><span class="v">₹2,10,000</span></div>
+        <div class="row"><span class="k">Chit commission</span><span class="v">₹2,30,000</span></div>
+        <div class="row"><span class="k">Late Fees</span><span class="v">₹42,000</span></div>
+        <div class="row"><span class="k">Investor Interest</span><span class="v" style="color:var(--red)">−₹75,000</span></div>
+        <div class="row"><span class="k">Office Rent</span><span class="v" style="color:var(--red)">−₹25,000</span></div>
+      </div>
+      <div class="btn ghost" id="open" style="margin:12px 0 4px">Open Profit &amp; Loss</div>
+    </div>
+  </div>
+  <div class="caption">The whole business,<br>read out in seconds.</div>
+</section>
+
+<section class="scene" id="s3">
+  <div class="status"><span>9:41</span><b>78</b></div>
+  <div class="bar"><span class="back">←</span>Profit &amp; Loss</div>
+  <div class="wrap">
+    <div class="card">
+      <div class="row"><span class="k">November 2026</span><span class="v">Net Profit / Loss ₹3,45,500</span></div>
+      <div class="row"><span>Chit Commission</span><span class="v">₹2,30,000</span></div>
+    </div>
+    <div class="card" style="padding:12px 16px">
+      <div style="font-weight:800;font-size:15px">Chit commission</div>
+      <div class="tiles"><div class="tile"><div class="k">Expected</div><div class="v">₹2,60,000</div></div><div class="tile"><div class="k">Collected</div><div class="v" style="color:var(--green)">₹2,30,000</div></div><div class="tile"><div class="k">Outstanding</div><div class="v" style="color:#b45309">₹30,000</div></div></div>
+      <div style="height:10px;background:var(--line);border-radius:999px;overflow:hidden"><div style="height:100%;width:88%;background:var(--teal)"></div></div>
+      <div class="hint" style="padding:6px 0 0">88% collected</div>
+    </div>
+  </div>
+  <div class="caption">Same month, full detail,<br>one tap away.</div>
+</section>
+
+<section class="scene end" id="s4">
+  <h1>Ask your books,<br>out loud.</h1>
+  <p>Loans and chits, in your language.<br>Set up around how you run the business.</p>
+  <div class="brand">Vasool</div>
+  <div class="url">vasool.app/features</div>
+</section>
+<script>
+const SCENES = [["s1", 0, 5.0], ["s2", 5.0, 11.2], ["s3", 11.2, 14.2], ["s4", 14.2, 17.2]];
+const Q = "“What was last month's profit?”";
+function update(t) {
+  const n = Math.max(0, Math.min(Q.length, Math.floor((t - 1.0) / 0.07)));
+  $("said").textContent = Q.slice(0, n);
+  const live = t > 0.8 && t < 3.6;
+  $("wave").innerHTML = Array.from({ length: 13 }, (_, i) => {
+    const h = live ? 8 + 30 * Math.abs(Math.sin(t * 9 + i * 0.8)) * Math.abs(Math.sin(i * 1.7 + t * 3)) : 6;
+    return `<i style="height:${h.toFixed(1)}px"></i>`;
+  }).join("");
+  $("mic").style.boxShadow = live ? `0 0 0 ${(10 + 8 * Math.abs(Math.sin(t * 4))).toFixed(1)}px rgba(13,148,136,.18)` : "none";
+  $("lis").textContent = t < 3.8 ? "Listening…" : "Working it out…";
+  show("lines", t, 6.6, 7.1);
+  $("open").style.transform = t > 10.3 && t < 10.55 ? "scale(0.97)" : "none";
+}
+</script>
+</body></html>
