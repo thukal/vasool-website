@@ -1,0 +1,71 @@
+<!doctype html>
+<!-- Demo clip: Chit Staff-wise Report. Labels from en.json (reports.chitStaff.*).
+     Staff and member names are made up. Ravi: due 3,68,000 − collected 3,12,000
+     = pending 56,000 (85%): 4 pending (46,000) + 2 part-paid (10,000). -->
+<html><head><meta charset="utf-8"><meta name="clip-duration" content="17">
+<link rel="stylesheet" href="clip-base.css"><script src="clip-base.js"></script>
+<style>
+.step { display:flex; justify-content:space-between; align-items:center; background:#fff; border-radius:12px; padding:10px 16px; margin-bottom:10px; font-weight:800; }
+.step span { color:var(--teal); font-size:20px; }
+.seg { display:flex; gap:6px; margin-bottom:10px; } .seg span { flex:1; text-align:center; border-radius:10px; padding:8px 0; font-size:13px; font-weight:700; border:1.5px solid var(--line); color:var(--mute); background:#fff; }
+.seg span.on { background:var(--teal); border-color:var(--teal); color:#fff; }
+.sc { background:#fff; border-radius:14px; padding:12px 16px; margin-bottom:10px; box-shadow:0 1px 3px rgba(15,23,42,.08); }
+.sc .nm { display:flex; justify-content:space-between; font-weight:800; font-size:15px; }
+.sc .sub { font-size:12px; color:var(--mute); margin:2px 0 8px; }
+.g4 { display:grid; grid-template-columns:1fr 1fr 1fr; gap:6px; font-size:11px; color:var(--mute); }
+.g4 b { display:block; font-size:14px; color:var(--ink); }
+.tl { display:flex; gap:8px; margin:6px 0 12px; } .tl div { flex:1; background:#fff; border-radius:12px; padding:9px 10px; border:1.5px solid transparent; opacity:.95; }
+.tl div.on { border-color:var(--teal); background:#f0fdfa; }
+.tl .k { font-size:11px; color:var(--mute); } .tl .v { font-size:15px; font-weight:800; }
+</style></head>
+<body>
+<section class="scene" id="s1">
+  <div class="status"><span>9:41</span><b>78</b></div>
+  <div class="bar"><span class="back">←</span>Chit Staff-wise Report</div>
+  <div class="wrap">
+    <div class="seg"><span class="on">Month</span><span>Custom range</span></div>
+    <div class="step"><span>‹</span>December 2026<span>›</span></div>
+    <div class="sc" id="r1"><div class="nm">Ravi K<span style="color:var(--teal)">85%</span></div><div class="sub">42 tickets · 46 installments</div>
+      <div class="g4"><div>Due<b>₹3,68,000</b></div><div>Collected<b>₹3,12,000</b></div><div>Pending<b style="color:#b45309">₹56,000</b></div></div>
+      <div class="hint" style="padding:6px 0 0">Received in period ₹3,30,000</div></div>
+    <div class="sc" id="r2"><div class="nm">Priya S<span style="color:var(--teal)">94%</span></div><div class="sub">35 tickets · 38 installments</div>
+      <div class="g4"><div>Due<b>₹2,80,000</b></div><div>Collected<b>₹2,64,000</b></div><div>Pending<b style="color:#b45309">₹16,000</b></div></div></div>
+    <div class="sc" id="r3"><div class="nm">Unassigned<span style="color:var(--mute)">50%</span></div><div class="sub">2 tickets · 2 installments</div>
+      <div class="g4"><div>Due<b>₹16,000</b></div><div>Collected<b>₹8,000</b></div><div>Pending<b style="color:#b45309">₹8,000</b></div></div></div>
+  </div>
+  <div class="caption">Every collector's month,<br>on one screen.</div>
+</section>
+
+<section class="scene" id="s2">
+  <div class="status"><span>9:41</span><b>78</b></div>
+  <div class="bar"><span class="back">←</span>Ravi K</div>
+  <div class="wrap">
+    <div class="tl"><div id="t1"><div class="k">Collected</div><div class="v">40</div></div><div id="t2"><div class="k">Partial paid</div><div class="v">2</div></div><div id="t3"><div class="k">Pending</div><div class="v">4</div></div></div>
+    <div class="card" id="list"></div>
+  </div>
+  <div class="caption" id="cap2"></div>
+</section>
+
+<section class="scene end" id="s3">
+  <h1>Know who collected, and who to chase.</h1>
+  <p>Due, collected, pending, received.<br>Set up around how you assign members.</p>
+  <div class="brand">Vasool · Agent Chit</div>
+  <div class="url">vasool.app/chit-fund-and-lending-app</div>
+</section>
+<script>
+const SCENES = [["s1", 0, 6.0], ["s2", 6.0, 14.0], ["s3", 14.0, 17.2]];
+const PAID = [["Anitha S · 10 Lakh G-2", "Paid 3 Dec"], ["Babu R · 5 Lakh G-4", "Paid 4 Dec"], ["Chitra M · 5 Lakh G-4", "Paid 6 Dec"], ["Dinesh P · 2 Lakh G-7", "Paid 6 Dec"], ["Ezhil V · 2 Lakh G-7", "Paid 7 Dec"]];
+const PEND = [["Faisal A · 10 Lakh G-2", "Due 5 Dec", "₹20,000"], ["Geetha N · 5 Lakh G-4", "Due 8 Dec", "₹12,500"], ["Kumar J · 1 Lakh G-9", "Due 9 Dec", "₹2,500"], ["Indira L · 2 Lakh G-7", "Due 10 Dec", "₹11,000"]];
+function update(t) {
+  show("r1", t, 0.6); show("r2", t, 1.0); show("r3", t, 1.4);
+  $("r1").style.background = t > 4.6 ? "#f0fdfa" : "#fff";
+  const pend = t >= 9.2;
+  $("t1").className = pend ? "" : "on"; $("t3").className = pend ? "on" : "";
+  $("t3").style.transform = t > 8.9 && t < 9.15 ? "scale(0.95)" : "none";
+  $("list").innerHTML = pend
+    ? PEND.map(([n, d, a]) => `<div class="row"><span>${n}<br><span class="k" style="font-size:12px">${d}</span></span><span class="pill due">${a}</span></div>`).join("")
+    : PAID.map(([n, d]) => `<div class="row"><span>${n}<br><span class="k" style="font-size:12px">${d}</span></span><span class="pill paid">Collected</span></div>`).join("");
+  $("cap2").innerHTML = pend ? "Tap Pending:<br>your list for tomorrow." : "Open any collector.";
+}
+</script>
+</body></html>
