@@ -25,25 +25,25 @@ A bar shows the **% collected**, so you can tell at a glance whether this month 
 
 > Expected is a promise. Collected is profit. Outstanding is a list of people to call.
 
-## 1. Collected commission counts as soon as it's paid
+## 1. Collected commission counts as soon as a member pays in full
 
-Commission already in hand is your money. So Vasool counts it in **Net Profit / Loss** as members pay, without waiting for the auction cycle to close. A group that's fully paid but still marked collecting no longer hides its commission from you.
+Commission already in hand is your money. So Vasool counts it in **Net Profit / Loss** as each member pays in full, without waiting for the auction cycle to close. A group that's fully paid but still marked collecting no longer hides its commission from you.
 
 ## 2. A month's commission belongs to that month's auctions
 
 If a member pays in early December for a November auction, that commission belongs to **November**. Vasool counts commission against the **auction month**, so November's P&L always matches November's breakdown, and late payers don't make December look better than it was.
 
-## 3. Part payments cover the member's share first
+## 3. Part payments keep the commission blocked
 
-When a member pays only part of an instalment, the payment covers **their own share first**. The commission is treated as the last part to come in. So you never see odd fractions like ₹252.69 of commission collected. It stays pending until the member pays past it.
+When a member pays only part of an instalment, none of their commission counts yet. It stays **Blocked** until they pay the instalment in full. You never see odd fractions like ₹252.69 of commission collected, and the P&L never counts money that might not arrive.
 
 ## 4. Commission from a winner's payout counts when you pay it out
 
-Some groups take commission from the **winner's prize** instead of from every member. Vasool counts that commission **only once the payout is handed over**. Declaring a winner isn't the same as earning from them, and the P&L knows the difference. The panel also notes how much of Collected came from winners' payouts.
+Some groups take commission from the **winner's prize** instead of from every member. Vasool counts that commission **only once the payout is handed over in full**. Declaring a winner isn't the same as earning from them, and the P&L knows the difference. The panel also notes how much of Collected came from winners' payouts.
 
 ## 5. Tap through to every auction
 
-Tap the commission line and you get a short list of every auction in the period: **Expected**, **Collected** and **Pending**, with each auction marked **Closed**, **Collecting** or **Not auctioned yet**.
+Tap the commission line and you get a short list of every auction in the period: **Expected**, **Collected** and **Blocked**, with each auction marked **Closed**, **Collecting** or **Not auctioned yet**.
 
 The **PDF export** goes further: totals, a table by group (ordered by chit value, so 2 Lakh comes before 10 Lakh), and every auction with **the members still owing** on it. That's the page to hand your collector on Monday morning. Excel exports carry a chit commission section too.
 
@@ -69,7 +69,7 @@ What a period's auctions should earn in commission. Vasool includes auctions not
 
 ### When does chit commission count as profit?
 
-As soon as it's collected. Vasool counts collected commission in Net Profit / Loss without waiting for the cycle to close.
+As soon as a member pays in full. Vasool counts it in Net Profit / Loss without waiting for the cycle to close; part-paid commission stays blocked.
 
 ### Which month does a late commission payment count in?
 

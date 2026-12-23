@@ -40,7 +40,7 @@ So a collector who took ₹10,000 in Salem and ₹15,000 in Erode doesn't show "
 
 Cash moves up in two steps, and Vasool records both:
 
-1. **Agent → Leader.** At the end of a session (morning or evening), the collector taps **Give to Manager**, enters the amount and sends it to their branch leader. The leader confirms by entering **the amount they counted**.
+1. **Agent → Leader.** When the collector is back, they tap **Give to Manager**, enters the amount and sends it to their branch leader. The leader confirms by entering **the amount they counted**.
 2. **Leader → Admin.** The leader settles with the admin. The admin enters **Handed in by leader** and **Counted by you**.
 
 If the counted amount doesn't match, the app shows the shortage or excess on the spot and **asks for a reason**. Only the counted amount is settled. The difference stays on record for good, under a **Short / Excess** tab, until an admin marks it **Verified** with a note.
