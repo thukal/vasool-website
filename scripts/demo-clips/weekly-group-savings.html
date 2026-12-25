@@ -1,0 +1,91 @@
+<!doctype html>
+<!-- Demo clip: weekly group loan with savings. Labels from en.json
+     (groupSavingsDue.*, savingsHeld.*, weeklyLoanCloseFromGroupSavings.*).
+     Made-up names and numbers. -->
+<html><head><meta charset="utf-8"><meta name="clip-duration" content="19">
+<link rel="stylesheet" href="clip-base.css"><script src="clip-base.js"></script>
+<style>
+.lc { background:#fff; border-radius:14px; padding:14px 16px; margin-bottom:10px; box-shadow:0 1px 3px rgba(15,23,42,.08); }
+.lc .nm { display:flex; justify-content:space-between; align-items:center; font-weight:800; font-size:16px; }
+.lc .amt { font-size:22px; font-weight:800; }
+.lc .sub { font-size:12px; color:var(--mute); margin-top:3px; }
+.sheet { position:absolute; left:0; right:0; bottom:0; background:#fff; border-radius:20px 20px 0 0; padding:20px 18px 140px; box-shadow:0 -8px 30px rgba(0,0,0,.2); }
+.sheet h3 { font-size:18px; margin-bottom:12px; }
+.lbl { font-size:13px; color:var(--mute); }
+.stats { display:flex; gap:8px; margin-bottom:10px; } .stats div { flex:1; background:#fff; border-radius:12px; padding:9px 10px; box-shadow:0 1px 3px rgba(15,23,42,.08); }
+.stats .k { font-size:11px; color:var(--mute); } .stats .v { font-size:16px; font-weight:800; }
+.chips { display:flex; gap:6px; margin-bottom:10px; } .chips span { border-radius:999px; padding:6px 12px; font-size:12px; font-weight:700; background:#fff; border:1.5px solid var(--line); color:var(--mute); }
+.chips span.on { background:var(--teal); border-color:var(--teal); color:#fff; }
+.cc { display:flex; gap:12px; align-items:center; background:#fff; border-radius:14px; padding:11px 14px; margin-bottom:8px; box-shadow:0 1px 3px rgba(15,23,42,.08); }
+.av { width:38px; height:38px; border-radius:19px; background:#ccfbf1; color:var(--teal-d); font-weight:800; display:flex; align-items:center; justify-content:center; }
+.cc .nm { font-weight:800; font-size:14px; } .cc .sv { color:#b45309; font-size:12px; font-weight:700; margin-top:2px; }
+</style></head>
+<body>
+<section class="scene" id="s1">
+  <div class="status"><span>9:41</span><b>78</b></div>
+  <div class="bar"><span class="back">←</span>Today's Collections</div>
+  <div class="wrap">
+    <div class="lc"><div class="nm">Lakshmi R<span class="pill due" id="p1">Due</span></div>
+      <div class="amt">₹500</div><div class="sub">₹400 loan + ₹100 savings · Group Thendral</div></div>
+    <div class="lc"><div class="nm">Kavitha S<span class="pill due" id="p2">Due</span></div>
+      <div class="amt">₹500</div><div class="sub">₹400 loan + ₹100 savings · Group Thendral</div></div>
+  </div>
+  <div class="caption">Staff see the full ask:<br>loan plus savings.</div>
+</section>
+
+<section class="scene" id="s2">
+  <div class="status"><span>9:41</span><b>78</b></div>
+  <div class="bar"><span class="back">←</span>Kavitha S</div>
+  <div class="dim" style="opacity:.9"></div>
+  <div class="sheet"><h3>Record Payment</h3>
+    <div class="lbl">Amount (₹) *</div><div class="field" id="amt"></div>
+    <div class="amber" id="warn" style="opacity:0;margin-top:10px">₹450 is less than ₹500. Savings ₹100 is taken first, so only ₹350 goes to the loan.</div>
+  </div>
+  <div class="caption">Paid short? The split is<br>shown before you save.</div>
+</section>
+
+<section class="scene" id="s3">
+  <div class="status"><span>9:41</span><b>78</b></div>
+  <div class="bar"><span class="back">←</span>Savings Held</div>
+  <div class="wrap">
+    <div class="stats"><div><div class="k">Total held</div><div class="v">₹48,600</div></div><div><div class="k">Customers</div><div class="v">42</div></div><div><div class="k">Groups</div><div class="v">4</div></div></div>
+    <div class="chips"><span class="on">All (42)</span><span>Thendral (12)</span><span>Malar (10)</span></div>
+    <div class="cc"><div class="av">L</div><div style="flex:1"><div class="nm">Lakshmi R</div><div class="sv">Savings ₹2,400</div></div><span class="pill paid">Loan active</span></div>
+    <div class="cc"><div class="av">M</div><div style="flex:1"><div class="nm">Meena K</div><div class="sv">Savings ₹2,100</div></div><span class="pill pend">Loan closed</span></div>
+    <div class="cc"><div class="av">K</div><div style="flex:1"><div class="nm">Kavitha S</div><div class="sv">Savings ₹1,800</div></div><span class="pill paid">Loan active</span></div>
+  </div>
+  <div class="caption">See who holds how much,<br>group by group.</div>
+</section>
+
+<section class="scene" id="s4">
+  <div class="status"><span>9:41</span><b>78</b></div>
+  <div class="bar"><span class="back">←</span>Weekly Loan · Devi P</div>
+  <div class="wrap"><div class="btn ghost">Close from Group Savings</div></div>
+  <div class="dim" style="opacity:.9"></div>
+  <div class="dialog" style="opacity:1" id="d1"><h3>Close from Group Savings</h3>
+    <p>Pull ₹1,200 shortfall from the paying members' savings? This will zero out this loan and debit each member's savings balance proportionally.</p>
+    <div class="actions"><span style="color:var(--mute)">Cancel</span><span id="pull">Pull &amp; Close</span></div></div>
+  <div class="dialog" id="d2"><h3>Loan closed</h3><p>Shortfall of ₹1,200 covered.<br><br>Pulled from 4 member(s), ₹300 each.</p></div>
+  <div class="caption">The group's promise,<br>kept in a few taps.</div>
+</section>
+
+<section class="scene end" id="s5">
+  <h1>Group loans, the way your groups work.</h1>
+  <p>Savings kept apart from the loan.<br>Set up around your group's rules.</p>
+  <div class="brand">Vasool</div>
+  <div class="url">vasool.app/weekly-collection-app</div>
+</section>
+<script>
+const SCENES = [["s1", 0, 3.8], ["s2", 3.8, 8.2], ["s3", 8.2, 11.8], ["s4", 11.8, 16.0], ["s5", 16.0, 19.2]];
+function update(t) {
+  const paid = t >= 2.2;
+  $("p1").className = paid ? "pill paid" : "pill due"; $("p1").textContent = paid ? "Paid ₹500" : "Due";
+  const typed = "₹450", n = Math.max(0, Math.min(typed.length, Math.floor((t - 4.6) / 0.15) + 1));
+  $("amt").textContent = t < 4.6 ? "₹" : typed.slice(0, n);
+  show("warn", t, 5.6, 6.0);
+  $("pull").style.textDecoration = t > 13.6 && t < 14.0 ? "underline" : "none";
+  const done = ease(ramp(t, 14.0, 14.3));
+  $("d1").style.opacity = 1 - done; $("d2").style.opacity = done;
+}
+</script>
+</body></html>
