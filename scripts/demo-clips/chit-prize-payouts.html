@@ -1,0 +1,92 @@
+<!doctype html>
+<!-- Demo clip: Prize Payout Report + a staff member settling a prize from the
+     cash they hold. Labels from en.json (reports.prizePayout.*, chitPayouts.*,
+     staffWallet.*). Made-up names. Murugan: payable 1,61,500; given 1,00,000;
+     staff gives 40,000 → paid 1,40,000, pending 21,500 (87% given). -->
+<html><head><meta charset="utf-8"><meta name="clip-duration" content="17">
+<link rel="stylesheet" href="clip-base.css"><script src="clip-base.js"></script>
+<style>
+.step { display:flex; justify-content:space-between; align-items:center; background:#fff; border-radius:12px; padding:10px 16px; margin-bottom:10px; font-weight:800; }
+.step span { color:var(--teal); font-size:20px; }
+.chips { display:flex; gap:6px; margin-bottom:10px; } .chips span { border-radius:999px; padding:6px 14px; font-size:13px; font-weight:700; background:#fff; border:1.5px solid var(--line); color:var(--mute); }
+.chips span.on { background:var(--teal); border-color:var(--teal); color:#fff; }
+.wc { background:#fff; border-radius:14px; padding:12px 16px; margin-bottom:10px; box-shadow:0 1px 3px rgba(15,23,42,.08); }
+.wc .nm { display:flex; justify-content:space-between; font-weight:800; font-size:15px; }
+.wc .sub { font-size:12px; color:var(--mute); margin:2px 0 8px; }
+.g3 { display:grid; grid-template-columns:1fr 1fr 1fr; gap:6px; font-size:11px; color:var(--mute); } .g3 b { display:block; font-size:14px; color:var(--ink); }
+.sheet { position:absolute; left:0; right:0; bottom:0; background:#fff; border-radius:20px 20px 0 0; padding:20px 18px 130px; box-shadow:0 -8px 30px rgba(0,0,0,.2); }
+.sheet h3 { font-size:18px; margin-bottom:4px; }
+.lbl { font-size:13px; color:var(--mute); margin-top:12px; }
+.src { display:flex; justify-content:space-between; border:1.5px solid var(--line); border-radius:12px; padding:11px 12px; margin-top:6px; font-size:14px; font-weight:700; }
+.src.on { border-color:var(--teal); background:#f0fdfa; }
+.src span { font-weight:600; font-size:12px; color:var(--mute); }
+</style></head>
+<body>
+<section class="scene" id="s1">
+  <div class="status"><span>9:41</span><b>78</b></div>
+  <div class="bar"><span class="back">←</span>Prize Payout Report</div>
+  <div class="wrap">
+    <div class="step"><span>‹</span>December 2026<span>›</span></div>
+    <div class="chips"><span class="on">All</span><span>Pending</span><span>Paid</span></div>
+    <div class="wc"><div class="nm">Murugan K<span class="pill part" id="st1">Part paid</span></div><div class="sub">2 Lakh · Group-7 · Cycle 6 · <span id="gv">62% given</span></div>
+      <div class="g3"><div>Payable<b>₹1,61,500</b></div><div>Paid<b id="pd">₹1,00,000</b></div><div>Pending<b id="pn" style="color:#b45309">₹61,500</b></div></div></div>
+    <div class="wc"><div class="nm">Selvi R<span class="pill paid">Paid</span></div><div class="sub">5 Lakh · Group-4 · Cycle 9</div>
+      <div class="g3"><div>Payable<b>₹4,15,000</b></div><div>Paid<b>₹4,15,000</b></div><div>Pending<b>₹0</b></div></div></div>
+    <div class="wc"><div class="nm">Arjun V<span class="pill due">Pending</span></div><div class="sub">1 Lakh · Group-9 · Cycle 3</div>
+      <div class="g3"><div>Payable<b>₹82,000</b></div><div>Paid<b>₹0</b></div><div>Pending<b style="color:#b45309">₹82,000</b></div></div></div>
+  </div>
+  <div class="caption" id="cap1">Every winner this month:<br>paid, part paid, pending.</div>
+</section>
+
+<section class="scene" id="s2">
+  <div class="status"><span>9:41</span><b>78</b></div>
+  <div class="bar"><span class="back">←</span>Prize payouts</div>
+  <div class="wrap">
+    <div class="wc"><div class="nm">Murugan K<span class="pill part">Partial</span></div><div class="sub">Payable ₹1,61,500 · Given ₹1,00,000</div>
+      <div class="row" style="padding:8px 0 4px"><span class="k">Balance</span><span class="v">₹61,500</span></div></div>
+  </div>
+  <div class="dim" id="dim" style="opacity:.9"></div>
+  <div class="sheet" id="sheet">
+    <h3>Settle · Murugan K</h3><div class="hint" style="padding:0">Balance left ₹61,500</div>
+    <div class="lbl">Pay from</div>
+    <div class="src on" id="srcA">Cash in Hand<span>Available: ₹48,000</span></div>
+    <div class="src">Ravi K · UPI<span>Available: ₹12,000</span></div>
+    <div class="lbl">Amount</div><div class="field" id="amt">₹</div>
+    <div class="btn" id="go" style="margin-top:14px">Settle</div>
+  </div>
+  <div class="caption" id="cap2">Collectors pay their own winners,<br>from the cash they hold.</div>
+</section>
+
+<section class="scene end" id="s3">
+  <h1>Every prize, paid by the right person.</h1>
+  <p>From their own cash, never more.<br>Set up around how you hand over prizes.</p>
+  <div class="brand">Vasool · Agent Chit</div>
+  <div class="url">vasool.app/chit-fund-and-lending-app</div>
+</section>
+<script>
+const SCENES = [["s1", 0, 4.6], ["s2", 4.6, 10.4], ["s1", 10.4, 14.0], ["s3", 14.0, 17.2]];
+function render(t) {
+  const op = { s1: 0, s2: 0, s3: 0 };
+  for (const [id, a, b] of SCENES) {
+    const fin = a === 0 ? 1 : ease(ramp(t, a - FADE / 2, a + FADE / 2));
+    const fout = 1 - ease(ramp(t, b - FADE / 2, b + FADE / 2));
+    op[id] = Math.max(op[id], Math.min(fin, fout));
+  }
+  for (const id in op) $(id).style.opacity = op[id];
+  update(t);
+}
+function update(t) {
+  const typed = "₹40,000", n = Math.max(0, Math.min(typed.length, Math.floor((t - 6.6) / 0.12) + 1));
+  $("amt").textContent = t < 6.6 ? "₹" : typed.slice(0, n);
+  $("go").style.transform = t > 8.6 && t < 8.85 ? "scale(0.97)" : "none";
+  $("cap2").innerHTML = t < 8.9 ? "Collectors pay their own winners,<br>from the cash they hold." : "Never more than they hold.";
+  if (t > 8.9) { $("go").textContent = "Given ✓"; } else { $("go").textContent = "Settle"; }
+  const done = t >= 10.4;
+  $("pd").textContent = done ? "₹1,40,000" : "₹1,00,000";
+  $("pn").textContent = done ? "₹21,500" : "₹61,500";
+  $("gv").textContent = done ? "87% given" : "62% given";
+  $("pd").style.color = done && t < 12.2 ? "var(--teal)" : "";
+  $("cap1").innerHTML = done ? "The report catches up<br>straight away." : "Every winner this month:<br>paid, part paid, pending.";
+}
+</script>
+</body></html>
