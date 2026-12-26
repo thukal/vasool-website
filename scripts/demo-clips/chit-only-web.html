@@ -1,0 +1,84 @@
+<!doctype html>
+<!-- Demo clip: the web app for a chit-only business, shown as a browser window
+     (a 760×560 desktop page scaled into the 390-wide clip). Labels from the
+     web app / en.json. Cycle numbers match chit-month-edit.html: ₹2,00,000 ·
+     20 members, discount ₹30,000 → each member pays ₹8,500. -->
+<html><head><meta charset="utf-8"><meta name="clip-duration" content="17">
+<link rel="stylesheet" href="clip-base.css"><script src="clip-base.js"></script>
+<style>
+.win { position:absolute; left:8px; top:96px; width:374px; height:560px; border-radius:10px; overflow:hidden; background:#fff; box-shadow:0 12px 30px rgba(15,23,42,.25); }
+.chrome { height:22px; background:#e2e8f0; display:flex; align-items:center; gap:5px; padding:0 8px; }
+.chrome i { width:8px; height:8px; border-radius:4px; background:#cbd5e1; }
+.chrome b { flex:1; margin-left:8px; height:13px; border-radius:7px; background:#fff; font:600 8px/13px -apple-system,sans-serif; color:var(--mute); padding-left:8px; }
+.page { width:603px; height:880px; transform:scale(0.62); transform-origin:0 0; display:flex; background:var(--bg); }
+.side { width:132px; background:#0f766e; color:#ccfbf1; padding:18px 0; font-size:15px; }
+.side .logo { color:#fff; font-weight:800; font-size:20px; padding:0 16px 18px; }
+.side div.it { padding:11px 16px; } .side div.on { background:rgba(255,255,255,.15); color:#fff; font-weight:700; }
+.main { flex:1; padding:20px 16px; }
+.main h2 { font-size:22px; margin-bottom:14px; }
+.tiles { display:flex; gap:10px; margin-bottom:14px; } .tiles div { flex:1; background:#fff; border-radius:12px; padding:12px 14px; box-shadow:0 1px 3px rgba(15,23,42,.08); }
+.tiles .k { font-size:13px; color:var(--mute); } .tiles .v { font-size:22px; font-weight:800; margin-top:3px; }
+.tb { background:#fff; border-radius:12px; box-shadow:0 1px 3px rgba(15,23,42,.08); overflow:hidden; font-size:14px; }
+.tb .r { display:grid; grid-template-columns:1.5fr 1fr 1fr 1fr; padding:13px 12px; border-bottom:1px solid var(--line); }
+.tb .r.h { font-weight:700; color:var(--mute); font-size:13px; background:#f8fafc; }
+.tb .r span:not(:first-child) { text-align:right; }
+.title { position:absolute; left:16px; right:16px; top:58px; text-align:center; font-weight:800; font-size:17px; color:var(--ink); }
+.caption { bottom:22px; }
+</style></head>
+<body>
+<section class="scene" id="s1" style="background:#e2e8f0">
+  <div class="title">Vasool on the web · chit-only business</div>
+  <div class="win"><div class="chrome"><i></i><i></i><i></i><b>yourcompany.vasool.app</b></div>
+    <div class="page"><div class="side"><div class="logo">Vasool</div><div class="it on">Dashboard</div><div class="it">Chit Groups</div><div class="it">Chit Collections</div><div class="it">Prize Payouts</div><div class="it">Reports</div><div class="it">Accounts</div></div>
+      <div class="main"><h2>Dashboard</h2>
+        <div class="tiles"><div><div class="k">Chit groups</div><div class="v">18</div></div><div><div class="k">Collecting</div><div class="v">15</div></div></div><div class="tiles"><div><div class="k">Collected this month</div><div class="v">₹24,60,000</div></div></div>
+        <div class="tb"><div class="r h"><span>Chit Staff-wise Report · Dec</span><span>Due</span><span>Collected</span><span>Pending</span></div>
+          <div class="r"><span>Ravi K</span><span>₹3,68,000</span><span>₹3,12,000</span><span>₹56,000</span></div>
+          <div class="r"><span>Priya S</span><span>₹2,80,000</span><span>₹2,64,000</span><span>₹16,000</span></div></div></div></div></div>
+  <div class="caption">Chit screens only —<br>no empty loan menus.</div>
+</section>
+
+<section class="scene" id="s2" style="background:#e2e8f0">
+  <div class="title">Declare a cycle from the desk</div>
+  <div class="win"><div class="chrome"><i></i><i></i><i></i><b>yourcompany.vasool.app/chits</b></div>
+    <div class="page"><div class="side"><div class="logo">Vasool</div><div class="it">Dashboard</div><div class="it on">Chit Groups</div><div class="it">Chit Collections</div><div class="it">Prize Payouts</div><div class="it">Reports</div><div class="it">Accounts</div></div>
+      <div class="main"><h2>2 Lakh · Group-7 · Declare cycle 3</h2>
+        <div class="tb" style="padding:6px 0">
+          <div class="r" style="grid-template-columns:1fr 1fr"><span>Chit value</span><span>₹2,00,000 · 20 members</span></div>
+          <div class="r" style="grid-template-columns:1fr 1fr"><span>Winner</span><span>Murugan K</span></div>
+          <div class="r" style="grid-template-columns:1fr 1fr"><span>Discount</span><span><b id="disc" style="border:2px solid var(--teal);border-radius:8px;padding:4px 10px">₹</b></span></div>
+          <div class="r" style="grid-template-columns:1fr 1fr;border:0" id="prev"><span><b>Preview · each member pays</b></span><span><b style="color:var(--teal);font-size:18px">₹8,500</b></span></div></div>
+        <div class="btn" id="dec" style="margin-top:14px;width:200px;font-size:15px;padding:11px">Declare</div></div></div></div>
+  <div class="caption">Declare by discount,<br>with a preview first.</div>
+</section>
+
+<section class="scene" id="s3" style="background:#e2e8f0">
+  <div class="title">Reports in chit words</div>
+  <div class="win"><div class="chrome"><i></i><i></i><i></i><b>yourcompany.vasool.app/reports</b></div>
+    <div class="page"><div class="side"><div class="logo">Vasool</div><div class="it">Dashboard</div><div class="it">Chit Groups</div><div class="it">Chit Collections</div><div class="it">Prize Payouts</div><div class="it on">Reports</div><div class="it">Accounts</div></div>
+      <div class="main"><h2>Outstanding Balance</h2>
+        <div class="tb"><div class="r h"><span>Tickets</span><span>Dues billed</span><span>Paid</span><span>Pending</span></div>
+          <div class="r" id="o1"><span>Anitha S · 2 Lakh G-7</span><span>₹25,500</span><span>₹17,000</span><span>₹8,500</span></div>
+          <div class="r" id="o2"><span>Babu R · 5 Lakh G-4</span><span>₹62,500</span><span>₹62,500</span><span>₹0</span></div>
+          <div class="r" id="o3"><span>Chitra M · 1 Lakh G-9</span><span>₹16,500</span><span>₹11,000</span><span>₹5,500</span></div></div></div></div></div>
+  <div class="caption">Tickets, dues billed, paid, pending —<br>not "loans given".</div>
+</section>
+
+<section class="scene end" id="s4">
+  <h1>Your chit office,<br>on the big screen.</h1>
+  <p>Everything the phone does,<br>from the desk.<br>Set up around the business you run.</p>
+  <div class="brand">Vasool · Agent Chit</div>
+  <div class="url">vasool.app/chit-fund-and-lending-app</div>
+</section>
+<script>
+const SCENES = [["s1", 0, 4.4], ["s2", 4.4, 10.0], ["s3", 10.0, 14.0], ["s4", 14.0, 17.2]];
+function update(t) {
+  const typed = "₹30,000", n = Math.max(0, Math.min(typed.length, Math.floor((t - 5.4) / 0.13) + 1));
+  $("disc").textContent = t < 5.4 ? "₹" : typed.slice(0, n);
+  show("prev", t, 6.6, 7.0);
+  $("dec").style.transform = t > 8.6 && t < 8.85 ? "scale(0.97)" : "none";
+  $("dec").textContent = t > 8.85 ? "Declared ✓" : "Declare";
+  show("o1", t, 10.4); show("o2", t, 10.7); show("o3", t, 11.0);
+}
+</script>
+</body></html>
