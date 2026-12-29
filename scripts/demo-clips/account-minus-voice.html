@@ -1,0 +1,98 @@
+<!doctype html>
+<!-- Demo clip: asking why an account is in minus (voiceAnswer.accountBalance.*,
+     passbook.negativeSince). Made-up figures: opening 0 + in 1,82,000 − out
+     1,94,500 = −12,500. 22 Dec money out 20,000 + 8,000 = 28,000. -->
+<html><head><meta charset="utf-8"><meta name="clip-duration" content="18">
+<link rel="stylesheet" href="clip-base.css"><script src="clip-base.js"></script>
+<style>
+.mic { width:84px; height:84px; border-radius:42px; background:var(--teal); margin:0 auto; display:flex; align-items:center; justify-content:center; box-shadow:0 0 0 0 rgba(13,148,136,.35); }
+.mic svg { width:34px; height:34px; fill:#fff; }
+.wave { display:flex; justify-content:center; gap:5px; height:46px; align-items:center; margin:22px 0 10px; }
+.wave i { width:6px; border-radius:3px; background:var(--teal); }
+.said { text-align:center; font-size:20px; font-weight:700; min-height:56px; padding:0 20px; }
+.lbl2 { text-align:center; font-size:13px; color:var(--mute); margin-top:6px; }
+.big2 { font-size:30px; font-weight:800; color:var(--green); }
+.tiles { display:flex; gap:8px; margin:10px 0; }
+.tile { flex:1; background:#f8fafc; border-radius:10px; padding:9px 10px; }
+.tile .k { font-size:11px; color:var(--mute); } .tile .v { font-size:16px; font-weight:800; margin-top:2px; }
+.neg { font-size:30px; font-weight:800; color:var(--red); }
+.why { font-size:13px; line-height:1.45; color:var(--ink); margin:6px 0; }
+.out { border-top:1px solid var(--line); padding:7px 0; display:flex; justify-content:space-between; font-size:13px; }
+.out small { display:block; color:var(--mute); font-size:11px; }
+.pb { display:flex; justify-content:space-between; padding:10px 0; border-bottom:1px solid var(--line); font-size:13px; }
+.pb small { display:block; color:var(--mute); font-size:11px; }
+</style></head>
+<body>
+<section class="scene" id="s1">
+  <div class="status"><span>9:41</span><b>78</b></div>
+  <div class="bar">Dashboard</div>
+  <div class="wrap" style="padding-top:150px">
+    <div class="mic" id="mic"><svg viewBox="0 0 24 24"><path d="M12 14a3 3 0 0 0 3-3V5a3 3 0 0 0-6 0v6a3 3 0 0 0 3 3zm5-3a5 5 0 0 1-10 0H5a7 7 0 0 0 6 6.9V21h2v-3.1A7 7 0 0 0 19 11z"/></svg></div>
+    <div class="wave" id="wave"></div>
+    <div class="said" id="said"></div>
+    <div class="lbl2" id="lis">Listening…</div>
+  </div>
+  <div class="caption">Tap the mic and ask.</div>
+</section>
+
+<section class="scene" id="s2">
+  <div class="status"><span>9:41</span><b>78</b></div>
+  <div class="bar">Dashboard</div>
+  <div class="wrap">
+    <div class="card" style="padding:14px 16px">
+      <div class="hint" style="padding:0 0 4px">Account balance · My UPI</div>
+      <div class="neg">−₹12,500</div>
+      <div class="tiles"><div class="tile"><div class="k">Opening</div><div class="v">₹0</div></div><div class="tile"><div class="k">Money in</div><div class="v">₹1,82,000</div></div><div class="tile"><div class="k">Money out</div><div class="v">₹1,94,500</div></div></div>
+      <div id="lines">
+        <div class="why">More money went out (₹1,94,500) than came in, including the opening balance (₹1,82,000).</div>
+        <div class="why"><b>It went below zero on 22/12/2026.</b></div>
+        <div class="out"><div>Loan given · Selvam R<small>by Murali</small></div><b>−₹20,000</b></div>
+        <div class="out"><div>Expense · Office rent<small>by Priya</small></div><b>−₹8,000</b></div>
+        <div class="amber" style="margin-top:8px">The opening balance is ₹0. If the account already had money, set it in Accounts.</div>
+      </div>
+      <div class="btn ghost" id="open" style="margin:12px 0 4px">View transactions</div>
+    </div>
+  </div>
+  <div class="caption" id="cap2">The reason, and the day<br>it went below zero.</div>
+</section>
+
+<section class="scene" id="s3">
+  <div class="status"><span>9:41</span><b>78</b></div>
+  <div class="bar"><span class="back">←</span>My UPI · Passbook</div>
+  <div class="wrap">
+    <div class="amber">Went below zero on 22/12/2026 (−₹12,500)</div>
+    <div class="card" style="padding:4px 16px;margin-top:10px">
+      <div class="pb"><div>Loan given · Selvam R<small>22/12/2026 · by Murali</small></div><b style="color:var(--red)">−₹20,000</b></div>
+      <div class="pb"><div>Expense · Office rent<small>22/12/2026 · by Priya</small></div><b style="color:var(--red)">−₹8,000</b></div>
+      <div class="pb"><div>Collection · Kavitha S<small>21/12/2026 · by Ravi</small></div><b style="color:var(--green)">+₹6,000</b></div>
+      <div class="pb" style="border:0"><div>Collection · Arun P<small>21/12/2026 · by Ravi</small></div><b style="color:var(--green)">+₹4,500</b></div>
+    </div>
+  </div>
+  <div class="caption">Open the passbook<br>and fix the entry.</div>
+</section>
+
+<section class="scene end" id="s4">
+  <h1>Ask your accounts,<br>out loud.</h1>
+  <p>The minus, explained in seconds.<br>Set up around how you keep money.</p>
+  <div class="brand">Vasool</div>
+  <div class="url">vasool.app/voice-entry-collection-app</div>
+</section>
+<script>
+const SCENES = [["s1", 0, 5.0], ["s2", 5.0, 12.2], ["s3", 12.2, 15.2], ["s4", 15.2, 18.2]];
+const Q = "“Why is my UPI account in minus?”";
+function update(t) {
+  const n = Math.max(0, Math.min(Q.length, Math.floor((t - 1.0) / 0.07)));
+  $("said").textContent = Q.slice(0, n);
+  const live = t > 0.8 && t < 3.6;
+  $("wave").innerHTML = Array.from({ length: 13 }, (_, i) => {
+    const h = live ? 8 + 30 * Math.abs(Math.sin(t * 9 + i * 0.8)) * Math.abs(Math.sin(i * 1.7 + t * 3)) : 6;
+    return `<i style="height:${h.toFixed(1)}px"></i>`;
+  }).join("");
+  $("mic").style.boxShadow = live ? `0 0 0 ${(10 + 8 * Math.abs(Math.sin(t * 4))).toFixed(1)}px rgba(13,148,136,.18)` : "none";
+  $("lis").textContent = t < 3.8 ? "Listening…" : "Working it out…";
+  show("lines", t, 6.4, 6.9);
+  $("cap2").innerHTML = t > 8.8 ? "Opening balance never set?<br>It tells you." : "The reason, and the day<br>it went below zero.";
+  $("open").style.transform = t > 11.3 && t < 11.55 ? "scale(0.97)" : "none";
+}
+</script>
+</body></html>
