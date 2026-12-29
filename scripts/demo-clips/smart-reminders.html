@@ -1,0 +1,82 @@
+<!doctype html>
+<!-- Demo clip: smart reminders (smartReminders.*, callResult.*). Made-up names.
+     "Today" is Wed 30 Dec 2026: Monday = 4 Jan, "2 days" = Fri 1 Jan. -->
+<html><head><meta charset="utf-8"><meta name="clip-duration" content="19">
+<link rel="stylesheet" href="clip-base.css"><script src="clip-base.js"></script>
+<style>
+.sheet { position:absolute; left:0; right:0; bottom:0; background:#fff; border-radius:20px 20px 0 0; padding:20px 18px 130px; box-shadow:0 -8px 30px rgba(0,0,0,.2); }
+.sheet h3 { font-size:18px; margin-bottom:10px; }
+.chips { display:flex; gap:6px; margin-bottom:10px; } .chips span { border-radius:999px; padding:7px 12px; font-size:13px; font-weight:700; background:#fff; border:1.5px solid var(--line); color:var(--mute); }
+.chips span.on { background:var(--teal); border-color:var(--teal); color:#fff; }
+.lbl { font-size:13px; color:var(--mute); margin-top:10px; }
+.sug { margin-top:12px; border:1.5px solid #99f6e4; background:#f0fdfa; border-radius:12px; padding:12px; }
+.sug b { display:block; font-size:15px; color:var(--ink); } .sug small { font-size:12px; color:var(--mute); }
+.sug .acts { display:flex; gap:8px; margin-top:10px; } .sug .acts span { flex:1; text-align:center; padding:9px; border-radius:10px; font-weight:700; font-size:14px; }
+.sug .acts .y { background:var(--teal); color:#fff; } .sug .acts .n { background:#f1f5f9; color:var(--mute); }
+.seg { display:flex; background:#e2e8f0; border-radius:12px; padding:4px; margin-bottom:12px; }
+.seg span { flex:1; text-align:center; padding:8px; border-radius:9px; font-weight:700; color:var(--mute); font-size:14px; }
+.seg span.on { background:#fff; color:var(--teal); }
+.rm { background:#fff; border-radius:14px; padding:12px 16px; margin-bottom:10px; box-shadow:0 1px 3px rgba(15,23,42,.08); }
+.rm .nm { display:flex; justify-content:space-between; font-weight:800; font-size:15px; } .rm .nm span { font-size:12px; font-weight:700; }
+.rm .nt { font-size:12px; color:var(--mute); margin:3px 0 9px; }
+.rm .acts { display:flex; gap:6px; } .rm .acts span { flex:1; text-align:center; border:1.5px solid var(--line); border-radius:9px; padding:6px; font-size:13px; font-weight:700; color:var(--teal); }
+</style></head>
+<body>
+<section class="scene" id="s1">
+  <div class="status"><span>9:41</span><b>78</b></div>
+  <div class="bar"><span class="back">←</span>Today's Collections</div>
+  <div class="dim" style="opacity:.9"></div>
+  <div class="sheet"><h3>Call · Selvi R</h3>
+    <div class="chips"><span>Attended</span><span class="on">Not Attended</span><span>Switched Off</span></div>
+    <div class="lbl">Note</div><div class="field" id="n1"></div>
+    <div class="sug" id="sg1" style="opacity:0"><small>Set reminder</small><b>Monday, 4 Jan · 10:30 AM</b><small>Call Selvi R</small>
+      <div class="acts"><span class="n">Cancel</span><span class="y" id="y1">Set reminder</span></div></div>
+  </div>
+  <div class="caption" id="cap1">Write the note<br>as you always do.</div>
+</section>
+
+<section class="scene" id="s2">
+  <div class="status"><span>9:41</span><b>78</b></div>
+  <div class="bar"><span class="back">←</span>Record Payment · Arun P</div>
+  <div class="wrap">
+    <div class="lbl" style="margin-top:0">Amount (₹) *</div><div class="field">₹500</div>
+    <div class="lbl">Note</div><div class="field" id="n2"></div>
+    <div class="sug" id="sg2" style="opacity:0"><small>Set reminder</small><b>Friday, 1 Jan · 10:30 AM</b><small>Saved after the payment saves</small></div>
+    <div class="btn" style="margin-top:14px">Save Payment</div>
+  </div>
+  <div class="caption">Tamil, English or Tanglish.<br>It finds the date.</div>
+</section>
+
+<section class="scene" id="s3">
+  <div class="status"><span>9:41</span><b>78</b></div>
+  <div class="bar"><span class="back">☰</span>Reminders</div>
+  <div class="wrap">
+    <div class="seg"><span class="on">Due</span><span>Upcoming</span></div>
+    <div class="rm"><div class="nm">Murugan K<span style="color:var(--red)">Overdue</span></div><div class="nt">“Evening call back” · Yesterday 6:00 PM</div><div class="acts"><span>Call</span><span>Snooze</span><span>Done</span></div></div>
+    <div class="rm"><div class="nm">Kavitha S<span style="color:var(--teal)">10:30 AM</span></div><div class="nt">“Salary vandha udane tharen” · Today</div><div class="acts"><span>Call</span><span>Snooze</span><span id="dn">Done</span></div></div>
+  </div>
+  <div class="caption">Due today: call, snooze<br>or mark done.</div>
+</section>
+
+<section class="scene end" id="s4">
+  <h1>The promise is<br>the reminder.</h1>
+  <p>From call notes, payment notes<br>and voice.<br>Set up around how your team follows up.</p>
+  <div class="brand">Vasool</div>
+  <div class="url">vasool.app/voice-entry-collection-app</div>
+</section>
+<script>
+const SCENES = [["s1", 0, 6.2], ["s2", 6.2, 11.4], ["s3", 11.4, 15.6], ["s4", 15.6, 19.2]];
+function typeIn(t, start, s, rate) { const n = Math.max(0, Math.min(s.length, Math.floor((t - start) / rate) + 1)); return t < start ? "" : s.slice(0, n); }
+function update(t) {
+  $("n1").textContent = typeIn(t, 0.8, "Monday call pannunga", 0.07);
+  show("sg1", t, 2.6, 3.0);
+  $("y1").style.transform = t > 4.4 && t < 4.65 ? "scale(0.96)" : "none";
+  $("y1").textContent = t > 4.65 ? "Reminder set ✓" : "Set reminder";
+  $("cap1").innerHTML = t > 2.6 ? "Vasool finds “Monday”<br>and offers the reminder." : "Write the note<br>as you always do.";
+  $("n2").textContent = typeIn(t, 6.8, "2 நாள் கழிச்சு மீதி தருவாங்க", 0.08);
+  show("sg2", t, 9.4, 9.8);
+  $("dn").style.background = t > 13.8 ? "#f0fdfa" : "";
+  $("dn").textContent = t > 13.8 ? "Done ✓" : "Done";
+}
+</script>
+</body></html>
