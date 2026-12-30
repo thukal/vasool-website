@@ -101,7 +101,7 @@ const config: KeywordLandingConfig = {
         </>,
         <>
           Compare it yourself: see how Vasool stacks up against typical vasool
-          book apps on the{" "}
+          ledger apps on the{" "}
           <Link to="/compare" className="text-secondary hover:underline">
             comparison page
           </Link>

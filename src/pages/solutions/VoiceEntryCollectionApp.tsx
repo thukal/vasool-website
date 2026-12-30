@@ -92,7 +92,7 @@ const config: KeywordLandingConfig = {
         "Every collection app claims to be fast, but the bottleneck was never the app — it's the typing. An agent juggling a cash bag, a phone, and a queue of borrowers makes data-entry mistakes, skips entries to do later, or writes in a notebook to type up at night. Every one of those workarounds is where money leaks.",
         "Voice entry removes the bottleneck. The entry happens at the moment of collection, at the doorstep, with the borrower watching. Fewer disputes, no evening data entry, and a book that's accurate in real time.",
         <>
-          See how this compares with typical vasool book apps on the{" "}
+          See how this compares with typical vasool ledger apps on the{" "}
           <Link to="/compare" className="text-secondary hover:underline">
             comparison page
           </Link>{" "}
