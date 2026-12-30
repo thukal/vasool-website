@@ -106,35 +106,35 @@ const rowFeaturesTa = [
 
 const content = {
   en: {
-    title: "Best Vasool App 2026 - Vasool vs Vasool Book Apps & Diary",
+    title: "Best Vasool App 2026 - Vasool vs Vasool Ledger Apps & Diary",
     description:
-      "Looking for a Vasool Book or Vasool Diary alternative? Compare the best vasool apps of 2026 — voice entry, self-hosting, white-label branding, GPS tracking.",
+      "Looking for a Vasool Ledger or Vasool Diary alternative? Compare the best vasool apps of 2026 — voice entry, self-hosting, white-label branding, GPS tracking.",
     back: "Back to Home",
     h1a: "The best vasool app in 2026 —",
     h1b: "compared",
     intro: (
       <>
-        Searching for a Vasool Book or Vasool Diary alternative? Here's how
-        Vasool compares with typical vasool book apps and the manual notebook
+        Searching for a Vasool Ledger or Vasool Diary alternative? Here's how
+        Vasool compares with typical vasool ledger apps and the manual notebook
         most lending businesses still run on — voice to data entry, self-hosting
         on your own server, white-label branding, and chit &amp; lending in one
         app, feature by feature.
       </>
     ),
     colFeature: "Feature",
-    colTypical: "Typical vasool book apps",
+    colTypical: "Typical vasool ledger apps",
     colNotebook: "Manual notebook / diary",
     legendYes: "Included",
     legendPartial: "Varies or limited",
     legendNo: "Not available",
     tableNote:
-      '"Typical vasool book apps" reflects features commonly found in generic vasool book and diary apps — individual apps vary.',
+      '"Typical vasool ledger apps" reflects features commonly found in generic vasool ledger and diary apps — individual apps vary.',
     whyTitle: "Why money lenders switch to Vasool",
     whyText:
-      "Most vasool book apps digitize the ledger and stop there. Vasool runs the whole field operation — and four of its advantages no other vasool app offers at all.",
-    altTitle: "Looking for a Vasool Book or Vasool Diary alternative?",
+      "Most vasool ledger apps digitize the notebook and stop there. Vasool runs the whole field operation — and four of its advantages no other vasool app offers at all.",
+    altTitle: "Looking for a Vasool Ledger or Vasool Diary alternative?",
     altP1:
-      "Vasool book and vasool diary apps replace your paper notebook with a digital one — customer names, amounts, and balances on a phone instead of paper. That's a good first step, but the daily work of a lending business happens in the field: agents knocking on doors, collecting cash and UPI, and writing entries while standing on the street.",
+      "Vasool ledger and vasool diary apps replace your paper notebook with a digital one — customer names, amounts, and balances on a phone instead of paper. That's a good first step, but the daily work of a lending business happens in the field: agents knocking on doors, collecting cash and UPI, and writing entries while standing on the street.",
     freeTitle: "Is there a free vasool app?",
     freeP1: (
       <>
@@ -156,35 +156,35 @@ const content = {
     ctaBtn2: "View Pricing",
   },
   ta: {
-    title: "Vasool vs Vasool Book Apps & Diary - Best Vasool App 2026",
+    title: "Vasool vs Vasool Ledger Apps & Diary - Best Vasool App 2026",
     description:
-      "Vasool Book / Vasool Diary alternative தேடுறீங்களா? 2026-ன் best vasool app-ஐ compare பண்ணுங்க — voice entry, self-hosting, white-label, GPS staff tracking.",
+      "Vasool Ledger / Vasool Diary alternative தேடுறீங்களா? 2026-ன் best vasool app-ஐ compare பண்ணுங்க — voice entry, self-hosting, white-label, GPS staff tracking.",
     back: "Home-க்கு திரும்பு",
     h1a: "2026-ல best vasool app —",
     h1b: "compared",
     intro: (
       <>
-        Vasool Book அல்லது Vasool Diary alternative தேடுறீங்களா? Typical vasool
-        book app-களோடயும், பல lending business இன்னும் use பண்ற manual
+        Vasool Ledger அல்லது Vasool Diary alternative தேடுறீங்களா? Typical vasool
+        ledger app-களோடயும், பல lending business இன்னும் use பண்ற manual
         notebook-ஓடயும் Vasool எப்படி compare ஆகுதுனு இங்க பாருங்க — voice to
         data entry, சொந்த server-ல self-hosting, white-label branding, chit
         &amp; lending ஒரே app-ல — feature by feature.
       </>
     ),
     colFeature: "Feature",
-    colTypical: "Typical vasool book apps",
+    colTypical: "Typical vasool ledger apps",
     colNotebook: "Manual notebook / diary",
     legendYes: "Included",
     legendPartial: "Varies or limited",
     legendNo: "Not available",
     tableNote:
-      '"Typical vasool book apps" — generic vasool book மற்றும் diary app-ல common-ஆ இருக்கற feature-ஐ காட்டுது; ஒவ்வொரு app-உம் மாறுபடும்.',
+      '"Typical vasool ledger apps" — generic vasool ledger மற்றும் diary app-ல common-ஆ இருக்கற feature-ஐ காட்டுது; ஒவ்வொரு app-உம் மாறுபடும்.',
     whyTitle: "Money lenders ஏன் Vasool-க்கு மாறுறாங்க",
     whyText:
-      "பெரும்பாலான vasool book app ledger-ஐ digital ஆக்கி நிறுத்திடுது. Vasool முழு field operation-ஐயும் நடத்துது — அதோட நாலு advantage வேற எந்த vasool app-லயும் இல்ல.",
-    altTitle: "Vasool Book அல்லது Vasool Diary alternative தேடுறீங்களா?",
+      "பெரும்பாலான vasool ledger app notebook-ஐ digital ஆக்கி நிறுத்திடுது. Vasool முழு field operation-ஐயும் நடத்துது — அதோட நாலு advantage வேற எந்த vasool app-லயும் இல்ல.",
+    altTitle: "Vasool Ledger அல்லது Vasool Diary alternative தேடுறீங்களா?",
     altP1:
-      "Vasool book மற்றும் vasool diary app உங்க paper notebook-ஐ digital ஆக்குது — customer name, amount, balance காகிதத்துக்கு பதிலா phone-ல. அது ஒரு நல்ல first step, ஆனா lending business-ஓட daily வேலை field-ல நடக்குது: agent-கள் வீடு வீடா போய், cash மற்றும் UPI collect பண்ணி, தெருவுல நின்னு entry எழுதுறாங்க.",
+      "Vasool ledger மற்றும் vasool diary app உங்க paper notebook-ஐ digital ஆக்குது — customer name, amount, balance காகிதத்துக்கு பதிலா phone-ல. அது ஒரு நல்ல first step, ஆனா lending business-ஓட daily வேலை field-ல நடக்குது: agent-கள் வீடு வீடா போய், cash மற்றும் UPI collect பண்ணி, தெருவுல நின்னு entry எழுதுறாங்க.",
     freeTitle: "Free vasool app இருக்கா?",
     freeP1: (
       <>
@@ -250,7 +250,7 @@ const checklistTa = [
 
 const faqsEn = [
   { q: "What is the best vasool app in 2026?", a: "The best vasool app in 2026 should cover every loan type you run (daily, weekly, monthly, EMI, gold), work fully offline, and remove manual typing in the field. Vasool is the only vasool app with voice entry collections in 6 languages plus photo proof, live GPS staff tracking, UPI collections, and a dedicated database per business — which is why money lenders and micro finance businesses across India are switching to it." },
-  { q: "What is a good alternative to a vasool book or vasool diary app?", a: "If you've outgrown a basic vasool book or vasool diary app, look for one that goes beyond a digital ledger: Vasool adds voice entry collections, photo KYC, gold and EMI loan management, live GPS staff tracking, route planning, PDF receipts, and a customer self-service portal — while still working fully offline like a simple ledger app." },
+  { q: "What is a good alternative to a vasool ledger or vasool diary app?", a: "If you've outgrown a basic vasool ledger or vasool diary app, look for one that goes beyond a digital ledger: Vasool adds voice entry collections, photo KYC, gold and EMI loan management, live GPS staff tracking, route planning, PDF receipts, and a customer self-service portal — while still working fully offline like a simple ledger app." },
   { q: "Is there a free vasool app?", a: "Vasool is free to get started — book a demo and try it with your own loan data. The standard plan is ₹699/month with every feature included: unlimited staff accounts, live location tracking, route management, and reports. There are no premium tiers locking away core features." },
   { q: "Can I move my data from a notebook or another vasool app?", a: "Yes. Vasool supports importing your existing customers and loans, so you can move from a manual vasool notebook or another collection app without re-entering history. From day one, your staff record collections by voice or a single tap, and balances, interest, and due dates are calculated automatically." },
   { q: "Does Vasool work for kandhu vatti, thandal, and line vasool businesses?", a: "Yes. Vasool is built for Indian lending styles — kandhu vatti and thandal (Tamil daily interest lending), line vasool, byaj wasooli, ugrani, and pigmy collection businesses are all covered by its daily, weekly, monthly, and interest-only loan types, with the app and voice entry available in Tamil, Telugu, Hindi, Malayalam, and Kannada." },
@@ -260,7 +260,7 @@ const faqsEn = [
 ];
 const faqsTa = [
   { q: "2026-ல best vasool app எது?", a: "2026-ல best vasool app உங்க எல்லா loan type-ஐயும் (daily, weekly, monthly, EMI, gold) cover பண்ணணும், முழுசா offline work ஆகணும், field-ல manual typing-ஐ நீக்கணும். 6 மொழியில voice entry collection, photo proof, live GPS staff tracking, UPI collection மற்றும் business-க்கு dedicated database உள்ள ஒரே vasool app Vasool தான் — அதனால தான் India முழுக்க money lenders மற்றும் micro finance business இதுக்கு மாறுறாங்க." },
-  { q: "Vasool book அல்லது vasool diary app-க்கு நல்ல alternative என்ன?", a: "Basic vasool book அல்லது vasool diary app-ஐ தாண்டிட்டீங்கனா, digital ledger-ஐ தாண்டி போறதை தேடுங்க: Vasool voice entry collection, photo KYC, gold மற்றும் EMI loan management, live GPS staff tracking, route planning, PDF receipt மற்றும் customer self-service portal சேர்க்குது — simple ledger app மாதிரி முழுசா offline-லயும் work ஆகுது." },
+  { q: "Vasool ledger அல்லது vasool diary app-க்கு நல்ல alternative என்ன?", a: "Basic vasool ledger அல்லது vasool diary app-ஐ தாண்டிட்டீங்கனா, digital ledger-ஐ தாண்டி போறதை தேடுங்க: Vasool voice entry collection, photo KYC, gold மற்றும் EMI loan management, live GPS staff tracking, route planning, PDF receipt மற்றும் customer self-service portal சேர்க்குது — simple ledger app மாதிரி முழுசா offline-லயும் work ஆகுது." },
   { q: "Free vasool app இருக்கா?", a: "Vasool start பண்ண free — demo book பண்ணி உங்க சொந்த loan data-வுடன் try பண்ணுங்க. Standard plan ₹699/month, எல்லா feature-உம் அடங்கும்: unlimited staff account, live location tracking, route management மற்றும் report. Core feature-ஐ lock பண்ற premium tier இல்ல." },
   { q: "Notebook அல்லது வேற vasool app-லிருந்து என் data-ஐ move பண்ணலாமா?", a: "ஆமா. Vasool உங்க existing customer மற்றும் loan-ஐ import பண்ண support பண்ணுது, அதனால manual vasool notebook அல்லது வேற collection app-லிருந்து history-ஐ மறுபடி enter பண்ணாம move பண்ணலாம். முதல் நாளிலிருந்தே staff voice அல்லது ஒரே tap-ல collection record பண்ணுவாங்க, balance, interest, due date automatic-ஆ calculate ஆகும்." },
   { q: "Kandhu vatti, thandal, line vasool business-க்கு Vasool work ஆகுமா?", a: "ஆமா. Vasool Indian lending style-க்காக build பண்ணப்பட்டது — kandhu vatti மற்றும் thandal (தமிழ் daily interest lending), line vasool, byaj wasooli, ugrani, pigmy collection business எல்லாமே அதோட daily, weekly, monthly, interest-only loan type-ல cover ஆகுது, app மற்றும் voice entry தமிழ், தெலுங்கு, இந்தி, மலையாளம், கன்னடத்தில் இருக்கு." },
@@ -345,7 +345,7 @@ const Compare = () => {
       <SEO
         title={c.title}
         description={c.description}
-        keywords="best vasool app 2026, free vasool app, vasool book alternative, vasool diary alternative, vasool app comparison, vasool book vs vasool app, money lender app comparison, loan collection app comparison, self hosted loan management software, white label loan collection app, chit fund and lending app, voice to data collection entry, kandhu vatti app, thandal app, line vasool app, byaj wasooli app, digital vasool ledger, replace vasool notebook"
+        keywords="best vasool app 2026, free vasool app, vasool ledger alternative, vasool diary alternative, vasool app comparison, vasool ledger vs vasool app, money lender app comparison, loan collection app comparison, self hosted loan management software, white label loan collection app, chit fund and lending app, voice to data collection entry, kandhu vatti app, thandal app, line vasool app, byaj wasooli app, digital vasool ledger, replace vasool notebook"
         canonical={canonical}
         ogLocale={ogLocale}
         alternates={alternates}
