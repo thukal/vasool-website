@@ -17,7 +17,7 @@ all generated from it automatically. You do not touch any other file.
 
 ## 1. About the product (so you write accurately)
 
-**Vasool** (also "Vasool Drive", built by **Thukal**) is a **voice-entry loan
+**Vasool** (built by **Thukal**; not to be confused with the unrelated "Vasool Drive" app — never call us that) is a **voice-entry loan
 collection and lending platform** for **money lenders, finance companies, and
 NBFCs**, primarily in **India**, with a growing set of country pages.
 
