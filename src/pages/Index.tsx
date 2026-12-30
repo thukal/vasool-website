@@ -36,7 +36,7 @@ const websiteSchema = {
 // "vasool app" and "kandhu vatti app" are queried the same way regardless of
 // the page's display language.
 const homeKeywords =
-  "vasool, vasool app, voice entry collection app, voice based vasool app, photo proof collection app, money lender app, loan collection app, daily collection app, finance management app, digital ledger app for money lenders, micro finance app india, debt collection app, vasool book, vasool diary, vasool note, line vasool, kandhu vatti app, thandal app, vasooli app, byaj wasooli app, udhar khata app, ugrani app, pigmy collection app, EMI collection app, loan tracker app, borrower management software, collection agent app, lending ledger app, interest calculation app, gold loan software, microfinance software, finance software tamil nadu";
+  "vasool, vasool app, voice entry collection app, voice based vasool app, photo proof collection app, money lender app, loan collection app, daily collection app, finance management app, digital ledger app for money lenders, micro finance app india, debt collection app, vasool diary, vasool note, line vasool, kandhu vatti app, thandal app, vasooli app, byaj wasooli app, udhar khata app, ugrani app, pigmy collection app, EMI collection app, loan tracker app, borrower management software, collection agent app, lending ledger app, interest calculation app, gold loan software, microfinance software, finance software tamil nadu";
 
 const Index = () => {
   const { t, i18n } = useTranslation();
