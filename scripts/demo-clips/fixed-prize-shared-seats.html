@@ -1,0 +1,88 @@
+<!doctype html>
+<!-- Demo clip: Fixed Prize Chit shared seats — one seat held by two people.
+     Labels from en.json (fixedPrizeChit.seatsPeople, plusPerson, sharedByN,
+     seatShare, personShare, payPerson, pickWinnerCycleN). Made-up names.
+     Seat #7 non-winner ₹4,500 → ₹2,250 each; prize ₹90,000 → ₹45,000 each.
+     Kavitha paid in full; Revathi paid ₹20,000 so far → Pay ₹25,000. -->
+<html><head><meta charset="utf-8"><meta name="clip-duration" content="17">
+<link rel="stylesheet" href="clip-base.css"><script src="clip-base.js"></script>
+<style>
+.sum { font-size:13px; color:var(--mute); font-weight:700; margin:0 4px 10px; }
+.seat { background:#fff; border-radius:14px; padding:10px 14px; margin-bottom:10px; box-shadow:0 1px 3px rgba(15,23,42,.08); }
+.seat .hd { display:flex; justify-content:space-between; align-items:center; font-size:12px; font-weight:800; color:var(--mute); text-transform:uppercase; letter-spacing:.4px; margin-bottom:6px; }
+.seat .p { display:flex; align-items:center; gap:10px; padding:6px 0; font-weight:700; font-size:15px; }
+.av { width:30px; height:30px; border-radius:50%; background:#ccfbf1; color:var(--teal-d); display:flex; align-items:center; justify-content:center; font-size:13px; font-weight:800; }
+.add { color:var(--teal); font-weight:800; font-size:14px; padding:6px 0 2px; }
+.mc { background:#fff; border-radius:14px; padding:12px 14px; margin-bottom:10px; box-shadow:0 1px 3px rgba(15,23,42,.08); }
+.mc .nm { display:flex; justify-content:space-between; align-items:center; font-weight:800; font-size:15px; }
+.mc .sub { font-size:12px; color:var(--mute); margin-top:3px; }
+.mc .amt { font-size:13px; font-weight:700; margin-top:6px; }
+.win { background:var(--teal); color:#fff; border-radius:14px; padding:14px 16px; margin-bottom:12px; }
+.win .t { font-size:12px; opacity:.85; font-weight:700; }
+.win .big { font-size:22px; font-weight:800; margin:2px 0; }
+.payb { background:var(--teal); color:#fff; border-radius:10px; padding:7px 12px; font-size:13px; font-weight:800; }
+</style></head>
+<body>
+<section class="scene" id="s1">
+  <div class="status"><span>9:41</span><b>78</b></div>
+  <div class="bar"><span class="back">←</span>Group-5 · Members</div>
+  <div class="wrap">
+    <div class="sum" id="sum">20 / 20 seats · 20 people</div>
+    <div class="seat"><div class="hd">Seat #6</div><div class="p"><span class="av">MK</span>Murugan K</div></div>
+    <div class="seat" id="seat7"><div class="hd">Seat #7<span class="pill pend" id="shared" style="opacity:0;text-transform:none;letter-spacing:0">Shared by 2</span></div>
+      <div class="p"><span class="av">KS</span>Kavitha S</div>
+      <div class="p" id="rev" style="opacity:0"><span class="av">RM</span>Revathi M</div>
+      <div class="add" id="plus">+ person</div></div>
+    <div class="seat"><div class="hd">Seat #8</div><div class="p"><span class="av">AV</span>Arjun V</div></div>
+  </div>
+  <div class="caption" id="cap1">One seat, two people.<br>Add a second name to the seat.</div>
+</section>
+
+<section class="scene" id="s2">
+  <div class="status"><span>9:41</span><b>78</b></div>
+  <div class="bar"><span class="back">←</span>Collections · Cycle 6</div>
+  <div class="wrap">
+    <div class="mc"><div class="nm">Murugan K<span class="pill paid">Paid</span></div><div class="sub">Seat #6 · Non-Winner</div><div class="amt">₹4,500</div></div>
+    <div class="mc"><div class="nm">Kavitha S<span class="pill paid">Paid</span></div><div class="sub">Seat #7 · share 1 of 2</div><div class="amt">₹2,250</div></div>
+    <div class="mc"><div class="nm">Revathi M<span class="pill due" id="rvp">Due</span></div><div class="sub">Seat #7 · share 2 of 2</div><div class="amt">₹2,250</div></div>
+  </div>
+  <div class="caption" id="cap2">Each pays half of the<br>₹4,500 instalment.</div>
+</section>
+
+<section class="scene" id="s3">
+  <div class="status"><span>9:41</span><b>78</b></div>
+  <div class="bar"><span class="back">←</span>Pick Winner · Cycle 9</div>
+  <div class="wrap">
+    <div class="win"><div class="t">Winner</div><div class="big">Seat #7</div><div class="t">Kavitha S + Revathi M · Prize ₹90,000</div></div>
+    <div class="mc"><div class="nm">Kavitha S<span class="pill paid">Paid</span></div><div class="sub">Share ₹45,000 · paid ₹45,000</div></div>
+    <div class="mc"><div class="nm">Revathi M<span class="payb" id="payb">Pay ₹25,000</span></div><div class="sub" id="rvsub">Share ₹45,000 · paid ₹20,000</div></div>
+  </div>
+  <div class="caption" id="cap3">They win together.<br>Each gets their own half.</div>
+</section>
+
+<section class="scene end" id="s4">
+  <h1>Half a seat,<br>fully tracked.</h1>
+  <p>Shared seats in your fixed prize chit,<br>switched on for your company.</p>
+  <div class="brand">Vasool · Fixed Prize Chit</div>
+  <div class="url">vasool.app/chit-fund-and-lending-app</div>
+</section>
+<script>
+const SCENES = [["s1", 0, 5.0], ["s2", 5.0, 9.2], ["s3", 9.2, 14.2], ["s4", 14.2, 17.2]];
+function update(t) {
+  const added = t >= 2.4;
+  $("plus").style.transform = t > 2.0 && t < 2.3 ? "scale(0.95)" : "none";
+  show("rev", t, 2.4); show("shared", t, 2.6);
+  $("sum").textContent = added ? "20 / 20 seats · 21 people" : "20 / 20 seats · 20 people";
+  $("seat7").style.boxShadow = added && t < 4.0 ? "0 0 0 2px var(--teal)" : "";
+  $("cap1").innerHTML = added ? "The seat counts once.<br>The people count twice." : "One seat, two people.<br>Add a second name to the seat.";
+  const rp = t >= 7.4;
+  $("rvp").className = rp ? "pill paid" : "pill due"; $("rvp").textContent = rp ? "Paid" : "Due";
+  $("cap2").innerHTML = rp ? "Seat #7 is fully paid<br>once both halves are in." : "Each pays half of the<br>₹4,500 instalment.";
+  const paid = t >= 12.0;
+  $("payb").style.transform = t > 11.6 && t < 11.9 ? "scale(0.95)" : "none";
+  $("payb").className = paid ? "pill paid" : "payb"; $("payb").textContent = paid ? "Paid" : "Pay ₹25,000";
+  $("rvsub").textContent = paid ? "Share ₹45,000 · paid ₹45,000" : "Share ₹45,000 · paid ₹20,000";
+  $("cap3").innerHTML = paid ? "Prize paid per person,<br>never more than their share." : "They win together.<br>Each gets their own half.";
+}
+</script>
+</body></html>
