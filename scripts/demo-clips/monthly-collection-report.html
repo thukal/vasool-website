@@ -1,0 +1,104 @@
+<!doctype html>
+<!-- Demo clip: Dashboard Products cards + Monthly Collection Report.
+     Labels from en.json (dashboard.productsTitle, productDisbursed,
+     productOutstanding, productRecovered; reports.monthly_collections, mcDue,
+     mcCollected, mcPending, mcProduct, mcAllProducts, mcNote). Compact money as
+     formatCurrencyCompact prints it. Made-up numbers that add up:
+     Oct 3,70,000/3,66,000/4,000 · Nov 3,90,000/3,79,500/10,500 ·
+     Dec 3,90,000/3,54,500/35,500 → 11,50,000 / 11,00,000 / 50,000. -->
+<html><head><meta charset="utf-8"><meta name="clip-duration" content="17">
+<link rel="stylesheet" href="clip-base.css"><script src="clip-base.js"></script>
+<style>
+.sec { font-size:16px; font-weight:800; margin:2px 4px 10px; }
+.pc { background:#fff; border:1px solid var(--line); border-radius:14px; padding:12px 14px; margin-bottom:10px; }
+.pc .hd { display:flex; align-items:center; gap:10px; font-weight:800; font-size:15px; margin-bottom:10px; }
+.ic { width:32px; height:32px; border-radius:10px; background:#eef2ff; display:flex; align-items:center; justify-content:center; font-size:16px; }
+.m2 { display:flex; } .m2 > div { flex:1; font-size:12px; color:var(--mute); } .m2 > div + div { border-left:1px solid var(--line); padding-left:12px; }
+.m2 b { display:block; font-size:18px; color:var(--ink); margin-top:2px; } .m2 b.red { color:var(--red); }
+.rec { display:flex; justify-content:space-between; border-top:1px solid var(--line); margin-top:10px; padding-top:7px; font-size:12px; color:var(--mute); }
+.rec b { color:#15803d; font-size:13px; }
+.stats { display:grid; grid-template-columns:1fr 1fr 1fr; gap:8px; margin-bottom:12px; }
+.st { background:#fff; border-radius:12px; border-top:3px solid; padding:9px 8px; box-shadow:0 1px 3px rgba(15,23,42,.08); }
+.st span { font-size:11px; color:var(--mute); font-weight:700; } .st b { display:block; font-size:14px; margin-top:3px; }
+.mon { background:#fff; border-radius:14px; padding:10px 12px; margin-bottom:10px; box-shadow:0 1px 3px rgba(15,23,42,.08); }
+.mon h4 { font-size:14px; margin-bottom:6px; }
+.tr { display:grid; grid-template-columns:1.45fr 1fr 1fr .9fr; font-size:12px; padding:5px 0; border-bottom:1px solid var(--line); }
+.tr:last-child { border-bottom:0; } .tr span + span { text-align:right; }
+.tr.h { color:var(--mute); font-weight:700; font-size:11px; } .tr.b { font-weight:800; }
+.note { font-size:11px; color:var(--mute); line-height:1.4; margin:2px 4px 10px; }
+.ex { display:flex; gap:8px; } .ex div { flex:1; text-align:center; border-radius:12px; padding:12px 6px; font-weight:800; font-size:14px; }
+.ex .pdf { background:var(--teal); color:#fff; } .ex .xl { background:#fff; color:var(--teal); border:1.5px solid var(--teal); }
+#scroll { transition:none; }
+</style></head>
+<body>
+<section class="scene" id="s1">
+  <div class="status"><span>9:41</span><b>78</b></div>
+  <div class="bar">Dashboard</div>
+  <div class="wrap">
+    <div class="sec">Products</div>
+    <div class="pc"><div class="hd"><span class="ic">📋</span>Weekly Loan</div>
+      <div class="m2"><div>Disbursed<b>₹12L</b></div><div>Outstanding<b class="red">₹3.85L</b></div></div></div>
+    <div class="pc"><div class="hd"><span class="ic">🪔</span>Diwali Chit</div>
+      <div class="m2"><div>Disbursed<b>₹0</b></div><div>Outstanding<b class="red">₹24K</b></div></div>
+      <div class="rec">Recovered (collected)<b>₹3.20L</b></div></div>
+    <div class="pc"><div class="hd"><span class="ic">🏆</span>Fixed Prize Chit</div>
+      <div class="m2"><div>Disbursed<b>₹5.40L</b></div><div>Outstanding<b class="red">₹38.5K</b></div></div>
+      <div class="rec">Recovered (collected)<b>₹6.12L</b></div></div>
+  </div>
+  <div class="caption">Each product on its own card:<br>what went out, what's still out.</div>
+</section>
+
+<section class="scene" id="s2">
+  <div class="status"><span>9:41</span><b>78</b></div>
+  <div class="bar"><span class="back">←</span>Monthly Collection Report</div>
+  <div class="wrap" style="overflow:hidden;height:748px">
+   <div id="scroll">
+    <div class="stats">
+      <div class="st" style="border-color:#3b82f6"><span>Due</span><b style="color:#3b82f6">₹11,50,000</b></div>
+      <div class="st" style="border-color:#15803d"><span>Collected</span><b style="color:#15803d">₹11,00,000</b></div>
+      <div class="st" style="border-color:#dc2626"><span>Pending</span><b style="color:#dc2626">₹50,000</b></div>
+    </div>
+    <div class="mon"><h4>Dec 2026</h4>
+      <div class="tr h"><span>Product</span><span>Due</span><span>Collected</span><span>Pending</span></div>
+      <div class="tr"><span>Weekly Loan</span><span>2,40,000</span><span>2,16,000</span><span>24,000</span></div>
+      <div class="tr"><span>Diwali Chit</span><span>60,000</span><span>57,500</span><span>2,500</span></div>
+      <div class="tr"><span>Fixed Prize Chit</span><span>90,000</span><span>81,000</span><span>9,000</span></div>
+      <div class="tr b"><span>All products</span><span>3,90,000</span><span>3,54,500</span><span>35,500</span></div></div>
+    <div class="mon"><h4>Nov 2026</h4>
+      <div class="tr h"><span>Product</span><span>Due</span><span>Collected</span><span>Pending</span></div>
+      <div class="tr"><span>Weekly Loan</span><span>2,40,000</span><span>2,31,000</span><span>9,000</span></div>
+      <div class="tr"><span>Diwali Chit</span><span>60,000</span><span>60,000</span><span>0</span></div>
+      <div class="tr"><span>Fixed Prize Chit</span><span>90,000</span><span>88,500</span><span>1,500</span></div>
+      <div class="tr b"><span>All products</span><span>3,90,000</span><span>3,79,500</span><span>10,500</span></div></div>
+    <div class="mon"><h4>Oct 2026</h4>
+      <div class="tr h"><span>Product</span><span>Due</span><span>Collected</span><span>Pending</span></div>
+      <div class="tr"><span>Weekly Loan</span><span>2,20,000</span><span>2,17,000</span><span>3,000</span></div>
+      <div class="tr"><span>Diwali Chit</span><span>60,000</span><span>59,000</span><span>1,000</span></div>
+      <div class="tr"><span>Fixed Prize Chit</span><span>90,000</span><span>90,000</span><span>0</span></div>
+      <div class="tr b"><span>All products</span><span>3,70,000</span><span>3,66,000</span><span>4,000</span></div></div>
+    <div class="note">Collected is what was paid against that month's dues, even if paid later. Pending = Due - Collected.</div>
+    <div class="ex"><div class="pdf" id="pdf">Share PDF</div><div class="xl">Download Excel</div></div>
+   </div>
+  </div>
+  <div class="caption" id="cap2">Due, collected, pending:<br>month by month, product by product.</div>
+</section>
+
+<section class="scene end" id="s3">
+  <h1>Know every month's<br>numbers.</h1>
+  <p>Every product, one report.<br>Switched on for your company.</p>
+  <div class="brand">Vasool · Reports</div>
+  <div class="url">vasool.app/features</div>
+</section>
+<script>
+const SCENES = [["s1", 0, 4.6], ["s2", 4.6, 13.8], ["s3", 13.8, 17.2]];
+function update(t) {
+  const y = -260 * ease(ramp(t, 8.6, 10.2));
+  $("scroll").style.transform = `translateY(${y}px)`;
+  $("pdf").style.transform = t > 11.6 && t < 11.9 ? "scale(0.96)" : "none";
+  $("cap2").innerHTML = t < 8.4 ? "Due, collected, pending:<br>month by month, product by product."
+    : t < 11.0 ? "A late payment counts<br>for the month it was due."
+    : "Share it as PDF or Excel.";
+  $("cap2").style.opacity = 1;
+}
+</script>
+</body></html>
